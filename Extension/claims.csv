@@ -1,0 +1,8 @@
+Paper,Number,Claim,Status,Evidence or gap
+I,1,Three degree regimes and proportional repair,Full,Regimes.below and Regimes.logarithmic establish the first two finite regimes. Completion.everyEven gives simultaneous proportional repair for all sufficiently large even orders. Completion.linear gives the finite linear bounds.
+I,2,Small safe region,Full,Tally.smallRegion proves the bound using the integer radius inequality without a decomposition hypothesis.
+I,3,Girth obstruction,Full,Cubic.girthBound proves the lower bound for every nonempty safe set using High. Cubic.obstruction supplies a blocking coloring. See SCOPE.md.
+I,4,Low-degree and adjacent degree-two obstructions,Full,Obstacle.low and Obstacle.pair prove the two alternatives for arbitrary q ≥ 3. Supply asks only for q+1 distinct neighbors of the designated vertices. Few and Twin encode the internal degree limits.
+I,5,Partial coloring extension,Full,"Partial.extension proves the equivalence, including both directions of the obstruction test."
+I,6,Regular local cost,Full,Regular.scope uses Regular.localCost and Locality.additive. A frame labels the q+1 neighbors by one extra point and one point per color.
+I,7,General additive cost,Full,"FiniteCost.exactCost constructs local minima and proves attainment and the injection lower bound via Locality.reduction, exclusive and additive."

@@ -1,0 +1,148 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+Building Audit
+'Audit.omitOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.essential' depends on axioms: [Classical.choice]
+'Audit.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.improve' depends on axioms: [propext, Quot.sound]
+Building Branch
+'Branch.listDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Star
+'Star.fullScope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.sufficient' depends on axioms: [Quot.sound]
+Building Kernels
+'Extension.obstruction' does not depend on any axioms
+'Projection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.exactRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.recover' depends on axioms: [propext, Classical.choice]
+Building Next/Core
+'Core.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Next/Tree
+'Core.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Next/Gap
+'Gap.twoPartitions' depends on axioms: [propext, Quot.sound]
+'Gap.pairBound' depends on axioms: [propext, Quot.sound]
+'Gap.balanced' depends on axioms: [propext, Quot.sound]
+Building Palette/Palette
+'Palette.criterion' does not depend on any axioms
+'Palette.periodic' does not depend on any axioms
+'Palette.repairs' depends on axioms: [propext, Quot.sound]
+'Palette.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Palette.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building MasksFull
+'MasksFull.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MasksFull.existsMask' depends on axioms: [propext]
+'MasksFull.same' depends on axioms: [propext, Quot.sound]
+'MasksFull.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Count
+'Count.partitionCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Count.counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Count.bridge' does not depend on any axioms
+'Count.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Cycle
+'Cycle.squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Merge
+'Merge.termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Merge.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Merge.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Radius
+'Radius.fee' depends on axioms: [propext, Quot.sound]
+'Radius.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radius.chi7' depends on axioms: [propext]
+'Radius.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Hard
+Building Chain
+Building Search
+Building StatementCheck
+MasksFull.criterion {V : Type} (E : V → V → Prop) (m : V → Bool) :
+  MasksFull.Accept E m ↔ ∃ S, (∀ (u v : V), E u v → S u → ¬S v) ∧ ∀ (u v : V), E u v → m u = m v → S u ∨ S v
+'MasksFull.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+MasksFull.existsMask {V : Type} (E : V → V → Prop) : (∃ m, MasksFull.Accept E m) ↔ ∃ f, MasksFull.Proper E f
+'MasksFull.existsMask' depends on axioms: [propext]
+MasksFull.radius {V : Type} (vs : List V) (E : V → V → Prop) (m : V → Bool) (col : ∃ f, MasksFull.Proper E f) :
+  ∃ r,
+    MasksFull.Repair vs E m r ∧
+      MasksFull.Best vs E m r ∧
+        r ≤ vs.length / 3 ∧
+          (3 * r = vs.length ↔ ∀ (f : V → MasksFull.C), MasksFull.Proper E f → MasksFull.Balanced vs m f)
+'MasksFull.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Count.bridge {V : Type} (E : V → V → Prop) (m : Count.Mask V) : Count.success E m ↔ MasksFull.Accept E m
+'Count.bridge' does not depend on any axioms
+Count.counting {V : Type} (l : List V) (nd : l.Nodup) (full : ∀ (v : V), v ∈ l) (E : V → V → Prop)
+  (col : ∃ p, Count.proper E p) (three : ∀ (p : V → Count.Col), Count.proper E p → ∀ (i : Count.Col), ∃ v, p v = i)
+  (t r : Nat) (eq : l.length = 3 * t + r) (lt : r < 3) :
+  let lower := 2 * ((3 - r) * 2 ^ t + r * 2 ^ (t + 1)) - 6;
+  lower ≤ Count.number l (Count.success E) ∧
+    (lower = Count.number l (Count.success E) ↔
+      ∃ p, Count.proper E p ∧ Count.balance l p ∧ ∀ (u : V → Count.Col), Count.proper E u → Count.sameClasses u p)
+'Count.counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+Count.sharp {V : Type} (l : List V) (nd : l.Nodup) (full : ∀ (v : V), v ∈ l) (p : V → Count.Col)
+  (sur : ∀ (i : Count.Col), ∃ v, p v = i) (bal : Count.balance l p) (t r : Nat) (eq : l.length = 3 * t + r)
+  (lt : r < 3) : Count.number l (Count.success fun x y => p x ≠ p y) = 2 * ((3 - r) * 2 ^ t + r * 2 ^ (t + 1)) - 6
+'Count.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cycle.squared {n : Nat} (hn : 0 < n) (q : Nat) (h : n = 12 * q) :
+  (∀ (m : Count.Mask (Fin n)),
+      Cycle.Maximal hn m →
+        Cycle.score hn m = 3 * n / 2 ∧ MasksFull.Repair (Cycle.verts hn) (Cycle.graph hn) m (n / 3)) ∧
+    (∀ (m : Count.Mask (Fin n)), Count.success (Cycle.graph hn) m → Cycle.score hn m = 4 * n / 3) ∧
+      Count.number (Cycle.verts hn) (Count.success (Cycle.graph hn)) = 6 * 2 ^ (n / 3) - 6
+'Cycle.squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Merge.termination (s : Merge.State) (h : Merge.Valid s) : ∃ n t, Merge.Run s n t
+'Merge.termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+Merge.solve (q : Nat) (hq : 0 < q) {n : Nat} {t : Merge.State} (run : Merge.Run (Merge.start (12 * q)) n t) :
+  n = 12 * q - 3 ∧ t.reps.length = 3 ∧ Merge.RootLeaf t
+'Merge.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Radius.fee {V A : Type} [DecidableEq A] (l : List V) (p : V → A) (m : Count.Mask V) (a b : A) (ne : a ≠ b) :
+  MasksFull.Minimum (fun d => ∃ w, Radius.ok p w a b ∧ MasksFull.dist l m w = d) (Radius.pay l p m a b)
+'Radius.fee' depends on axioms: [propext, Quot.sound]
+Radius.radius {V A : Type} [DecidableEq A] (l : List V) (nd : l.Nodup) (p : V → A) (a b : A) (ne : a ≠ b)
+  (lo : ∀ (x y : A), x ≠ y → Radius.size l p a + Radius.size l p b ≤ Radius.size l p x + Radius.size l p y) :
+  MasksFull.Minimum (Radius.fixed l p) ((Radius.size l p a + Radius.size l p b) / 2)
+'Radius.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+Radius.small {V : Type} (l : List V) (nd : l.Nodup) (full : ∀ (x : V), x ∈ l) (E : V → V → Prop)
+  (chi : ∀ (p : V → Count.Col), Count.proper E p → ∀ (i : Count.Col), ∃ x, p x = i) (short : l.length ≤ 6) (r : Nat)
+  (h : Radius.adaptive l E r) : Radius.commit l E r
+'Radius.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Radius.seven :
+  MasksFull.Minimum (Radius.adaptive Radius.vs Radius.E7) 1 ∧ MasksFull.Minimum (Radius.commit Radius.vs Radius.E7) 2
+'Radius.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard.impossible (f : Hard.C → Hard.Hue) (h : ∀ (x y : Hard.C), y ∈ Hard.row x → f x ≠ f y) : False
+'Hard.impossible' depends on axioms: [propext]
+Hard.connected {n : Nat} (S : Hard.V n → Prop) (h : S (Hard.V.c 0)) (step : ∀ (x y : Hard.V n), Hard.E x y → S x → S y)
+  (x : Hard.V n) : S x
+'Hard.connected' depends on axioms: [propext, Quot.sound]
+Hard.regular {n : Nat} (x : Hard.V n) : Hard.Four x
+'Hard.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard.diamond {n : Nat} {x y z w : Hard.V n} (e : Hard.E x y) (a : Hard.E x z) (b : Hard.E y z) (d : Hard.E x w)
+  (f : Hard.E y w) : z = w
+'Hard.diamond' depends on axioms: [propext]
+Hard.allThree {n : Nat} (p : Hard.Pins n) (x : Hard.V n) : Hard.U p x ↔ ∀ (t : Hard.Hue), Hard.domain p x t
+'Hard.allThree' depends on axioms: [propext]
+Hard.safe {n : Nat} (d : Nat) (f : Nat → Hard.Hue) (x : Hard.V n) : ∃ t, Hard.domain (Hard.state d f) x t
+'Hard.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard.winner {n : Nat} (d : Nat) (f : Nat → Hard.Hue) (i : Hard.I n) (hi : ↑i = d + 1) :
+  Hard.best (Hard.state d f) (Hard.V.l i 1)
+'Hard.winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard.update {n : Nat} (d : Nat) (f : Nat → Hard.Hue) (i : Hard.I n) (hi : ↑i = d + 1) :
+  Hard.put (Hard.state d f) (Hard.V.l i 1) (f d) = Hard.state (d + 1) f
+'Hard.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard.reach {n : Nat} (d : Nat) (f : Nat → Hard.Hue) (b : d ≤ n) : Hard.Visit n (Hard.state d f)
+'Hard.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard.many (n : Nat) : ∃ F, (∀ (a : Fin (3 ^ n)), Hard.Visit n (F a)) ∧ ∀ (a b : Fin (3 ^ n)), F a = F b → a = b
+'Hard.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hard.exponential (n : Nat) :
+  (∀ (x y : Hard.V n), Hard.raw x = Hard.raw y → x = y) ∧
+    (∀ (t : Nat), (∃ x, Hard.raw x = t) ↔ t < 15 + 8 * (n + 1)) ∧
+      (∀ (x : Hard.V n), Hard.Four x ∧ ¬Hard.E x x) ∧
+        (∀ (x y : Hard.V n), Hard.E x y → Hard.E y x) ∧
+          (∀ (S : Hard.V n → Prop),
+              S (Hard.V.c 0) → (∀ (x y : Hard.V n), Hard.E x y → S x → S y) → ∀ (v : Hard.V n), S v) ∧
+            (∀ (x y z w : Hard.V n), Hard.E x y → Hard.E x z → Hard.E y z → Hard.E x w → Hard.E y w → z = w) ∧
+              (∀ (x y : Hard.V n), Hard.key x = Hard.key y → x = y) ∧
+                Hard.E (Hard.V.l 0 1) (Hard.V.r 0 1) ∧
+                  Hard.key (Hard.V.l 0 1) = 0 ∧
+                    Hard.key (Hard.V.r 0 1) = 1 ∧
+                      Hard.unsat n ∧
+                        ∃ F, (∀ (a : Fin (3 ^ n)), Hard.Visit n (F a)) ∧ ∀ (a b : Fin (3 ^ n)), F a = F b → a = b
+'Hard.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean proof build passed.

@@ -1,0 +1,16 @@
+degree, colors, singleton, oriented pair 4 3 80 16
+degree, colors, singleton, oriented pair 6 3 312 16
+degree, colors, singleton, oriented pair 6 4 312 16
+degree, colors, singleton, oriented pair 6 5 312 16
+ports, colors, words, rejected, width [2, 2, 2] 3 729 387 4
+ports, colors, words, rejected, width [2, 1, 2] 3 243 24 5
+ports, colors, words, rejected, width [1, 1, 2] 3 81 0 0
+ports, colors, words, rejected, width [1, 2, 2, 2] 3 2187 504 5
+ports, colors, words, rejected, width [0, 2, 2, 2] 3 729 48 6
+ports, colors, words, rejected, width [3, 3] 4 4096 144 6
+ports, colors, words, rejected, width [2, 1, 1, 2] 3 729 48 6
+partitions 3 1
+partitions 4 7
+partitions 5 36
+partitions 6 171
+partitions 7 813

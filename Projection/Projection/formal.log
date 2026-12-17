@@ -1,0 +1,609 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+Building Audit
+'Audit.omitOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.essential' depends on axioms: [Classical.choice]
+'Audit.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.improve' depends on axioms: [propext, Quot.sound]
+Building Branch
+'Branch.listDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Star
+'Star.fullScope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.sufficient' depends on axioms: [Quot.sound]
+Building Kernels
+'Extension.obstruction' does not depend on any axioms
+'Projection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.exactRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.recover' depends on axioms: [propext, Classical.choice]
+Building Next/Core
+'Core.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Next/Tree
+'Core.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Next/Gap
+'Gap.twoPartitions' depends on axioms: [propext, Quot.sound]
+'Gap.pairBound' depends on axioms: [propext, Quot.sound]
+'Gap.balanced' depends on axioms: [propext, Quot.sound]
+Building Canopy/Canopy
+'Canopy.dp' depends on axioms: [propext]
+'Canopy.reset' depends on axioms: [propext, Quot.sound]
+'Canopy.force' depends on axioms: [propext, Quot.sound]
+'Canopy.conflict' does not depend on any axioms
+'Canopy.width' depends on axioms: [propext, Quot.sound]
+Building Loop/Loop
+'Loop.encode' depends on axioms: [Classical.choice]
+'Loop.localSupport' does not depend on any axioms
+'Loop.triangle' does not depend on any axioms
+'Loop.tight' depends on axioms: [propext, Quot.sound]
+'Loop.closing' does not depend on any axioms
+Building Bounds/Horn
+'Horn.forced' depends on axioms: [propext, Quot.sound]
+'Horn.omitInput' depends on axioms: [propext, Quot.sound]
+'Horn.omitStart' does not depend on any axioms
+'Horn.omitEnd' does not depend on any axioms
+Building Bounds/Extremal
+'Extremal.upperBound' depends on axioms: [propext, Quot.sound]
+'Extremal.attainable' depends on axioms: [propext, Quot.sound]
+'Extremal.global' depends on axioms: [propext, Quot.sound]
+'Extremal.optimalTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building ForestDP
+Building Exact/Digital
+'Digital.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digital.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digital.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digital.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digital.rootValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digital.exactFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Digits
+'Digits.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digits.sumEq' depends on axioms: [propext, Quot.sound]
+'Digits.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Digits.splitValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Pivot
+Building Splits
+Building Center
+Building FourTree
+Building Minimal
+'Minimal.forcedDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Minimal.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Rows
+'Rows.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Width
+'Width.exactWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Transfer
+Building Census
+Building Span
+Building Realize
+Building Diameter
+Building PrimeWord
+Building Induced
+Building Extremum
+Building TransferResult
+Building Growth
+Building Convex
+Building LeafBridge
+Building Slots
+Building Address
+Building Decode
+Building Enumerate
+Building ListCount
+Building PortCount
+Building Polynomial
+Building Ring
+Building RingLower
+Building Triangle
+Building Replica
+Building General
+Building Bridge
+Building Power
+Building Asymptotic
+Building StatementCheck
+Minimal.degree {V C : Type} {E : V → V → Prop} (sym : ∀ (u v : V), E u v → E v u) (loop : ∀ (u : V), ¬E u u)
+  (tree : Minimal.Forest E) (L : V → C → Prop) (bad : ¬∃ g, Minimal.Colors E L (fun x => True) g)
+  (del : ∀ (x : V), ∃ g, Minimal.Colors E L (fun v => v ≠ x) g) (r : V) :
+  ∃ f, (∀ (i j : Subtype (E r)), f i = f j → i = j) ∧ ∀ (a : Subtype (L r)), ∃ i, f i = a
+'Minimal.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rows.lower {d : Nat} (hd : 2 ≤ d) (n : Nat) {I : Type} (l : I → Rows.End d → Prop) (p : I → List (Rows.Mid d → Prop))
+  (r : I → Rows.End d → Prop)
+  (desc :
+    ∀ (x : Rows.End d) (t : Rows.Tail d),
+      t.ms.length = n → (¬Rows.accepts x t ↔ ∃ i, Rows.matchesRow (l i) (p i) (r i) x t)) :
+  ∃ pick, ∀ (i j : Fin ((d + 1) * d ^ n)), pick i = pick j → i = j
+'Rows.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Digits.interval (a b k : Nat) (h : b ≤ a) :
+  Digits.total a + 2 * Digits.total b ≤ Digits.total (a + b) ∧
+    (a + b ≤ 2 ^ k → 2 * Digits.last k (a + b) ≤ 2 * Digits.last k a + Digits.last k b)
+'Digits.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Width.exactWidth {V P C : Type} {E : V → V → Prop} (atV : P → V) (T : Width.Tree E) (vs : List V)
+  (fin : ∀ (v : V), v ∈ vs) (base : C) (rich : Width.Rich C) (w : Nat) :
+  Projection.express (Width.relation E atV) (Width.small w) ↔
+    ∀ (x : P → C) (D : V → Prop),
+      Width.Crit E D (Width.lists atV x) → Width.small w (Width.tokens D (Width.lists atV x))
+'Width.exactWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Digits.splitValue (K k : Nat) (pos : 1 ≤ K) (lo : 3 * 2 ^ k ≤ 2 * (K + 2)) (hi : K + 2 ≤ 3 * 2 ^ k) :
+  (∀ (i j l : Nat),
+      Digital.splitOK K i j l →
+        2 * Digital.size Digits.A i j l + 2 ≤ Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)) ∧
+    ∃ i j l,
+      Digital.splitOK K i j l ∧
+        2 * Digital.size Digits.A i j l + 2 = Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)
+'Digits.splitValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.glue {b K s : Nat} {t : Nat → Extremal.Host b} {x : Nat → Nat} {j : Nat}
+  (kids : ∀ (i : Nat), i < b + 1 → Extremal.Peak (t i) (x i)) (hj : j < b + 1)
+  (low : ∀ (i : Nat), i < b + 1 → x j ≤ x i) (eq : s + x j = 1 + Extremal.total x (b + 1)) :
+  Extremal.Peak (Extremal.Host.node t) s ∧
+    (Extremal.Fits K (Extremal.Host.node t) ↔ (∀ (i : Nat), i < b + 1 → Extremal.Fits K (t i)) ∧ s + x j ≤ K)
+'Extremal.glue' depends on axioms: [propext, Quot.sound]
+Extremal.correspondence {b K s m : Nat} :
+  Extremal.Realizes b K s m ↔ ∃ t, Extremal.Fits K t ∧ Extremal.Peak t s ∧ Extremal.size t = m
+'Extremal.correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.recurrence {b K : Nat} (pos : 0 < b) (k : 0 < K) :
+  ∃ F M,
+    Extremal.Table b K F ∧
+      (∀ (s : Nat),
+          s ≤ K →
+            (∃ t, Extremal.Fits K t ∧ Extremal.Peak t s ∧ Extremal.size t = F s) ∧
+              ∀ (t : Extremal.Host b), Extremal.Fits K t → Extremal.Peak t s → Extremal.size t ≤ F s) ∧
+        (∀ (s : Nat), s < K → F s ≤ M) ∧
+          (∃ s, s < K ∧ F s = M) ∧
+            (∀ (t : Extremal.Host b), Extremal.Whole K t → 1 + Extremal.size t ≤ 1 + M) ∧
+              ∃ t, Extremal.Whole K t ∧ 1 + Extremal.size t = 1 + M
+'Extremal.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.half {b a : Nat} (pos : 0 < b) {t : Extremal.Host b} (h : Extremal.Inside t a) :
+  ∃ u, Extremal.Take t u ∧ a + 1 ≤ 2 * u
+'Extremal.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.centerCap {b s a : Nat} (pos : 0 < b) {t : Extremal.Host b} (p : Extremal.Peak t s) (h : Extremal.Inside t a) :
+  a + 1 ≤ 2 * s
+'Extremal.centerCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.pivot {b K : Nat} {p : Extremal.Host b} {t : Nat → Extremal.Host b} {j : Nat} (hj : j < b + 1)
+  (h : Extremal.Cut K p (Extremal.Host.node t)) :
+  Extremal.Cut K (Extremal.Host.node (Extremal.replaceAt t j p)) (t j) ∧
+    Extremal.size (Extremal.Host.node (Extremal.replaceAt t j p)) + Extremal.size (t j) =
+      Extremal.size p + Extremal.size (Extremal.Host.node t)
+'Extremal.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.center {b K : Nat} {t : Extremal.Host b} (k : 0 < K) (h : Extremal.Whole K t) :
+  ∃ a u,
+    (Extremal.Walk (Extremal.leaf b) t a (Extremal.Host.node u) ∨
+        Extremal.Walk t (Extremal.leaf b) a (Extremal.Host.node u)) ∧
+      Extremal.Central K a u ∧ Extremal.size a + Extremal.size (Extremal.Host.node u) = 1 + Extremal.size t
+'Extremal.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.exactCenter {b K : Nat} (k : 0 < K) (m : Nat) :
+  (∃ t, Extremal.Whole K t ∧ 1 + Extremal.size t = m) ↔
+    ∃ p t, Extremal.Central K p t ∧ Extremal.size p + Extremal.size (Extremal.Host.node t) = m
+'Extremal.exactCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.optExists {b : Nat} (pos : b > 0) : ∃ A, Extremal.Opt b A
+'Extremal.optExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.increase {b : Nat} {A : Nat → Nat} (pos : b > 0) (o : Extremal.Opt b A) (s : Nat) : A s < A (s + 1)
+'Extremal.increase' depends on axioms: [propext, Quot.sound]
+Extremal.branchUpper {b s : Nat} {A : Nat → Nat} (o : Extremal.Opt b A) {x : Nat → Nat} (l : Extremal.Legal b s s x)
+  (w : Extremal.Sat b s x) : Extremal.value b A x ≤ A s
+'Extremal.branchUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.branchMax {b s : Nat} {A : Nat → Nat} (pos : 0 < b) (o : Extremal.Opt b A) {t : Nat → Extremal.Host b}
+  (p : Extremal.Peak (Extremal.Host.node t) s) (e : Extremal.size (Extremal.Host.node t) = A s) :
+  ∃ x, Extremal.MatchPeaks b t x ∧ Extremal.Ideal b A t x ∧ Extremal.Wins b s s A x ∧ Extremal.value b A x = A s
+'Extremal.branchMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.branchHit {b s : Nat} {A : Nat → Nat} (pos : 0 < b) (o : Extremal.Opt b A) (hs : 0 < s) :
+  ∃ x, Extremal.Tight b s s x ∧ Extremal.value b A x = A s
+'Extremal.branchHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.reconstruct {b s : Nat} {A : Nat → Nat} (pos : 0 < b) (o : Extremal.Opt b A) {t : Nat → Extremal.Host b}
+  {x : Nat → Nat} (hs : 0 < s) (h : Extremal.MatchPeaks b t x) (i : Extremal.Ideal b A t x)
+  (w : Extremal.Wins b s s A x) : Extremal.Peak (Extremal.Host.node t) s ∧ Extremal.size (Extremal.Host.node t) = A s
+'Extremal.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.getMax {b K : Nat} (pos : 0 < b) (k : 0 < K) : ∃ M, Extremal.OrderMax b K M
+'Extremal.getMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.centerUpper {b K M : Nat} {A : Nat → Nat} (pos : 0 < b) (o : Extremal.Opt b A) (g : Extremal.OrderMax b K M)
+  {x : Nat → Nat} (l : Extremal.Legal (b + 1) (K / 2) K x) : Extremal.value (b + 1) A x ≤ M
+'Extremal.centerUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.centerHit {b K M : Nat} {A : Nat → Nat} (pos : 0 < b) (k : 0 < K) (o : Extremal.Opt b A)
+  (g : Extremal.OrderMax b K M) : ∃ x, Extremal.Tight (b + 1) (K / 2) K x ∧ Extremal.value (b + 1) A x = M
+'Extremal.centerHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.allTrees {b K M : Nat} {A : Nat → Nat} (pos : 0 < b) (k : 0 < K) (o : Extremal.Opt b A)
+  (g : Extremal.OrderMax b K M) {t : Extremal.Host b} (h : Extremal.Whole K t) (e : 1 + Extremal.size t = M) :
+  ∃ p u x,
+    (Extremal.Walk (Extremal.leaf b) t p (Extremal.Host.node u) ∨
+        Extremal.Walk t (Extremal.leaf b) p (Extremal.Host.node u)) ∧
+      Extremal.Central K p u ∧
+        Extremal.MatchPeaks (b + 1) (Extremal.prepend p u) x ∧
+          Extremal.Ideal (b + 1) A (Extremal.prepend p u) x ∧
+            Extremal.Wins (b + 1) (K / 2) K A x ∧ Extremal.value (b + 1) A x = M
+'Extremal.allTrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.assemble {b K M : Nat} {A : Nat → Nat} (pos : 0 < b) (k : 0 < K) (o : Extremal.Opt b A)
+  (g : Extremal.OrderMax b K M) {t : Nat → Extremal.Host b} {x : Nat → Nat} (u : Extremal.MatchPeaks (b + 1) t x)
+  (i : Extremal.Ideal (b + 1) A t x) (w : Extremal.Wins (b + 1) (K / 2) K A x) :
+  (Extremal.Central K (t 0) fun j => t (j + 1)) ∧ Extremal.Cost (b + 1) t = M
+'Extremal.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.rootedFour {A : Nat → Nat} (o : Extremal.Opt 2 A) : Digital.RootOpt fun i => ↑(A i)
+'Extremal.rootedFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.digitBranch {A : Nat → Nat} (o : Extremal.Opt 2 A) (i : Nat) : ↑(A i) = Digits.A i
+'Extremal.digitBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.fourFormula {K M : Nat} (k : Nat) (p : 1 ≤ K) (g : Extremal.OrderMax 2 K M) (lo : 3 * 2 ^ k ≤ 2 * (K + 2))
+  (hi : K + 2 ≤ 3 * 2 ^ k) : 2 * ↑M + 2 = Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)
+'Extremal.fourFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extremal.fourTree {K : Nat} (p : 1 ≤ K) :
+  ∃ M k,
+    Extremal.OrderMax 2 K M ∧
+      3 * 2 ^ k ≤ 2 * (K + 2) ∧
+        2 * (K + 2) < 3 * 2 ^ (k + 1) ∧ 2 * ↑M + 2 = Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)
+'Extremal.fourTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer.enlarge {V : Type} {E : V → V → Prop} {vs : List V} {F B : V → Prop} {q : Nat} {p : V → Nat} (T : Width.Tree E)
+  (nd : vs.Nodup) (fin : ∀ (x : V), x ∈ vs) (hq : 2 ≤ q) (co : Width.Conn E B) (sub : ∀ (v : V), B v → F v)
+  (small : ∀ (v : V), B v → Transfer.deg vs E B v ≤ q - 1) (ports : ∀ (v : V), F v → q ≤ Transfer.deg vs E F v + p v) :
+  ∃ A,
+    Transfer.Frame vs E F B q p A ∧
+      Transfer.number vs B ≤ Transfer.number vs A ∧ ∀ (v : V), A v → q ≤ Transfer.deg vs E A v + p v
+'Transfer.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Transfer.transferCap {V : Type} {E : V → V → Prop} {vs : List V} {F B : V → Prop} {q : Nat} {p : V → Nat}
+  (T : Width.Tree E) (nd : vs.Nodup) (fin : ∀ (x : V), x ∈ vs) (hq : 2 ≤ q)
+  (ports : ∀ (v : V), F v → q ≤ Transfer.deg vs E F v + p v) (K : Nat)
+  (bound :
+    ∀ (A : V → Prop),
+      Width.Conn E A →
+        (∃ v, A v) →
+          (∀ (v : V), A v → Transfer.deg vs E A v ≤ Transfer.limit q (p v)) →
+            (∀ (v : V), A v → q ≤ Transfer.deg vs E A v + p v) → Transfer.number vs A ≤ K)
+  (co : Width.Conn E B) (nonempty : ∃ v, B v) (sub : ∀ (v : V), B v → F v)
+  (small : ∀ (v : V), B v → Transfer.deg vs E B v ≤ q - 1) : Transfer.number vs B ≤ K
+'Transfer.transferCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.degreeSum {V : Type} {E : V → V → Prop} {F : V → Prop} (u : Census.Universe V) (T : Width.Tree E)
+  (c : Width.Conn E F) (ne : ∃ v, F v) : Census.card (Census.grid u u) (Census.arcs E F) + 2 = 2 * Census.card u F
+'Census.degreeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.localDegree {V C : Type} {E : V → V → Prop} {F : V → Prop} {L : V → C → Prop} (u : Census.Universe V)
+  (w : Census.Universe C) (T : Width.Tree E) (a : C) (h : Width.Crit E F L) (x : V) (fx : F x) :
+  Transfer.deg u.xs E F x = Census.card w (L x)
+'Census.localDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.criticalCount {V C : Type} {E : V → V → Prop} {F : V → Prop} {L : V → C → Prop} (u : Census.Universe V)
+  (w : Census.Universe C) (T : Width.Tree E) (a : C) (q : 2 ≤ w.xs.length) (h : Width.Crit E F L) :
+  Census.card (Census.grid u w) (Width.tokens F L) = (w.xs.length - 2) * Census.card u F + 2
+'Census.criticalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.construct {V C : Type} {E : V → V → Prop} {F : V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (T : Width.Tree E) (a : C) (co : Width.Conn E F) (ne : ∃ v, F v)
+  (cap : ∀ (v : V), F v → Transfer.deg u.xs E F v ≤ w.xs.length) : ∃ L, Width.Crit E F L
+'Census.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.visible {V C P : Type} {E : V → V → Prop} {F : V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (a : C) (atV : P → V) :
+  (∃ x, Width.Crit E F (Width.lists atV x)) ↔ Census.Eligible u E w.xs.length (Census.ports z atV) F
+'Census.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.generalWidth {V C P : Type} {E : V → V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (a : C) (rich : Width.Rich C) (q : 2 ≤ w.xs.length) (atV : P → V)
+  (r : Nat) :
+  Projection.express (Width.relation E atV) (Width.small r) ↔
+    ∀ (F : V → Prop),
+      Census.Eligible u E w.xs.length (Census.ports z atV) F → (w.xs.length - 2) * Census.card u F + 2 ≤ r
+'Census.generalWidth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.diameter {V : Type} {E : V → V → Prop} (u : Census.Universe V) (T : Width.Tree E) {h : Nat}
+  (m : Census.Maximum u E 3 h) : ∃ d, Census.Diameter E d ∧ h = d + 1
+'Census.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.subcubic {V : Type} {E : V → V → Prop} (u : Census.Universe V) (T : Width.Tree E) {q h : Nat}
+  (m : Census.Maximum u E q h) (l : 4 ≤ q) (d : ∀ (x : V), Transfer.deg u.xs E (fun x => True) x ≤ 3) : h = u.xs.length
+'Census.subcubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.exactTree {C V P : Type} {E : V → V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (v : V) (q : 3 ≤ w.xs.length) (loc : P → V)
+  (orig : Census.Original u E w.xs.length (Census.ports z loc)) :
+  ∃ h,
+    Census.Maximum u E w.xs.length h ∧
+      (∀ (r : Nat), Projection.express (Width.relation E loc) (Width.small r) ↔ (w.xs.length - 2) * h + 2 ≤ r) ∧
+        (w.xs.length = 3 → ∃ d, Census.Diameter E d ∧ h = d + 1 ∧ (w.xs.length - 2) * h + 2 = d + 3) ∧
+          (4 ≤ w.xs.length → (∀ (x : V), Transfer.deg u.xs E (fun x => True) x ≤ 3) → h = u.xs.length)
+'Census.exactTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.completion {V C P : Type} {E : V → V → Prop} {loc : P → V} {x : P → C} {S : P → Prop} (rich : Width.Rich C) :
+  Census.extendible E loc x S ↔ ∃ y, Width.relation E loc y ∧ Projection.agree S x y
+'Census.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.essential {V C P : Type} {E : V → V → Prop} {F : V → Prop} {loc : P → V} {x : P → C} {S : P → Prop}
+  (h : Census.Prime E loc x S) (k : Width.Crit E F (Census.avail loc x S)) (i : P) (si : S i) :
+  F (loc i) ∧ ∀ (j : P), S j → loc j = loc i → x j = x i → j = i
+'Census.essential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.exponent {V C P : Type} {E : V → V → Prop} {F : V → Prop} {loc : P → V} {x : P → C} {S : P → Prop}
+  (u : Census.Universe V) (w : Census.Universe C) (z : Census.Universe P) (T : Width.Tree E) (a : C)
+  (q : 2 ≤ w.xs.length) (h : Census.Prime E loc x S) (k : Width.Crit E F (Census.avail loc x S)) :
+  Census.card z S = (w.xs.length - 2) * Census.card u F + 2
+'Census.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.fullSize {V C P : Type} {E : V → V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (a : C) (q : 3 ≤ w.xs.length) (loc : P → V) (v : V)
+  (orig : Census.Original u E w.xs.length (Census.ports z loc)) :
+  ∃ x S, Census.Prime E loc x S ∧ Census.card z S = (w.xs.length - 2) * u.xs.length + 2
+'Census.fullSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.reduce {V C P : Type} {E : V → V → Prop} {loc : P → V} {x : P → C} {S : P → Prop} (u : Census.Universe V)
+  (w : Census.Universe C) (z : Census.Universe P) (T : Width.Tree E) (a : C) (rich : Width.Rich C) (q : 3 ≤ w.xs.length)
+  (K : Nat) (d : Projection.express (Width.relation E loc) (Width.small ((w.xs.length - 2) * K + 2)))
+  (h : Census.Prime E loc x S) :
+  ∃ F, Census.Feasible u E w.xs.length K F ∧ Census.card z S = (w.xs.length - 2) * Census.card u F + 2
+'Census.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.induced {V : Type} {E : V → V → Prop} {F : V → Prop} {u : Census.Universe V} {q K : Nat} (T : Width.Tree E)
+  (f : Census.Feasible u E q K F) :
+  Width.Tree (Width.subE E F) ∧ Census.Feasible (Census.cut u F) (Width.subE E F) q K fun x => True
+'Census.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.originalPorts {V : Type} {E : V → V → Prop} {q : Nat} (u : Census.Universe V)
+  (d : ∀ (v : V), Transfer.deg u.xs E (fun x => True) v ≤ q) : ∃ P z loc, Census.Original u E q (Census.ports z loc)
+'Census.originalPorts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.boundedOrder {V : Type} {E : V → V → Prop} {u : Census.Universe V} {q K : Nat} (T : Width.Tree E) (q3 : 3 ≤ q)
+  (h : Census.Feasible u E q K fun x => True) : u.xs.length ≤ Census.volume q K
+'Census.boundedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.existsLargest {q K : Nat} (q3 : 3 ≤ q) (k : 1 ≤ K) : ∃ N, Census.Largest q K N
+'Census.existsLargest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.upperWord {V C P : Type} {E : V → V → Prop} {K : Nat} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (a : C) (rich : Width.Rich C) (q3 : 3 ≤ w.xs.length) {N : Nat}
+  (g : Census.Largest w.xs.length K N) {loc : P → V} (d : Census.Budget w K E loc) {x : P → C} {S : P → Prop}
+  (h : Census.Prime E loc x S) : Census.card z S ≤ (w.xs.length - 2) * N + 2
+'Census.upperWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.attainWord {C : Type} {K : Nat} (w : Census.Universe C) (a : C) (rich : Width.Rich C) (q3 : 3 ≤ w.xs.length)
+  {N : Nat} (g : Census.Largest w.xs.length K N) :
+  ∃ V P u z E loc x S,
+    Width.Tree E ∧
+      Census.Original u E w.xs.length (Census.ports z loc) ∧
+        Census.Budget w K E loc ∧ Census.Prime E loc x S ∧ Census.card z S = (w.xs.length - 2) * N + 2
+'Census.attainWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.extremalTransfer {C : Type} (w : Census.Universe C) (q : 3 ≤ w.xs.length) (K : Nat) (k : 1 ≤ K) :
+  ∃ N, Census.Largest w.xs.length K N ∧ Census.Sharp w ((w.xs.length - 2) * K + 2) ((w.xs.length - 2) * N + 2)
+'Census.extremalTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.arbitraryBudget {C : Type} (w : Census.Universe C) (q : 3 ≤ w.xs.length) (W : Nat) (l : w.xs.length ≤ W) :
+  ∃ N, Census.Largest w.xs.length ((W - 2) / (w.xs.length - 2)) N ∧ Census.Sharp w W ((w.xs.length - 2) * N + 2)
+'Census.arbitraryBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Growth.fullPeak {b : Nat} (p : 1 ≤ b) (t : Nat) :
+  Extremal.Peak (Growth.full b t) (Growth.geom b t) ∧
+    ∀ (K : Nat), Extremal.Fits K (Growth.full b (t + 1)) ↔ Growth.cap b t ≤ K
+'Growth.fullPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Growth.order (b t : Nat) : Extremal.size (Growth.full b t) = Growth.geom (b + 1) t
+'Growth.order' depends on axioms: [propext]
+Growth.scales {b K M : Nat} (p : 2 ≤ b) (k : 1 ≤ K) (g : Extremal.OrderMax b K M) :
+  ∃ t,
+    Growth.cap b t ≤ K ∧
+      K < Growth.cap b (t + 1) ∧
+        Growth.geom (b + 1) (t + 1) ≤ M ∧
+          (b - 1) * Growth.geom b t + 1 = b ^ t ∧ b * Growth.geom (b + 1) (t + 1) + 1 = (b + 1) ^ (t + 1)
+'Growth.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+Growth.sumBound {b : Nat} {f : Nat → Nat} (p : 1 ≤ b) (e : Growth.Envelope b f) (x : Nat → Nat)
+  (l : ∀ (i : Nat), i < b → x 0 ≤ x (i + 1)) :
+  Extremal.total (fun i => f (x i)) (b + 1) ≤ f (Extremal.total (fun i => x (i + 1)) b)
+'Growth.sumBound' depends on axioms: [propext, Quot.sound]
+Growth.upperScale {b K M : Nat} {f : Nat → Nat} (p : 1 ≤ b) (e : Growth.Envelope b f) (g : Extremal.OrderMax b K M) :
+  M ≤ 1 + f (K - 1)
+'Growth.upperScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Growth.quadratic {b K M : Nat} (p : 2 ≤ b) (g : Extremal.OrderMax b K M) : M ≤ 1 + (K - 1) * (K - 1)
+'Growth.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.peel {V : Type} {E : V → V → Prop} {D : V → Prop} (u : Census.Universe V) (T : Width.Tree E) (c : Width.Conn E D)
+  (ne : ∃ v, D v) : (∃ x, D = fun v => v = x) ∨ ∃ A x y, Census.Tip E A x y ∧ D = Census.addLeaf A x
+'Census.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.splitWalk {V : Type} {E : V → V → Prop} {D : V → Prop} {x y : V} (T : Width.Tree E) (p : Census.Tip E D x y)
+  {B : V → Prop} (s : ∀ (v : V), B v → Census.addLeaf D x v) {a b : V} (da : D a) (w : Width.Walk E B a b) :
+  D b ∧ Width.Walk E (fun v => B v ∧ D v) a b ∨ b = x ∧ Width.Walk E (fun v => B v ∧ D v) a y
+'Census.splitWalk' does not depend on any axioms
+Census.leafBudget {V : Type} {E : V → V → Prop} {D : V → Prop} {x y : V} {K : Nat} (u : Census.Universe V)
+  (T : Width.Tree E) (p : Census.Tip E D x y) :
+  Census.Feasible u E 4 K (Census.addLeaf D x) ↔
+    Census.Feasible u E 4 K D ∧ Transfer.deg u.xs E D y ≤ 3 ∧ Census.RootBudget u E D y K
+'Census.leafBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.peeledOrder {K n : Nat} (h : 1 < n) : Census.Candidate 4 K n ↔ Census.Peeled K n
+'Census.peeledOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.fourConditional {K : Nat} {C : Type} (w : Census.Universe C) (q : w.xs.length = 4) (W : Nat) (l : 4 ≤ W)
+  (e : K = (W - 2) / 2) (bridge : ∀ (n : Nat), 1 < n → (Census.Peeled K n ↔ Census.Encoded K n)) :
+  ∃ N k,
+    Census.Largest 4 K N ∧
+      Census.Sharp w W (2 * N + 2) ∧
+        3 * 2 ^ k ≤ 2 * (K + 2) ∧
+          2 * (K + 2) < 3 * 2 ^ (k + 1) ∧ 2 * ↑N + 2 = Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)
+'Census.fourConditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.smallOrder {q K n : Nat} (l : K < q) (h : Census.Candidate q K n) : n ≤ K
+'Census.smallOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.firstBudgets {C : Type} (w : Census.Universe C) (q : w.xs.length = 4) (W : Nat) (l : 4 ≤ W) (r : W ≤ 5) :
+  Census.Largest 4 ((W - 2) / 2) 1 ∧ Census.Sharp w W 4 ∧ 4 = Digits.total 2 + Digits.total ((W - 2) / 2 + 2 - 2)
+'Census.firstBudgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.universeSize (n : Nat) : ∃ V u, u.xs.length = n
+'Census.universeSize' depends on axioms: [propext, Quot.sound]
+Census.smallExact {q K : Nat} (p : 1 ≤ K) (l : K < q) : Census.Largest q K K
+'Census.smallExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Census.smallFour {C : Type} (w : Census.Universe C) (q : w.xs.length = 4) (W : Nat) (l : 4 ≤ W) (r : W ≤ 9) :
+  let K := (W - 2) / 2;
+  Census.Largest 4 K K ∧ Census.Sharp w W (2 * K + 2) ∧ 2 * ↑K + 2 = Digits.total 2 + Digits.total (K + 2 - 2)
+'Census.smallFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.partition {V : Type} {E : V → V → Prop} {D : V → Prop} {r : V} (u : Census.Universe V) (T : Width.Tree E)
+  (d : Width.Conn E D) (dr : D r) (h : Transfer.deg u.xs E D r ≤ 3) : ∃ c S, Slots.Fan E D r c S
+'Slots.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.count {V : Type} {E : V → V → Prop} {D : V → Prop} {r : V} {c : Nat → V} {S A : Nat → V → Prop}
+  (u : Census.Universe V) (f : Slots.Fan E D r c S) (s : ∀ (i : Nat), i < 3 → ∀ (v : V), A i v → S i v) :
+  Census.card u (Slots.merge r A) = 1 + Extremal.total (fun i => Census.card u (A i)) 3
+'Slots.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.assemble {V : Type} {E : V → V → Prop} {D : V → Prop} {r : V} {c : Nat → V} {S A : Nat → V → Prop}
+  (u : Census.Universe V) (T : Width.Tree E) (f : Slots.Fan E D r c S) {y : Nat → Nat}
+  (p : ∀ (i : Nat), i < 3 → Slots.Pick u E (S i) (c i) (y i) (A i)) :
+  (∀ (v : V), Slots.merge r A v → D v) ∧
+    Census.card u (Slots.merge r A) = 1 + Extremal.total y 3 ∧
+      Census.Bounded u E 4 (Slots.merge r A) ∧ ((∃ i, i < 3 ∧ y i = 0) → Transfer.deg u.xs E (Slots.merge r A) r ≤ 2)
+'Slots.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.encode {V : Type} {E : V → V → Prop} (u : Census.Universe V) (T : Width.Tree E) (D : V → Prop) (r : V)
+  (co : Width.Conn E D) (dr : D r) (cap : ∀ (v : V), D v → Transfer.deg u.xs E D v ≤ 4)
+  (l : Transfer.deg u.xs E D r ≤ 3) : ∃ t, Slots.Sound u E D r t
+'Slots.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.forwardOrder {K n : Nat} (k : 1 ≤ K) (h : Census.Peeled K n) : Census.Encoded K n
+'Slots.forwardOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.fourUpper {C : Type} (w : Census.Universe C) (q : w.xs.length = 4) (W : Nat) (l : 4 ≤ W) (K : Nat)
+  (e : K = (W - 2) / 2) :
+  ∃ N k,
+    Census.Largest 4 K N ∧
+      Census.Sharp w W (2 * N + 2) ∧
+        3 * 2 ^ k ≤ 2 * (K + 2) ∧
+          2 * (K + 2) < 3 * 2 ^ (k + 1) ∧ 2 * ↑N + 2 ≤ Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)
+'Slots.fourUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.addressTree : Width.Tree Slots.Link
+'Slots.addressTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.model {F : Slots.Addr → Prop} (t : Extremal.Host 2) (r : Subtype F)
+  (s : ∀ (v : Slots.Addr), Slots.mem t r.val v → F v) : Slots.Model (Width.subE Slots.Link F) (Slots.set F t r.val) r t
+'Slots.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.complete {V : Type} {E : V → V → Prop} {D : V → Prop} {r : V} (u : Census.Universe V) (T : Width.Tree E)
+  {t : Extremal.Host 2} (m : Slots.Model E D r t) : Slots.Complete u E D r t
+'Slots.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.reverseOrder {K n : Nat} (l : 1 < n) (h : Census.Encoded K n) : Census.Peeled K n
+'Slots.reverseOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.equivalence {K n : Nat} (k : 1 ≤ K) (l : 1 < n) : Census.Peeled K n ↔ Census.Encoded K n
+'Slots.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.fourExact {C : Type} (w : Census.Universe C) (q : w.xs.length = 4) (W : Nat) (l : 4 ≤ W) (K : Nat)
+  (e : K = (W - 2) / 2) :
+  ∃ N k,
+    Census.Largest 4 K N ∧
+      Census.Sharp w W (2 * N + 2) ∧
+        3 * 2 ^ k ≤ 2 * (K + 2) ∧
+          2 * (K + 2) < 3 * 2 ^ (k + 1) ∧ 2 * ↑N + 2 = Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)
+'Slots.fourExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Slots.fourBudget {C : Type} (w : Census.Universe C) (q : w.xs.length = 4) (K : Nat) (l : 1 ≤ K) :
+  ∃ N k,
+    Census.Largest 4 K N ∧
+      Census.Sharp w (2 * K + 2) (2 * N + 2) ∧
+        3 * 2 ^ k ≤ 2 * (K + 2) ∧
+          2 * (K + 2) < 3 * 2 ^ (k + 1) ∧ 2 * ↑N + 2 = Digits.total (2 ^ k) + Digits.total (K + 2 - 2 ^ k)
+'Slots.fourBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.blocks {X Y : Type} (l : List X) (d : l.Nodup) (R : X → Y → Prop) (f : X → Nat)
+  (a : ∀ (x : X), x ∈ l → EnumTree.Amount (R x) (f x))
+  (j : ∀ (x y : X), x ∈ l → y ∈ l → ∀ (z : Y), R x z → R y z → x = y) :
+  EnumTree.Amount (fun z => ∃ x, x ∈ l ∧ R x z) (EnumTree.sum f l)
+'EnumTree.blocks' depends on axioms: [propext, Quot.sound]
+EnumTree.fibres {X Y : Type} {n m : Nat} {p : X → Prop} {q : Y → Prop} (b : EnumTree.Amount p n) (R : X → Y → Prop)
+  (a : ∀ (x : X), p x → EnumTree.Amount (R x) m) (j : ∀ (x y : X), p x → p y → ∀ (z : Y), R x z → R y z → x = y)
+  (e : ∀ (z : Y), q z ↔ ∃ x, p x ∧ R x z) : EnumTree.Amount q (n * m)
+'EnumTree.fibres' depends on axioms: [propext, Quot.sound]
+EnumTree.hull {V : Type} {E : V → V → Prop} {F D : V → Prop} (u : Census.Universe V) (T : Width.Tree E)
+  (co : Width.Conn E D) (ne : ∃ v, D v) (g : ∀ (v : V), F v → ¬D v → 2 ≤ Transfer.deg u.xs E F v) (v : V) : F v → D v
+'EnumTree.hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.invert {V C : Type} {E : V → V → Prop} {D : V → Prop} {x y : V} (T : Width.Tree E) (p : Census.Tip E D x y)
+  (a : C) {M : V → C → Prop} (h : EnumTree.Good E (Census.addLeaf D x) M) :
+  ∃ L, EnumTree.Good E D L ∧ ∃ b, ¬L y b ∧ EnumTree.put x y L b = M
+'EnumTree.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.recover {V C : Type} {E : V → V → Prop} {D : V → Prop} {L : V → C → Prop} {x y : V} (p : Census.Tip E D x y)
+  {M : V → C → Prop} {a b : C} (h : EnumTree.Good E D L) (g : EnumTree.Good E D M) (l : ¬L y a) (m : ¬M y b)
+  (e : EnumTree.put x y L a = EnumTree.put x y M b) : L = M ∧ a = b
+'EnumTree.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.listFormula {V C : Type} {E : V → V → Prop} {F : V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (T : Width.Tree E) (a : C) (co : Width.Conn E F) (r : V) (fr : F r) :
+  EnumTree.Amount (EnumTree.Good E F) (EnumTree.prod (EnumTree.factor u E w.xs.length r F) u.xs)
+'EnumTree.listFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.freeCount {V C P : Type} {loc : P → V} {R : V × C → Prop} {W : P → C → Prop} (w : Census.Universe C)
+  (z : Census.Universe P) (d : EnumTree.Display loc R W) (v : V) :
+  Census.card z (EnumTree.free loc W v) = Census.ports z loc v - Census.card w fun c => R (v, c)
+'EnumTree.freeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.portFormula {V C P : Type} (u : Census.Universe V) (w : Census.Universe C) (z : Census.Universe P)
+  (loc : P → V) (R : V × C → Prop) :
+  EnumTree.Amount (EnumTree.Display loc R)
+    (EnumTree.prod (fun v => EnumTree.fall (Census.ports z loc v) (Census.card w fun c => R (v, c))) u.xs)
+'EnumTree.portFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.meaning {V C P : Type} (E : V → V → Prop) (loc : P → V) (x : P → C) (S : P → Prop) :
+  (EnumTree.Word E loc fun i c => S i ∧ x i = c) ↔ Census.Prime E loc x S
+'EnumTree.meaning' depends on axioms: [propext, Quot.sound]
+EnumTree.uniqueCore {V C P : Type} {E : V → V → Prop} {loc : P → V} {F D : V → Prop} {W : P → C → Prop}
+  (u : Census.Universe V) (w : Census.Universe C) (T : Width.Tree E) (a : C) (q : 2 ≤ w.xs.length)
+  (h : EnumTree.Class E loc F W) (k : EnumTree.Class E loc D W) : F = D
+'EnumTree.uniqueCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.multiplicity {V C P : Type} {E : V → V → Prop} {F : V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (a : C) (rich : Width.Rich C) (loc : P → V) (co : Width.Conn E F) (r : V)
+  (fr : F r) : EnumTree.Amount (EnumTree.Class E loc F) (EnumTree.weight u E w.xs.length (Census.ports z loc) F r)
+'EnumTree.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.polynomial {V C P : Type} {E : V → V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (q : 3 ≤ w.xs.length) (loc : P → V) (l : List (V → Prop)) (nd : l.Nodup)
+  (all : ∀ (F : V → Prop), F ∈ l ↔ EnumTree.Admitted u E w.xs.length (Census.ports z loc) F) (root : (V → Prop) → V)
+  (hr : ∀ (F : V → Prop), F ∈ l → F (root F)) (k : Nat) :
+  EnumTree.Amount (fun W => EnumTree.Word E loc W ∧ Census.card z (EnumTree.used W) = k)
+    (EnumTree.sum (EnumTree.coefficient u E w.xs.length (Census.ports z loc) root k) l)
+'EnumTree.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+EnumTree.fallingFactorial (a b : Nat) (h : b ≤ a) :
+  EnumTree.fall a b * EnumTree.factorial (a - b) = EnumTree.factorial a
+'EnumTree.fallingFactorial' depends on axioms: [propext, Quot.sound]
+EnumTree.allCoefficients {V C P : Type} {E : V → V → Prop} (u : Census.Universe V) (w : Census.Universe C)
+  (z : Census.Universe P) (T : Width.Tree E) (v : V) (q : 3 ≤ w.xs.length) (loc : P → V) :
+  ∃ l root,
+    l.Nodup ∧
+      (∀ (F : V → Prop), F ∈ l ↔ EnumTree.Admitted u E w.xs.length (Census.ports z loc) F) ∧
+        (∀ (F : V → Prop), F ∈ l → F (root F)) ∧
+          ∀ (k : Nat),
+            EnumTree.Amount (fun W => EnumTree.Word E loc W ∧ Census.card z (EnumTree.used W) = k)
+              (EnumTree.sum (EnumTree.coefficient u E w.xs.length (Census.ports z loc) root k) l)
+'EnumTree.allCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.glue {n : Nat} {C P : Type} {loc : P → Fin n} {x : P → C} {S : P → Prop} (p : Census.Prime Ring.edge loc x S)
+  {i j : Fin n} (o : ↑i < ↑j) (e : ¬Ring.edge i j) {a b : C} (l : Ring.fixed loc x S i a) (r : Ring.fixed loc x S j b)
+  {v w : P} (sv : S v) (sw : S w) (hv : loc v = Ring.nextV i) (hw : loc w = Ring.nextV j) : False
+'Ring.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.primeBound {n : Nat} {C P : Type} {loc : P → Fin n} {x : P → C} {S : P → Prop} (u : Census.Universe (Fin n))
+  (len : u.xs.length = n) (hn : 3 ≤ n) (w : Census.Universe C) (z : Census.Universe P) (q : 3 ≤ w.xs.length)
+  (orig : ∀ (i : Fin n), Census.ports z loc i = w.xs.length - 1) (p : Census.Prime Ring.edge loc x S) :
+  Census.card z S ≤ Ring.target n w.xs.length
+'Ring.primeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.upper {n : Nat} {C P : Type} {loc : P → Fin n} (u : Census.Universe (Fin n)) (len : u.xs.length = n) (hn : 3 ≤ n)
+  (w : Census.Universe C) (z : Census.Universe P) (q : 3 ≤ w.xs.length)
+  (orig : ∀ (i : Fin n), Census.ports z loc i = w.xs.length - 1) :
+  Projection.express (Width.relation Ring.edge loc) (Width.small (Ring.target n w.xs.length))
+'Ring.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.longLower {n k : Nat} {C P : Type} {loc : P → Fin n} (u : Census.Universe (Fin n)) (len : u.xs.length = n)
+  (hn : 4 ≤ n) (w : Census.Universe C) (z : Census.Universe P) (q : 3 ≤ w.xs.length)
+  (orig : ∀ (i : Fin n), Census.ports z loc i = w.xs.length - 1)
+  (ex : Projection.express (Width.relation Ring.edge loc) (Width.small k)) : n * (w.xs.length - 2) + 1 ≤ k
+'Ring.longLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.doubleLower {k : Nat} {C P : Type} {loc : P → Fin 3} (w : Census.Universe C) (z : Census.Universe P)
+  (q : 3 ≤ w.xs.length) (orig : ∀ (i : Fin 3), Census.ports z loc i = w.xs.length - 1)
+  (ex : Projection.express (Width.relation Ring.edge loc) (Width.small k)) : 2 * (w.xs.length - 1) ≤ k
+'Ring.doubleLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.triLower {k : Nat} {C P : Type} {loc : P → Fin 3} (u : Census.Universe (Fin 3)) (len : u.xs.length = 3)
+  (w : Census.Universe C) (z : Census.Universe P) (q : 3 ≤ w.xs.length)
+  (orig : ∀ (i : Fin 3), Census.ports z loc i = w.xs.length - 1)
+  (ex : Projection.express (Width.relation Ring.edge loc) (Width.small k)) : 3 * (w.xs.length - 2) ≤ k
+'Ring.triLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.exactCycle {n k : Nat} {C P : Type} {loc : P → Fin n} (u : Census.Universe (Fin n)) (len : u.xs.length = n)
+  (hn : 3 ≤ n) (w : Census.Universe C) (z : Census.Universe P) (q : 3 ≤ w.xs.length)
+  (orig : ∀ (i : Fin n), Census.ports z loc i = w.xs.length - 1) :
+  Projection.express (Width.relation Ring.edge loc) (Width.small k) ↔ Ring.target n w.xs.length ≤ k
+'Ring.exactCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.simple {n : Nat} {C P : Type} (hn : 3 ≤ n) (loc : P → Fin n) :
+  (∀ (x : Ring.Vertex n C P), ¬Ring.graph loc x x) ∧
+    ∀ (x y : Ring.Vertex n C P), Ring.graph loc x y → Ring.graph loc y x
+'Ring.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.projection {n : Nat} {C P : Type} (loc : P → Fin n) : Ring.projGraph loc = Ring.replicated loc
+'Ring.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.connectedGraph {n : Nat} {C P : Type} (hn : 3 ≤ n) (loc : P → Fin n) (p : P) :
+  Width.Conn (Ring.graph loc) fun x => True
+'Ring.connectedGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.regular {n : Nat} {C P : Type} {loc : P → Fin n} (hn : 3 ≤ n) (w : Census.Universe C) (z : Census.Universe P)
+  (q : 3 ≤ w.xs.length) (orig : ∀ (i : Fin n), Census.ports z loc i = w.xs.length - 1) (x : Ring.Vertex n C P) :
+  EnumTree.Amount (Ring.graph loc x) (w.xs.length + 1)
+'Ring.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring.completedCycle {n k : Nat} {C P : Type} {loc : P → Fin n} (u : Census.Universe (Fin n)) (len : u.xs.length = n)
+  (hn : 3 ≤ n) (w : Census.Universe C) (z : Census.Universe P) (q : 3 ≤ w.xs.length)
+  (orig : ∀ (i : Fin n), Census.ports z loc i = w.xs.length - 1) :
+  (Width.Conn (Ring.graph loc) fun x => True) ∧
+    (∀ (x : Ring.Vertex n C P), EnumTree.Amount (Ring.graph loc x) (w.xs.length + 1)) ∧
+      (Projection.express (Ring.projGraph loc) (Width.small k) ↔ Ring.target n w.xs.length ≤ k)
+'Ring.completedCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+General.candidate {arity K n : Nat} (h : 1 < n) : Census.Candidate (arity + 2) K n ↔ General.Peeled arity K n
+'General.candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+General.equivalence {arity K n : Nat} (k : 1 ≤ K) (l : 1 < n) : General.Peeled arity K n ↔ General.Encoded arity K n
+'General.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Power.dilate {b : Nat} (p : 2 ≤ b) (t x : Nat) : Power.grid b (t + 1) (b * x) = b * (b + 1) * Power.grid b t x
+'Power.dilate' depends on axioms: [propext, Quot.sound]
+Power.convex (b t i j d : Nat) (l : i ≤ j) :
+  Power.grid b t (i + d) + Power.grid b t j ≤ Power.grid b t i + Power.grid b t (j + d)
+'Power.convex' depends on axioms: [propext, Quot.sound]
+Power.tensor {b K : Nat} (p : 2 ≤ b) (t r : Nat) {s m : Nat} (h : Extremal.Realizes b K s m) (l : r * s ≤ b ^ t) :
+  Power.grid b t r * m ≤ Power.grid b t (r * s)
+'Power.tensor' depends on axioms: [propext, Quot.sound]
+Power.sharp {b K M : Nat} (p : 2 ≤ b) (g : Extremal.OrderMax b K M) : Power.Under b (K - 1) (M - 1)
+'Power.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Power.three {K M : Nat} (k : 1 ≤ K) (m : Extremal.OrderMax 1 K M) : 2 ^ ((K - 1) / 2) ≤ M ∧ M + 2 ≤ 3 * 2 ^ (K / 2)
+'Power.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Power.band {b K M : Nat} (p : 2 ≤ b) (k : 1 ≤ K) (m : Extremal.OrderMax b K M) : Power.Band b K M ((b + 1) ^ 3)
+'Power.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+Asymptotic.matching {b K M : Nat} (p : 1 ≤ b) (k : 1 ≤ K) (g : Census.Largest (b + 2) K M) : Extremal.OrderMax b K M
+'Asymptotic.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Asymptotic.orderLaw {b K : Nat} (p : 2 ≤ b) (k : 1 ≤ K) :
+  ∃ N, Census.Largest (b + 2) K N ∧ Power.Under b (K - 1) (N - 1) ∧ Power.Band b K N ((b + 1) ^ 3)
+'Asymptotic.orderLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Asymptotic.powerLaw {b W : Nat} {C : Type} (w : Census.Universe C) (p : 2 ≤ b) (q : w.xs.length = b + 2)
+  (l : b + 2 ≤ W) : ∃ L, Census.Sharp w W L ∧ Power.Band b W L ((b + 1) ^ 6)
+'Asymptotic.powerLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Asymptotic.exponential {W : Nat} {C : Type} (w : Census.Universe C) (q : w.xs.length = 3) (l : 3 ≤ W) :
+  ∃ L, Census.Sharp w W L ∧ 2 ^ (W / 2) ≤ 4 * L ∧ L ≤ 3 * 2 ^ (W / 2)
+'Asymptotic.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Asymptotic.cuts {b X Y D : Nat} (p : 2 ≤ b) (h : Power.Band b X Y D) : Asymptotic.Sandwich b X Y (D * (b + 1))
+'Asymptotic.cuts' depends on axioms: [propext, Quot.sound]
+Asymptotic.orderCuts {b K : Nat} (p : 2 ≤ b) (k : 1 ≤ K) :
+  ∃ N,
+    Census.Largest (b + 2) K N ∧
+      (K = 1 → N = 1) ∧ Power.Under b (K - 1) (N - 1) ∧ Asymptotic.Sandwich b K N ((b + 1) ^ 4)
+'Asymptotic.orderCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Asymptotic.obstructionCuts {C : Type} {b W : Nat} (w : Census.Universe C) (p : 2 ≤ b) (q : w.xs.length = b + 2)
+  (l : b + 2 ≤ W) : ∃ L, Census.Sharp w W L ∧ Asymptotic.Sandwich b W L ((b + 1) ^ 7)
+'Asymptotic.obstructionCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Asymptotic.singleton {b N : Nat} (g : Census.Largest (b + 2) 1 N) : N = 1
+'Asymptotic.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean proof build passed.

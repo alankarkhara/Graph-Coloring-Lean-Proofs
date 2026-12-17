@@ -1,0 +1,16 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+'Extremal.upperBound' depends on axioms: [propext, Quot.sound]
+'Extremal.attainable' depends on axioms: [propext, Quot.sound]
+'Extremal.global' depends on axioms: [propext, Quot.sound]
+'Extremal.optimalTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horn.forced' depends on axioms: [propext, Quot.sound]
+'Horn.omitInput' depends on axioms: [propext, Quot.sound]
+'Horn.omitStart' does not depend on any axioms
+'Horn.omitEnd' does not depend on any axioms
+Python 3.12.16
+Tree shapes 987 port profiles 39602
+q 3 K=1..16 1 2 4 6 10 14 22 30 46 62 94 126 190 254 382 510
+q 4 K=1..16 1 2 3 5 6 8 9 11 13 17 18 20 22 26 27 29
+q 5 K=1..16 1 2 3 4 6 7 8 10 11 12 14 15 17 18 20 22
+q 6 K=1..16 1 2 3 4 5 7 8 9 10 12 13 14 15 17 18 19
+PASS

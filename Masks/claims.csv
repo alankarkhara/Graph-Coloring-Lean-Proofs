@@ -1,0 +1,8 @@
+Paper,Number,Claim,Status,Evidence or gap
+III,1,Feasibility and existence,Full,MasksFull.criterion and MasksFull.existsMask.
+III,2,"Minimum repair, bound and equality",Full,MasksFull.same and MasksFull.radius. The minimum is attained and both directions of the unrounded equality condition are proved.
+III,3,Counting and uniqueness,Full,Count.counting proves the bound and equality condition. Count.sharp gives attainment on balanced complete tripartite graphs. Count.bridge identifies feasibility with MasksFull.Accept.
+III,4,"Maximum cuts, repair and counting on squared cycles",Full,"Cycle.squared combines maximum cut score, exact repair radius, common successful score and the successful mask count for positive multiples of twelve."
+III,5,Exact merge count,Full,"Merge.init and Merge.termination establish existence. Merge.triangle and Merge.solve prove the quotient, exact merge count and single-node condition under arbitrary legal orders. This does not certify a software implementation."
+III,6,Exponential search family,Full,Hard.exponential proves the graph properties and injects 3^(k−1) indices into distinct visited states under the mathematical branching rule. The proof covers the forced prefix and does not certify Python.
+III,7,Fixed-partition radius and first strict gap,Full,"Radius.fee and Radius.radius give the exact Hamming cost and fixed radius. Radius.small rules out a strict gap through order six. Radius.chi7, Radius.legal and Radius.seven verify the seven-vertex graph and both radii."

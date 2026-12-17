@@ -1,0 +1,43 @@
+def Completion.Witness : Nat → Nat → Nat → Prop :=
+fun q d n =>
+  ∃ V vs side G,
+    vs.Nodup ∧
+      (∀ (i : V), i ∈ vs) ∧
+        vs.length = n ∧
+          Splice.Regular vs side d 10 G ∧
+            (Critical.Conn G fun x => True) ∧
+              (∃ f, Girth.Proper G f) ∧
+                Splice.Sparse vs G (n / Completion.denominator d) ∧
+                  (∀ (A : V → Prop),
+                      Expansion.count vs A ≤ n / Completion.denominator d →
+                        ∃ c,
+                          Locality.Exterior G A c ∧
+                            ∀ (f : V → Fin q),
+                              Girth.Proper G f →
+                                Expansion.count vs A ≤
+                                  12 * Repair.volumeBound d 7 * Expansion.count vs (Repair.Changed A c f)) ∧
+                    ∀ (T : List V), Cubic.Safe G q T → n / Completion.denominator d < T.length
+def Completion.denominator : Nat → Nat :=
+fun d => 12 * d * (72 * d) ^ 20
+def Splice.Sparse : {V : Type} → List V → (V → V → Prop) → Nat → Prop :=
+fun {V} vs E t =>
+  ∀ (A : V → Prop),
+    Expansion.count vs A ≤ t → 0 < Expansion.count vs A → 5 * Expansion.arcs vs E A A + 10 ≤ 11 * Expansion.count vs A
+Completion.linear {q d N : Nat} (hq : 3 ≤ q) (hd : q < d) (room : 16 * (d + 1) ^ 10 + 1 ≤ N) :
+  (∃ n,
+      n ≤ N ∧
+        N ≤ n + 1 ∧
+          Completion.Witness q d n ∧ ∀ (L : Nat), n / Completion.denominator d < L → N ≤ Completion.denominator d * L) ∧
+    ∀ {V : Type} (vs : List V),
+      (∀ (i : V), i ∈ vs) →
+        vs.length ≤ N → ∀ (E : V → V → Prop), (∃ c, Girth.Proper E c) → V → ∃ T, Cubic.Safe E q T ∧ T.length ≤ N
+Completion.everyEven {d q n : Nat} (hq : 3 ≤ q) (hd : q < d) (even : n % 2 = 0) (large : 16 * (d + 1) ^ 10 ≤ n) :
+  Completion.Witness q d n
+'Forest.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forest.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Completion.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Completion.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Completion.everyEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Completion.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sparse graph proof and final import passed.

@@ -1,0 +1,16 @@
+projection 3 (342, 387, 4)
+projection 4 (3105, 3456, 5)
+projection 5 (21270, 37779, 6)
+lower 3 True
+lower 4 True
+lower 5 True
+lower 6 True
+lower 7 True
+lower 8 True
+lower 9 True
+arc 3 [((False, False), 84), ((False, True), 3), ((True, True), 129)]
+arc 4 [((False, False), 483), ((True, True), 813)]
+arc 5 [((False, False), 3663), ((False, True), 3), ((True, True), 4110)]
+arc 6 [((False, False), 24336), ((True, True), 22320)]
+overlap 4 6 0 1296
+overlap 6 9 15549 46656

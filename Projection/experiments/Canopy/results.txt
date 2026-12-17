@@ -1,0 +1,14 @@
+base 1 lift 30 yes/no/arity (45, 36, 3)
+base 2 lift 48 yes/no/arity (333, 396, 4)
+base 3 lift 66 yes/no/arity (2457, 4104, 5)
+base 4 lift 84 yes/no/arity (18117, 40932, 6)
+base 4 lift 84 yes/no/arity (18063, 40986, 5)
+path 2 patterns 3
+path 3 patterns 6
+path 4 patterns 12
+path 5 patterns 24
+path 6 patterns 48
+path 7 patterns 96
+path 8 patterns 192
+path 9 patterns 384
+path 10 patterns 768

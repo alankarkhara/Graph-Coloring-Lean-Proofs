@@ -1,0 +1,6 @@
+q=4 K=1..16 d=1..32 widths=32 PASS
+q=5 K=1..16 d=1..32 widths=48 PASS
+q=6 K=1..16 d=1..32 widths=64 PASS
+q=7 K=1..16 d=1..32 widths=80 PASS
+q=8 K=1..16 d=1..32 widths=96 PASS
+q=3 widths=3..52 PASS

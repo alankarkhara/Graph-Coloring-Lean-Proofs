@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this version of the formal proofs."
+title: "Lean proofs for How many two-color lists preserve a three-coloring?"
+type: software
+version: "0.1.0-rc.17"
+authors:
+  - family-names: Khara
+    given-names: Alankar S. S.
+    affiliation: Natural Philosophy Research Centre, British Columbia, Canada

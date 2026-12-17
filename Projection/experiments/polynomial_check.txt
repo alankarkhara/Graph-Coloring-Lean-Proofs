@@ -1,0 +1,2 @@
+q=3 instances=895 partial_words=467854 PASS
+q=4 instances=895 partial_words=1377075 PASS

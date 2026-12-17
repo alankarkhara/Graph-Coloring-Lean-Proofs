@@ -1,0 +1,11 @@
+connected graph 80 160 8
+1 [('single', 80)]
+2 [('single', 160)]
+3 [('single', 480)]
+4 [('single', 1760)]
+5 [('single', 7280)]
+6 [('single', 32640)]
+7 [('single', 155040)]
+8 [('pair', 1620), ('single', 756160)]
+isolated obstructions 480
+exact triple subsets [7, 11, 13, 14, 15]

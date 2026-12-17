@@ -1,0 +1,5 @@
+partial words 1048576 rejected 397728
+fixed count, center fixed, minimal words
+3 False 18
+5 True 648
+6 False 1296

@@ -1,0 +1,580 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+Building Audit
+'Audit.omitOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.essential' depends on axioms: [Classical.choice]
+'Audit.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.improve' depends on axioms: [propext, Quot.sound]
+Building Girth
+Building Branch
+'Branch.listDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Star
+'Star.fullScope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.sufficient' depends on axioms: [Quot.sound]
+Building Kernels
+'Extension.obstruction' does not depend on any axioms
+'Projection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Repair.exactRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Masks.recover' depends on axioms: [propext, Classical.choice]
+Building Boundary
+Building Next/Core
+'Core.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Next/Tree
+'Core.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Next/Gap
+'Gap.twoPartitions' depends on axioms: [propext, Quot.sound]
+'Gap.pairBound' depends on axioms: [propext, Quot.sound]
+'Gap.balanced' depends on axioms: [propext, Quot.sound]
+Building Quartic/Quartic
+'Quartic.three' does not depend on any axioms
+'Quartic.twoFail' does not depend on any axioms
+'Quartic.edge' does not depend on any axioms
+'Quartic.count' depends on axioms: [propext, Quot.sound]
+'Quartic.dense' depends on axioms: [propext, Quot.sound]
+Building Block/Block
+'Block.branches' does not depend on any axioms
+'Block.blocked' does not depend on any axioms
+'Block.growth' depends on axioms: [propext, Quot.sound]
+Building Partial
+'Partial.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Critical
+Building Cubic
+Building Pieces
+Building Expansion
+Building Breadth
+Building Tally
+Building Switch
+Building Examples
+Building Regimes
+Building Locality
+'Locality.exclusive' depends on axioms: [propext, Quot.sound]
+'Locality.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Locality.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FiniteCost
+'FiniteCost.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteCost.exactCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Regular
+'Regular.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Regular.scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Obstacle
+'Obstacle.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Obstacle.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Repair
+Building Splice
+Building StatementCheck
+Obstacle.low {V : Type} {E : V → V → Prop} {S : V → Prop} {n : Nat} (hn : 2 ≤ n) (sym : ∀ (u v : V), E u v → E v u)
+  (sq : Partial.SquareFree E) (L : V → Prop) (side : ∀ (x y : V), E x y → (L x ↔ ¬L y)) (u : V) (su : S u)
+  (deg : Obstacle.Supply (E u) (n + 2)) (one : Obstacle.Few fun x => E u x ∧ S x) : Obstacle.Unsafe E S (n + 1)
+'Obstacle.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Obstacle.pair {V : Type} {E : V → V → Prop} {S : V → Prop} {n : Nat} (hn : 2 ≤ n) (sym : ∀ (u v : V), E u v → E v u)
+  (sq : Partial.SquareFree E) (six : Obstacle.NoHex E) (L : V → Prop) (side : ∀ (x y : V), E x y → (L x ↔ ¬L y))
+  (u v : V) (su : S u) (sv : S v) (uv : E u v) (du : Obstacle.Supply (E u) (n + 2)) (dv : Obstacle.Supply (E v) (n + 2))
+  (a : Obstacle.Twin E S u v) (b : Obstacle.Twin E S v u) : Obstacle.Unsafe E S (n + 1)
+'Obstacle.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Partial.extension {V : Type} {q : Nat} {P : V → Prop} {idx : V → Fin q} {E : V → V → Prop} {c : V → Fin q} (hq : 3 ≤ q)
+  (size : Partial.Small P idx) (sym : ∀ (u v : V), E u v → E v u) (sq : Partial.SquareFree E) (L : V → Prop)
+  (side : ∀ (u v : V), E u v → (L u ↔ ¬L v)) (ok : ∀ (u v : V), E u v → P u → P v → c u ≠ c v) :
+  Partial.Fill E P c ↔ ¬Partial.Block E P c
+'Partial.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Regular.scope {V : Type} {q : Nat} {E : V → V → Prop} (hq : 3 ≤ q) (sym : ∀ (u v : V), E u v → E v u)
+  (sq : Partial.SquareFree E) (L : V → Prop) (side : ∀ (u v : V), E u v → (L u ↔ ¬L v)) (S : V → Prop)
+  (ind : ∀ (u v : V), E u v → S u → ¬S v) (frames : (v : Subtype S) → Regular.Frame E v.val q) :
+  (∃ A T, Locality.Represents E S A T) ∧
+    ∀ (J : Type) (A : J → V → Prop) (T : J → (V → Fin q) → Prop),
+      Locality.Represents E S A T → Locality.Fits ((_ : Subtype S) × Fin q) J
+'Regular.scope' depends on axioms: [propext, Classical.choice, Quot.sound]
+FiniteCost.exactCost {V : Type} {q : Nat} {E : V → V → Prop} (vs : List V) (finite : ∀ (x : V), x ∈ vs) (hq : 3 ≤ q)
+  (sym : ∀ (u v : V), E u v → E v u) (sq : Partial.SquareFree E) (L : V → Prop)
+  (side : ∀ (u v : V), E u v → (L u ↔ ¬L v)) (S : V → Prop) (ind : ∀ (u v : V), E u v → S u → ¬S v) :
+  ∃ t,
+    (∀ (v : Subtype S), Locality.Optimal v.val q E (Fin (t v))) ∧
+      (∃ A T, Locality.Represents E S A T) ∧
+        ∀ (J : Type) (A : J → V → Prop) (T : J → (V → Fin q) → Prop),
+          Locality.Represents E S A T → Locality.Fits ((v : Subtype S) × Fin (t v)) J
+'FiniteCost.exactCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extension.blockEveryShape {q : Nat} (f : Fin (q + 1) → Extension.Shape q) :
+  ¬∃ a, ∀ (i : Fin (q + 1)), Extension.fits (Extension.paint (f i) i) a
+'Extension.blockEveryShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Extension.soundPaint {q : Nat} (t : Extension.Shape q) (a : Fin (q + 1)) : Extension.valid (Extension.paint t a)
+'Extension.soundPaint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exterior.singleton {B : Type} (color : B → Exterior.Color) (inj : ∀ (x y : B), color x = color y → x = y)
+  (touch : Nat → B) (n : Nat) (e : touch n ≠ touch 0) : ∃ f, Exterior.PathOK (fun i => color (touch i)) f n ∧ f n ≠ f 0
+'Exterior.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exterior.oddEnds (side : Nat → Bool) (n : Nat) (e : ∀ (i : Nat), i < 2 * n → side i ≠ side (i + 1))
+  (last : side (2 * n) ≠ side 0) : False
+'Exterior.oddEnds' depends on axioms: [propext, Quot.sound]
+Girth.component {V : Type} {E : V → V → Prop} {L : List V} (S : List V) (t : Girth.Growth E L) (sub : L ⊆ S) :
+  ∃ T, Girth.Growth E T ∧ T ⊆ S ∧ ∀ (x : V), Girth.Rim E T x → ¬x ∈ S
+'Girth.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+Girth.independent {V : Type} {E : V → V → Prop} {g : Nat} {L : List V} (h : Girth.High E g) (t : Girth.Growth E L)
+  (n : L.length + 2 < g) {x y : V} (a : Girth.Rim E L x) (b : Girth.Rim E L y) (xy : E x y) (ne : x ≠ y) : False
+'Girth.independent' depends on axioms: [propext, Quot.sound]
+Girth.uniqueContact {V : Type} {E : V → V → Prop} {g : Nat} {L : List V} (h : Girth.High E g) (t : Girth.Growth E L)
+  (n : L.length + 3 < g) (sym : ∀ (x y : V), E x y → E y x) {x y z : V} (a : Girth.Far E L x) (b : Girth.Rim E L y)
+  (c : Girth.Rim E L z) (xy : E x y) (xz : E x z) : y = z
+'Girth.uniqueContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Girth.labels {V : Type} {E : V → V → Prop} {g q : Nat} {L : List V} (h : Girth.High E g)
+  (sym : ∀ (x y : V), E x y → E y x) (loop : ∀ (x : V), ¬E x x)
+  (reg : ∀ (x : V), ∃ p, ∀ (a : Fin q), ∃ y, E x y ∧ p y = a) (t : Girth.Growth E L) (n : L.length + 1 < g) :
+  ∃ c, Girth.Stops E L c
+'Girth.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Girth.oneMissing {V : Type} {E : V → V → Prop} {g q : Nat} {L : List V} (h : Girth.High E g)
+  (sym : ∀ (x y : V), E x y → E y x) (t : Girth.Growth E L) (n : L.length + 3 < g) (c : V → Fin q) {x : V}
+  (a : Girth.Far E L x) {i j : Fin q} (bi : ¬Girth.Allowed E L c x i) (bj : ¬Girth.Allowed E L c x j) : i = j
+'Girth.oneMissing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Girth.glue {V : Type} {E : V → V → Prop} {g q : Nat} {L : List V} (h : Girth.High E g)
+  (sym : ∀ (x y : V), E x y → E y x) (loop : ∀ (x : V), ¬E x x) (t : Girth.Growth E L) (n : L.length + 3 < g)
+  (c : V → Fin q) : Girth.Lists E L c ↔ ∃ d, Girth.Outside E L d ∧ ∀ (x : V), Girth.Rim E L x → d x = c x
+'Girth.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Girth.singleton {V : Type} {E : V → V → Prop} {q : Nat} (sym : ∀ (x y : V), E x y → E y x) (loop : ∀ (x : V), ¬E x x)
+  (x : V) (c : V → Fin q) : Girth.Stops E [x] c ↔ ∀ (i : Fin q), ∃ y, E x y ∧ c y = i
+'Girth.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+Girth.reduction {V : Type} {E : V → V → Prop} {g q : Nat} (h : Girth.High E g) (sym : ∀ (x y : V), E x y → E y x)
+  (loop : ∀ (x : V), ¬E x x) (reg : ∀ (x : V), ∃ p, ∀ (a : Fin q), ∃ y, E x y ∧ p y = a)
+  (realize : Girth.Realization E g q) (S : List V) (ne : ∃ x, x ∈ S) (n : S.length + 3 < g) :
+  ∃ d, Girth.Outside E S d ∧ ¬∃ f, Girth.Proper E f ∧ ∀ (x : V), ¬x ∈ S → f x = d x
+'Girth.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.obtainCore {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c : V → Fin q} (vs : List V)
+  (fin : ∀ (v : V), v ∈ vs) (sym : ∀ (u v : V), E u v → E v u) (loop : ∀ (u : V), ¬E u u)
+  (size : ∀ (u : V), ∃ idx, Partial.Small (E u) idx) (bad : ¬Girth.Lists E T c) :
+  ∃ D, Critical.Core E T c D ∧ (∀ (u : V), D u → Girth.Far E T u) ∧ Critical.Conn E D ∧ ∃ x, D x
+'Critical.obtainCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.distinct {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c f : V → Fin q} {D : V → Prop} {x : V}
+  (k : Critical.Core E T c D) (h : Critical.Hole E T c D x f) (u v : V) : E x u → E x v → f u = f v → u = v
+'Critical.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.closed {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c : V → Fin q} {D : V → Prop} {x y : V}
+  (k : Critical.Core E T c D) (a : D x) (e : E x y) : D y ∨ Girth.Rim E T y
+'Critical.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.slide {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c f : V → Fin q} {D : V → Prop} {x y : V}
+  (k : Critical.Core E T c D) (a : D x) (b : D y) (e : E x y) (h : Critical.Hole E T c D x f) :
+  Critical.Hole E T c D y (Critical.move f x y)
+'Critical.slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.travel {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c f : V → Fin q} {D : V → Prop} {x y : V}
+  {R : V → Prop} (k : Critical.Core E T c D) (sub : ∀ (u : V), R u → D u) (w : Critical.Walk E R x y)
+  (h : Critical.Hole E T c D x f) : ∃ p, Critical.Hole E T c D y p ∧ ∀ (u : V), ¬R u → p u = f u
+'Critical.travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.exchange {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c f : V → Fin q} {D : V → Prop} {x a b u v : V}
+  {R : V → Prop} (k : Critical.Core E T c D) (dx : D x) (da : D a) (db : D b) (xa : E x a) (xb : E x b) (ab : a ≠ b)
+  (inside : ∀ (z : V), R z → D z ∧ z ≠ x ∧ ¬E x z) (ru : R u) (rv : R v) (au : E a u) (bv : E b v)
+  (w : Critical.Walk E R u v) (h : Critical.Hole E T c D x f) :
+  f u = f b ∧
+    ∃ p, Critical.Hole E T c D x p ∧ p a = f b ∧ p b = f a ∧ ∀ (z : V), ¬R z → z ≠ x → z ≠ a → z ≠ b → p z = f z
+'Critical.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.matching {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c : V → Fin q} {D : V → Prop} {x a b d : V}
+  (k : Critical.Core E T c D) (dx : D x) (da : D a) (db : D b) (dd : D d) (xa : E x a) (xb : E x b) (xd : E x d)
+  (ab : a ≠ b) (ad : a ≠ d) (s : Critical.Link E D x a b) (t : Critical.Link E D x a d) : b = d
+'Critical.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.linked {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c : V → Fin q} {D : V → Prop} {x a b : V}
+  (k : Critical.Core E T c D) (dx : D x) (da : D a) (xa : E x a) (xb : E x b) (ab : a ≠ b)
+  (tri : ∀ (i j : V), D i → D j → E x i → E x j → ¬E i j) (w : Critical.Walk E (fun z => D z ∧ z ≠ x) a b) :
+  Critical.Link E D x a b
+'Critical.linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.noncut {V : Type} {E : V → V → Prop} {D : V → Prop} (vs : List V) (fin : ∀ (v : V), v ∈ vs)
+  (sym : ∀ (i j : V), E i j → E j i) (co : Critical.Conn E D) (ne : ∃ v, D v) :
+  ∃ x, D x ∧ Critical.Conn E fun u => D u ∧ u ≠ x
+'Critical.noncut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.noThree {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {c : V → Fin q} {D : V → Prop} {x : V} {g : Nat}
+  (h : Girth.High E g) (hg : 3 < g) (k : Critical.Core E T c D) (dx : D x) (co : Critical.Conn E fun u => D u ∧ u ≠ x)
+  {a b d : V} (da : D a) (db : D b) (dd : D d) (xa : E x a) (xb : E x b) (xd : E x d) (ab : a ≠ b) (ad : a ≠ d) : b = d
+'Critical.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.fourLists {V : Type} {E : V → V → Prop} {q : Nat} {T : List V} {g : Nat} (vs : List V)
+  (fin : ∀ (v : V), v ∈ vs) (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i)
+  (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx) (hq : 4 ≤ q) (h : Girth.High E g) (t : Girth.Growth E T)
+  (n : T.length + 3 < g) (c : V → Fin q) : Girth.Lists E T c
+'Critical.fourLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Critical.fourObstruction {V : Type} {E : V → V → Prop} {q g : Nat} (vs : List V) (fin : ∀ (v : V), v ∈ vs)
+  (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i) (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx)
+  (reg : ∀ (i : V), ∃ p, ∀ (a : Fin q), ∃ y, E i y ∧ p y = a) (hq : 4 ≤ q) (h : Girth.High E g) (S : List V)
+  (ne : ∃ x, x ∈ S) (n : S.length + 3 < g) :
+  ∃ d, Girth.Outside E S d ∧ ¬∃ f, Girth.Proper E f ∧ ∀ (x : V), ¬x ∈ S → f x = d x
+'Critical.fourObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.endSet {V : Type} {E : V → V → Prop} {D : V → Prop} (vs : List V) (fin : ∀ (v : V), v ∈ vs)
+  (sym : ∀ (i j : V), E i j → E j i) (co : Critical.Conn E D) (r : V) (dr : D r) (R : V → Prop) (nr : ¬R r)
+  (sub : ∀ (u : V), R u → D u) (ne : ∃ u, R u)
+  (outside : ∀ (u : V), D u → ¬R u → Critical.Walk E (fun v => D v ∧ ¬R v) r u)
+  (gate : ∃ a, ∀ (i j : V), R i → D j → E i j → R j ∨ j = a) :
+  ∃ A, (∃ u, A u) ∧ (∀ (i : V), A i → D i ∧ Cubic.Free E D i) ∧ ∃ a, ∀ (i j : V), A i → D j → E i j → A j ∨ j = a
+'Cubic.endSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.step {V : Type} {E : V → V → Prop} {D : V → Prop} {T : List V} {g : Nat} {c : V → Fin 3} {x : V}
+  (k : Critical.Core E T c D) (far : ∀ (u : V), D u → Girth.Far E T u) (h : Girth.High E g) (t : Girth.Growth E T)
+  (n : T.length + 3 < g) (dx : D x) (avoid : V) : ∃ y, D y ∧ E x y ∧ y ≠ avoid
+'Cubic.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.contact {V : Type} {E : V → V → Prop} {D : V → Prop} {T : List V} {g : Nat} {c : V → Fin 3} {x : V}
+  (k : Critical.Core E T c D) (h : Girth.High E g) (hg : 3 < g) (dx : D x) (fr : Cubic.Free E D x) :
+  ∃ b, Girth.Rim E T b ∧ E x b
+'Cubic.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.equalColor {V : Type} {E : V → V → Prop} {D : V → Prop} {T : List V} {g : Nat} {c : V → Fin 3} {x y : V}
+  (k : Critical.Core E T c D) (far : ∀ (u : V), D u → Girth.Far E T u) (h : Girth.High E g) (t : Girth.Growth E T)
+  (n : T.length + 3 < g) (dx : D x) (dy : D y) (fr : Cubic.Free E D x) (xy : E x y) {a b : V} (ra : Girth.Rim E T a)
+  (rb : Girth.Rim E T b) (xa : E x a) (yb : E y b) : c a = c b
+'Cubic.equalColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.fourPath {V : Type} {E : V → V → Prop} {D : V → Prop} {T : List V} {g : Nat} {c : V → Fin 3}
+  (k : Critical.Core E T c D) (far : ∀ (u : V), D u → Girth.Far E T u) (h : Girth.High E g) (t : Girth.Growth E T)
+  (n : T.length + 3 < g) (hg : 4 < g) (vs : List V) (fin : ∀ (v : V), v ∈ vs) (co : Critical.Conn E D) (ne : ∃ u, D u) :
+  ∃ a b d e,
+    (D a ∧ Cubic.Free E D a) ∧
+      (D b ∧ Cubic.Free E D b) ∧
+        (D d ∧ Cubic.Free E D d) ∧ (D e ∧ Cubic.Free E D e) ∧ E a b ∧ E b d ∧ E d e ∧ a ≠ d ∧ b ≠ e
+'Cubic.fourPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.adjacent {V : Type} {E : V → V → Prop} {D : V → Prop} {T : List V} {g : Nat} {c : V → Fin 3} {x y : V}
+  (k : Critical.Core E T c D) (far : ∀ (u : V), D u → Girth.Far E T u) (h : Girth.High E g) (hg : 3 < g) {L : List V}
+  (t : Girth.Growth E L) (n : L.length + 4 < g) (sub : L ⊆ T) (dx : D x) (dy : D y) (xy : E x y) {a b : V}
+  (ra : Girth.Rim E T a) (rb : Girth.Rim E T b) (xa : E x a) (yb : E y b) (la : Girth.Rim E L a)
+  (lb : Girth.Rim E L b) : False
+'Cubic.adjacent' depends on axioms: [propext, Quot.sound]
+Cubic.cubicLists {V : Type} {E : V → V → Prop} {T : List V} {g : Nat} {c : V → Fin 3} (vs : List V)
+  (fin : ∀ (v : V), v ∈ vs) (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i)
+  (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx) (h : Girth.High E g) (t : Girth.Growth E T) (n : T.length + 3 < g)
+  (fresh : Cubic.Fresh E T c) : Girth.Lists E T c
+'Cubic.cubicLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.freshLabels {V : Type} {E : V → V → Prop} {g : Nat} {L : List V}
+  (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx) (h : Girth.High E g) (sym : ∀ (x y : V), E x y → E y x)
+  (loop : ∀ (x : V), ¬E x x) (reg : ∀ (x : V), ∃ p, ∀ (a : Fin 3), ∃ y, E x y ∧ p y = a) (t : Girth.Growth E L)
+  (n : L.length + 1 < g) : ∃ c, Cubic.Fresh E L c ∧ Girth.Stops E L c
+'Cubic.freshLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.obstruction {V : Type} {E : V → V → Prop} {g q : Nat} (vs : List V) (fin : ∀ (v : V), v ∈ vs)
+  (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i) (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx)
+  (reg : ∀ (i : V), ∃ p, ∀ (a : Fin q), ∃ y, E i y ∧ p y = a) (hq : 3 ≤ q) (h : Girth.High E g) (S : List V)
+  (ne : ∃ x, x ∈ S) (n : S.length + 3 < g) :
+  ∃ d, Girth.Outside E S d ∧ ¬∃ f, Girth.Proper E f ∧ ∀ (x : V), ¬x ∈ S → f x = d x
+'Cubic.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cubic.girthBound {V : Type} {E : V → V → Prop} {g q : Nat} (vs : List V) (fin : ∀ (v : V), v ∈ vs)
+  (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i) (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx)
+  (reg : ∀ (i : V), ∃ p, ∀ (a : Fin q), ∃ y, E i y ∧ p y = a) (hq : 3 ≤ q) (h : Girth.High E g) (S : List V)
+  (safe : Cubic.Safe E q S) : g - 3 ≤ S.length
+'Cubic.girthBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.charge {q k d p : Nat} (hq : 3 ≤ q) (s : Expansion.Piece q k d p) : q * d ≤ q * ((q - 1) * k) + (q - 1) * p
+'Expansion.charge' depends on axioms: [propext, Quot.sound]
+Expansion.sumCharge {q k d p : Nat} (hq : 3 ≤ q) (s : Expansion.Ledger q k d p) :
+  q * d ≤ q * ((q - 1) * k) + (q - 1) * p
+'Expansion.sumCharge' depends on axioms: [propext, Quot.sound]
+Expansion.strictExpansion {q k d p v b w : Nat} (hq : 3 ≤ q) (s : Expansion.Ledger q k d p) (rank : k + 1 ≤ v)
+  (packing : p ≤ v) (degree : q * v = d + b) (capacity : b ≤ q * w) : (q * q + 1) * v < q * q * (v + w)
+'Expansion.strictExpansion' depends on axioms: [propext, Quot.sound]
+Expansion.iterate {B : Nat} (pos : 0 < B) (v : Nat → Nat) (base : 1 ≤ v 0) (r : Nat)
+  (step : ∀ (i : Nat), i < r → (B + 1) * v i < B * v (i + 1)) : ((B + 1) ^ r + if r = 0 then 0 else 1) ≤ B ^ r * v r
+'Expansion.iterate' depends on axioms: [propext, Quot.sound]
+Expansion.radiusLarge {q n R : Nat} (hq : 3 ≤ q) (hn : q < n) (hr : Expansion.Radius q n R) : q ≤ R
+'Expansion.radiusLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.splitEdges {q : Nat} {V : Type} (vs : List V) (E : V → V → Prop)
+  (deg : ∀ (i : V), Expansion.count vs (E i) = q) (P : V → Prop) :
+  q * Expansion.count vs P = Expansion.arcs vs E P P + Expansion.arcs vs E P fun v => ¬P v
+'Expansion.splitEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.capacity {q : Nat} {V : Type} (vs : List V) (E : V → V → Prop) (sym : ∀ (i j : V), E i j → E j i)
+  (deg : ∀ (i : V), Expansion.count vs (E i) = q) (P : V → Prop) :
+  (Expansion.arcs vs E P fun v => ¬P v) ≤ q * Expansion.count vs fun v => ¬P v ∧ ∃ u, P u ∧ E u v
+'Expansion.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.layer {V : Type} (vs : List V) (E : V → V → Prop) (x : V) (r : Nat) :
+  Expansion.count vs (Expansion.ball E x (r + 1)) =
+    Expansion.count vs (Expansion.ball E x r) +
+      Expansion.count vs fun v => ¬Expansion.ball E x r v ∧ ∃ u, Expansion.ball E x r u ∧ E u v
+'Expansion.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.grow {q : Nat} {V : Type} (vs : List V) (E : V → V → Prop) (sym : ∀ (i j : V), E i j → E j i)
+  (deg : ∀ (i : V), Expansion.count vs (E i) = q) (x : V) (hq : 3 ≤ q) (r : Nat)
+  (s : Expansion.Accounted vs E q (Expansion.ball E x r)) :
+  (q * q + 1) * Expansion.count vs (Expansion.ball E x r) < q * q * Expansion.count vs (Expansion.ball E x (r + 1))
+'Expansion.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.escapes {q : Nat} {V : Type} {R : Nat} (vs : List V) (E : V → V → Prop) (sym : ∀ (i j : V), E i j → E j i)
+  (loop : ∀ (i : V), ¬E i i) (deg : ∀ (i : V), Expansion.count vs (E i) = q) (x : V) (mem : x ∈ vs) (hq : 3 ≤ q)
+  (hr : Expansion.Radius q vs.length R) : ∃ r, r < R ∧ ¬Expansion.Accounted vs E q (Expansion.ball E x r)
+'Expansion.escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.columns {q : Nat} {V : Type} {ps : List (Expansion.Part V)} {vs : List V}
+  (ok : ∀ (a : Expansion.Part V), a ∈ ps → Expansion.Fits vs q a) :
+  Expansion.Ledger q (Expansion.total (Expansion.column ps Expansion.Part.child) vs)
+    (Expansion.total (Expansion.column ps Expansion.Part.degree) vs)
+    (Expansion.total (Expansion.column ps Expansion.Part.packed) vs)
+'Expansion.columns' depends on axioms: [propext, Quot.sound]
+Expansion.packing {q : Nat} {V : Type} {ps : List (Expansion.Part V)} {vs : List V}
+  (ok : ∀ (a : Expansion.Part V), a ∈ ps → Expansion.Fits vs q a) (hq : 3 ≤ q) (x : V)
+  (cap : Expansion.column ps Expansion.Part.degree x ≤ q) : Expansion.column ps Expansion.Part.packed x ≤ 1
+'Expansion.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.account {q : Nat} {V : Type} {vs : List V} {E : V → V → Prop} {x : V} {P : V → Prop} (mem : x ∈ vs)
+  (hq : 3 ≤ q) (deg : ∀ (i : V), Expansion.count vs (E i) = q) (s : Expansion.Decomposed vs E q x P) :
+  Expansion.Accounted vs E q P
+'Expansion.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expansion.smallSafe {q : Nat} {V : Type} {R : Nat} (vs : List V) (E : V → V → Prop) (sym : ∀ (i j : V), E i j → E j i)
+  (loop : ∀ (i : V), ¬E i i) (deg : ∀ (i : V), Expansion.count vs (E i) = q) (x : V) (mem : x ∈ vs) (hq : 3 ≤ q)
+  (hr : Expansion.Radius q vs.length R)
+  (localStep :
+    ∀ (r : Nat),
+      r < R →
+        Expansion.Decomposed vs E q x (Expansion.ball E x r) ∨
+          ∃ S, Cubic.Safe E q S ∧ S.length ≤ max (4 * r + 2) (2 * q)) :
+  ∃ S, Cubic.Safe E q S ∧ S.length ≤ 4 * R + 2
+'Expansion.smallSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.swapPair {V : Type} {q : Nat} {E : V → V → Prop} {D : V → Prop} {T : List V} {c : V → Fin q} {x a b : V}
+  (k : Critical.Core E T c D) (dx : D x) (da : D a) (db : D b) (xa : E x a) (xb : E x b) (ab : E a b) {f : V → Fin q}
+  (h : Critical.Hole E T c D x f) :
+  ∃ p, Critical.Hole E T c D x p ∧ p a = f b ∧ ∀ (v : V), Critical.Interior E D x v → p v = f v
+'Pieces.swapPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.approach {V : Type} {q : Nat} {E : V → V → Prop} {D : V → Prop} {T : List V} {c : V → Fin q} {x a u : V}
+  (k : Critical.Core E T c D) (dx : D x) (xa : E x a) (free : Cubic.Free E D a) (iu : Critical.Interior E D x u) :
+  ∃ j v, D j ∧ E x j ∧ j ≠ a ∧ Critical.Interior E D x v ∧ E j v ∧ Critical.Walk E (Critical.Interior E D x) v u
+'Pieces.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.noExit {V : Type} {q : Nat} {E : V → V → Prop} {D : V → Prop} {T : List V} {c : V → Fin q} {x a b u : V}
+  (k : Critical.Core E T c D) (dx : D x) (da : D a) (db : D b) (xa : E x a) (xb : E x b) (ab : E a b)
+  (free : Cubic.Free E D a) (du : D u) (au : E a u) (ux : u ≠ x) : E x u
+'Pieces.noExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.universal {V : Type} {q : Nat} {E : V → V → Prop} {D : V → Prop} {T : List V} {c : V → Fin q} {x a b u : V}
+  (k : Critical.Core E T c D) (ro : Pieces.Robust E D) (dx : D x) (da : D a) (db : D b) (xa : E x a) (xb : E x b)
+  (ab : E a b) (du : D u) (ux : u ≠ x) : E x u
+'Pieces.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.triangleClique {V : Type} {q : Nat} {E : V → V → Prop} {D : V → Prop} {T : List V} {c : V → Fin q} {x a b : V}
+  (k : Critical.Core E T c D) (ro : Pieces.Robust E D) (dx : D x) (da : D a) (db : D b) (xa : E x a) (xb : E x b)
+  (ab : E a b) : Pieces.Complete E D
+'Pieces.triangleClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.dichotomy {V : Type} {q : Nat} {E : V → V → Prop} {D : V → Prop} {T : List V} {c : V → Fin q}
+  (k : Critical.Core E T c D) (ro : Pieces.Robust E D) : Pieces.Complete E D ∨ Pieces.Thin E D
+'Pieces.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.coreOfFailure {V : Type} {q : Nat} {E : V → V → Prop} {T : List V} {c : V → Fin q} (vs : List V)
+  (fin : ∀ (i : V), i ∈ vs) (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i)
+  (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx) (co : Critical.Conn E (Pieces.region T))
+  (bad : ¬∃ f, Critical.Colors E (Girth.Allowed E T c) (Pieces.region T) f) : Critical.Core E T c (Pieces.region T)
+'Pieces.coreOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.safe {V : Type} {q : Nat} {E : V → V → Prop} {T : List V} (vs : List V) (fin : ∀ (i : V), i ∈ vs)
+  (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i) (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx)
+  (ne : ∃ i, i ∈ T) (ro : Pieces.Robust E (Pieces.region T)) (nonclique : ¬Pieces.Complete E (Pieces.region T))
+  (branch : ¬Pieces.Thin E (Pieces.region T)) : Cubic.Safe E q T
+'Pieces.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.joinRobust {V : Type} {E : V → V → Prop} {x u : V} {A B P : V → Prop} (sym : ∀ (i j : V), E i j → E j i)
+  (ra : Pieces.Robust E A) (rb : Pieces.Robust E B) (ax : A x) (bx : B x) (au : A u) (bu : B u) (xu : x ≠ u)
+  (same : ∀ (i : V), P i ↔ A i ∨ B i) : Pieces.Robust E P
+'Pieces.joinRobust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.saturated {V : Type} {E : V → V → Prop} {x : V} {A P : V → Prop} (co : Critical.Conn E P)
+  (thin : Pieces.Thin E P) (two : Pieces.Two E A) (sub : ∀ (i : V), A i → P i) (ax : A x) (i : V) : P i → A i
+'Pieces.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.merge {V : Type} {q : Nat} {E : V → V → Prop} {T : List V} {x u : V} {A B : V → Prop} (vs : List V)
+  (fin : ∀ (i : V), i ∈ vs) (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i)
+  (size : ∀ (i : V), ∃ idx, Partial.Small (E i) idx) (ra : Pieces.Robust E A) (rb : Pieces.Robust E B)
+  (ta : Pieces.Two E A) (tb : Pieces.Two E B) (ax : A x) (bx : B x) (au : A u) (bu : B u) (xu : x ≠ u) (diff : A ≠ B)
+  (same : ∀ (i : V), Pieces.region T i ↔ A i ∨ B i) : Pieces.Complete E (Pieces.region T) ∨ Cubic.Safe E q T
+'Pieces.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.cliqueShort {V : Type} {q : Nat} {E : V → V → Prop} {c : V → Fin q} {x : V} {A : V → Prop}
+  (col : Girth.Proper E c) (cl : Pieces.Complete E A) (ax : A x) : Pieces.Short q A
+'Pieces.cliqueShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.enlarge {V : Type} (vs : List V) (fin : ∀ (i : V), i ∈ vs) (F : (V → Prop) → Prop) (S : V → Prop) (a : F S) :
+  ∃ B, Pieces.Maximal F B ∧ ∀ (i : V), S i → B i
+'Pieces.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.shape {V : Type} {q : Nat} {E : V → V → Prop} {x : V} {A P : V → Prop} {R : Nat} {H : V → V → Prop} {vs : List V}
+  (s : Pieces.Setup vs E H q R) (a : Pieces.Candidate E H P R A) (ax : A x) : Pieces.Complete E A ∨ Pieces.Thin E A
+'Pieces.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.disjoint {V : Type} {q : Nat} {E : V → V → Prop} {x u : V} {A B P : V → Prop} {R : Nat} {H : V → V → Prop}
+  {vs : List V} (s : Pieces.Setup vs E H q R) (a : Pieces.Maximal (Pieces.Candidate E H P R) A)
+  (b : Pieces.Maximal (Pieces.Candidate E H P R) B) (ax : A x) (bx : B x) (au : A u) (bu : B u) (xu : x ≠ u) : A = B
+'Pieces.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pieces.splitPieces {V : Type} {q : Nat} {E : V → V → Prop} {P : V → Prop} {R : Nat} {H : V → V → Prop} {vs : List V}
+  (s : Pieces.Setup vs E H q R) (seeds : Pieces.Seeds E H P R) :
+  (∀ (A : V → Prop), Pieces.Member E H P R A → Pieces.Complete E A ∨ Pieces.Thin E A) ∧
+    (∀ (A B : V → Prop),
+        Pieces.Member E H P R A → Pieces.Member E H P R B → ∀ (i j : V), A i → B i → A j → B j → i ≠ j → A = B) ∧
+      ∀ (i j : V),
+        P i →
+          P j →
+            E i j →
+              (H i j ∧ ∀ (A : V → Prop), Pieces.Member E H P R A → A i → ¬A j) ∨
+                ∃ A, Pieces.Member E H P R A ∧ A i ∧ A j ∧ ∀ (B : V → Prop), Pieces.Member E H P R B → B i → B j → B = A
+'Pieces.splitPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Breadth.build {V : Type} (E : V → V → Prop) (o : V) (r : Nat) : Nonempty (Breadth.Tree E o r)
+'Breadth.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+Breadth.climb {V : Type} {E : V → V → Prop} {o x : V} {r : Nat} (t : Breadth.Tree E o r) (a : Expansion.ball E o r x) :
+  Breadth.Trip t.edge (Expansion.ball E o r) o x (t.depth x)
+'Breadth.climb' depends on axioms: [propext, Quot.sound]
+Breadth.simplifyTrip {V : Type} {H : V → V → Prop} {P : V → Prop} {x y : V} {n : Nat} (w : Breadth.Trip H P x y n) :
+  ∃ M, Breadth.Chain H x y M ∧ (∀ (i : V), i ∈ M → P i) ∧ M.length ≤ n + 1
+'Breadth.simplifyTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Breadth.cycleRobust {V : Type} {E H : V → V → Prop} {x y : V} {L : List V} (a : Breadth.Chain H x y L)
+  (sub : ∀ (i j : V), H i j → E i j) (sym : ∀ (i j : V), E i j → E j i) (e : E x y) : Pieces.Robust E (Pieces.region L)
+'Breadth.cycleRobust' depends on axioms: [propext, Classical.choice, Quot.sound]
+Breadth.seeds {V : Type} {E : V → V → Prop} {o : V} {r n : Nat} (t : Breadth.Tree E o r)
+  (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i) (bound : r ≤ n) :
+  Pieces.Seeds E t.edge (Expansion.ball E o r) n
+'Breadth.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Breadth.top {V : Type} {E : V → V → Prop} {o : V} {r : Nat} {A : V → Prop} {t : Breadth.Tree E o r}
+  (sub : ∀ (i : V), A i → Expansion.ball E o r i) (co : Critical.Conn t.edge A) (ne : ∃ i, A i) :
+  ∃ v, A v ∧ ∀ (i : V), Breadth.Child t A i ↔ A i ∧ i ≠ v
+'Breadth.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.fit {V : Type} {vs : List V} {A : V → Prop} {q r : Nat} {E : V → V → Prop} {o : V} {t : Breadth.Tree E o r}
+  (nd : vs.Nodup) (fin : ∀ (i : V), i ∈ vs) (loop : ∀ (i : V), ¬E i i) (hq : 3 ≤ q) (color : ∃ c, Girth.Proper E c)
+  (good : Tally.Valid t A) : Expansion.Fits vs q (Tally.row vs t q A)
+'Tally.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.validity {V : Type} {vs : List V} {A : V → Prop} {q R r : Nat} {E : V → V → Prop} {o : V} {t : Breadth.Tree E o r}
+  (s : Pieces.Setup vs E t.edge q R) (m : Tally.Pool t R A) : Tally.Valid t A
+'Tally.validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.poolUnique {V : Type} {vs : List V} {A : V → Prop} {x y : V} {q R r : Nat} {E : V → V → Prop} {o : V}
+  {t : Breadth.Tree E o r} {B : V → Prop} (s : Pieces.Setup vs E t.edge q R) (a : Tally.Pool t R A)
+  (b : Tally.Pool t R B) (ax : A x) (ay : A y) (bx : B x) (byy : B y) (ne : x ≠ y) : A = B
+'Tally.poolUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.owner {V : Type} {vs : List V} {x y : V} {q R r : Nat} {E : V → V → Prop} {o : V} {t : Breadth.Tree E o r}
+  (s : Pieces.Setup vs E t.edge q R) (h : r ≤ R) (mx : Expansion.ball E o r x) (my : Expansion.ball E o r y)
+  (e : E x y) : ∃ A, Tally.Pool t R A ∧ A x ∧ A y
+'Tally.owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.enumerate {V : Type} {vs : List V} {q R r : Nat} {E : V → V → Prop} {o : V} {t : Breadth.Tree E o r}
+  (s : Pieces.Setup vs E t.edge q R) (h : r ≤ R) :
+  ∃ l,
+    l.Nodup ∧
+      (∀ (A : V → Prop), A ∈ l → Tally.Pool t R A) ∧
+        ∀ (i j : V), Expansion.ball E o r i → Expansion.ball E o r j → E i j → ∃ A, A ∈ l ∧ A i ∧ A j
+'Tally.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.decompose {V : Type} {vs : List V} {q R r : Nat} {E : V → V → Prop} {o : V} {t : Breadth.Tree E o r}
+  (s : Pieces.Setup vs E t.edge q R) (nd : vs.Nodup) (h : r ≤ R) (hq : 3 ≤ q) :
+  Expansion.Decomposed vs E q o (Expansion.ball E o r)
+'Tally.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.index {V : Type} {q : Nat} (l : List V) (P : V → Prop) (hq : 0 < q) (cap : Expansion.count l P ≤ q) :
+  ∃ f, ∀ (i j : V), i ∈ l → j ∈ l → P i → P j → f i = f j → i = j
+'Tally.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tally.smallRegion {V : Type} {q R : Nat} (vs : List V) (nd : vs.Nodup) (fin : ∀ (i : V), i ∈ vs) (E : V → V → Prop)
+  (sym : ∀ (i j : V), E i j → E j i) (loop : ∀ (i : V), ¬E i i) (deg : ∀ (i : V), Expansion.count vs (E i) = q) (o : V)
+  (hq : 3 ≤ q) (color : ∃ c, Girth.Proper E c) (hr : Expansion.Radius q vs.length R) :
+  ∃ S, Cubic.Safe E q S ∧ S.length ≤ 4 * R + 2
+'Tally.smallRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Switch.addLong {V : Type} {E : V → V → Prop} {a b : V} {k : Nat} (s : Switch.Sym E) (h : Switch.Long E k)
+  (f : Switch.Far E k a b) : Switch.Long (Switch.Add E a b) k
+'Switch.addLong' depends on axioms: [propext, Quot.sound]
+Switch.switching {V : Type} {E : V → V → Prop} {x y u v : V} {k : Nat} (s : Switch.Sym E) (h : Switch.Long E k)
+  (uv : E u v) (xu : Switch.Far E k x u) (yu : Switch.Far E k y u) (yv : Switch.Far E k y v) :
+  Switch.Long (Switch.Switched E x y u v) k
+'Switch.switching' depends on axioms: [propext, Quot.sound]
+Switch.high {V : Type} {E : V → V → Prop} {k : Nat} (s : Switch.Sym E) (h : Switch.Long E k) : Girth.High E k
+'Switch.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+Switch.volume {V : Type} {E : V → V → Prop} {vs : List V} {q : Nat} (nd : vs.Nodup) (fin : ∀ (i : V), i ∈ vs)
+  (cap : ∀ (i : V), Expansion.count vs (E i) ≤ q) (a : V) (r : Nat) :
+  Expansion.count vs (Expansion.ball E a r) ≤ (q + 1) ^ r
+'Switch.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+Switch.regular {V : Type} {k : Nat} {vs : List V} {q : Nat} {side : V → Bool} (nd : vs.Nodup) (fin : ∀ (i : V), i ∈ vs)
+  (bal : ∀ (t : Bool), (Expansion.count vs fun i => side i = t) = Expansion.count vs fun i => side i = !t) (hk : 3 ≤ k)
+  (big : 2 * (q + 1) ^ k < vs.length) : ∃ E, Switch.Good vs side q k E ∧ ∀ (i : V), Expansion.count vs (E i) = q
+'Switch.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+Examples.takeComponent {V : Type} {E : V → V → Prop} {vs : List V} {q k : Nat} {side : V → Bool} (nd : vs.Nodup)
+  (fin : ∀ (i : V), i ∈ vs) (o : V) (h : Switch.Good vs side q k E) (eq : ∀ (i : V), Expansion.count vs (E i) = q)
+  (hq : 3 ≤ q) : Examples.GraphWitness q k vs.length
+'Examples.takeComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Examples.construction {q k : Nat} (hq : 3 ≤ q) (hk : 3 ≤ k) (m : Nat) (big : (q + 1) ^ k < m) :
+  Examples.GraphWitness q k (2 * m)
+'Examples.construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Examples.lower {q k : Nat} (hq : 3 ≤ q) (hk : 5 ≤ k) {N : Nat} (room : 2 * ((q + 1) ^ k + 1) ≤ N) :
+  Examples.GraphWitness q k N
+'Examples.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Regimes.roomRadius {N q k : Nat} (hq : 3 ≤ q) (cap : N < 2 * ((q + 1) ^ (k + 1) + 1)) :
+  Expansion.Radius q N (q * q * (q * (k + 2)))
+'Regimes.roomRadius' depends on axioms: [propext, Quot.sound]
+Regimes.bracket (q N k : Nat) (hq : 3 ≤ q) (room : 2 * ((q + 1) ^ k + 1) ≤ N) :
+  ∃ j, k ≤ j ∧ 2 * ((q + 1) ^ j + 1) ≤ N ∧ N < 2 * ((q + 1) ^ (j + 1) + 1)
+'Regimes.bracket' depends on axioms: [propext, Quot.sound]
+Regimes.logarithmic {N q : Nat} (hq : 3 ≤ q) (room : 2 * ((q + 1) ^ 5 + 1) ≤ N) :
+  ∃ k,
+    5 ≤ k ∧
+      2 * ((q + 1) ^ k + 1) ≤ N ∧
+        N < 2 * ((q + 1) ^ (k + 1) + 1) ∧
+          Examples.GraphWitness q k N ∧ Regimes.Upper q N ((16 * (q * q) * q + 2) * (k - 3))
+'Regimes.logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Regimes.singleton {q : Nat} {V : Type} (vs : List V) (fin : ∀ (i : V), i ∈ vs) (E : V → V → Prop) (s : Switch.Sym E)
+  (loop : ∀ (i : V), ¬E i i) (x : V) (hq : 3 ≤ q) (deg : Expansion.count vs (E x) < q) : Cubic.Safe E q [x]
+'Regimes.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+Regimes.below {N q d : Nat} (hq : 3 ≤ q) (lt : d < q) (big : 2 * d + 1 ≤ N) :
+  Regimes.Admissible q d N ∧
+    ∀ {V : Type} (vs : List V),
+      (∀ (i : V), i ∈ vs) →
+        ∀ (E : V → V → Prop),
+          Switch.Sym E → (∀ (i : V), ¬E i i) → (∀ (i : V), Expansion.count vs (E i) = d) → ∀ (x : V), Cubic.Safe E q [x]
+'Regimes.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+Obstacle.pairPatch {V : Type} {E : V → V → Prop} {S : V → Prop} {n : Nat} (hn : 2 ≤ n)
+  (sym : ∀ (u v : V), E u v → E v u) (sq : Partial.SquareFree E) (six : Obstacle.NoHex E) (L : V → Prop)
+  (side : ∀ (x y : V), E x y → (L x ↔ ¬L y)) (u v : V) (su : S u) (sv : S v) (uv : E u v)
+  (du : Obstacle.Supply (E u) (n + 2)) (dv : Obstacle.Supply (E v) (n + 2)) (a : Obstacle.Twin E S u v)
+  (b : Obstacle.Twin E S v u) : Obstacle.Patch E S (Obstacle.background L (n + 1) ⋯) u
+'Obstacle.pairPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.lowPatch {V : Type} {E : V → V → Prop} {S L : V → Prop} {u : V} {n : Nat} (hn : 2 ≤ n) (sym : Switch.Sym E)
+  (sq : Partial.SquareFree E) (side : ∀ (x y : V), E x y → (L x ↔ ¬L y)) (su : S u)
+  (deg : Obstacle.Supply (E u) (n + 2)) (few : Obstacle.Few fun x => E u x ∧ S x) :
+  Obstacle.Patch E S (Obstacle.background L (n + 1) ⋯) u
+'Repair.lowPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.density {V : Type} {E : V → V → Prop} {S : V → Prop} {vs : List V} (sym : Switch.Sym E)
+  (sparse : 5 * Expansion.arcs vs E S S ≤ 11 * Expansion.count vs S) :
+  Expansion.count vs S ≤ 12 * Expansion.count vs (Repair.Center vs E S)
+'Repair.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.moore {V : Type} {E : V → V → Prop} {d : Nat} {vs : List V} (nd : vs.Nodup) (fin : ∀ (i : V), i ∈ vs)
+  (sym : Switch.Sym E) (deg : ∀ (i : V), Expansion.count vs (E i) = d) (u : V) (r : Nat) :
+  Expansion.count vs (Expansion.ball E u r) ≤ Repair.volumeBound d r
+'Repair.moore' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.pack {V : Type} {E : V → V → Prop} (vs : List V) (fin : ∀ (i : V), i ∈ vs) (sym : Switch.Sym E) (A : V → Prop) :
+  ∃ P, (∀ (i : V), P i → A i) ∧ Repair.Apart E P ∧ ∀ (i : V), A i → ∃ j, P j ∧ Expansion.ball E j 7 i
+'Repair.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.overlap {V : Type} {E : V → V → Prop} {u v : V} {P : V → Prop} {x y : V} (sym : Switch.Sym E)
+  (ap : Repair.Apart E P) (pu : P u) (pv : P v) (a : Expansion.ball E u 3 x) (b : Expansion.ball E v 3 y)
+  (near : x = y ∨ E x y) : u = v
+'Repair.overlap' depends on axioms: [propext, Quot.sound]
+Repair.assemble {V : Type} {E : V → V → Prop} {S : V → Prop} {q : Nat} {P : V → Prop} (vs : List V)
+  (fin : ∀ (i : V), i ∈ vs) (nd : vs.Nodup) (sym : Switch.Sym E) (ap : Repair.Apart E P) (bg : V → Fin q)
+  (pr : Girth.Proper E bg) (patches : ∀ (i : V), P i → Obstacle.Patch E S bg i) :
+  ∃ c,
+    Locality.Exterior E S c ∧
+      ∀ (f : V → Fin q), Girth.Proper E f → Expansion.count vs P ≤ Expansion.count vs (Repair.Changed S c f)
+'Repair.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.centerPatch {V : Type} {E : V → V → Prop} {S L : V → Prop} {u : V} {n : Nat} {vs : List V} (nd : vs.Nodup)
+  (fin : ∀ (i : V), i ∈ vs) (sym : Switch.Sym E) (sq : Partial.SquareFree E) (six : Obstacle.NoHex E)
+  (side : ∀ (x y : V), E x y → (L x ↔ ¬L y)) (hn : 2 ≤ n) (deg : ∀ (i : V), n + 2 ≤ Expansion.count vs (E i))
+  (a : Repair.Center vs E S u) : Obstacle.Patch E S (Obstacle.background L (n + 1) ⋯) u
+'Repair.centerPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.proportional {V : Type} {E : V → V → Prop} {S L : V → Prop} {q d : Nat} (vs : List V) (nd : vs.Nodup)
+  (fin : ∀ (i : V), i ∈ vs) (sym : Switch.Sym E) (sq : Partial.SquareFree E) (six : Obstacle.NoHex E)
+  (side : ∀ (x y : V), E x y → (L x ↔ ¬L y)) (hq : 3 ≤ q) (hd : q < d) (deg : ∀ (i : V), Expansion.count vs (E i) = d)
+  (sparse : 5 * Expansion.arcs vs E S S ≤ 11 * Expansion.count vs S) :
+  ∃ c,
+    Locality.Exterior E S c ∧
+      ∀ (f : V → Fin q),
+        Girth.Proper E f →
+          Expansion.count vs S ≤ 12 * Repair.volumeBound d 7 * Expansion.count vs (Repair.Changed S c f)
+'Repair.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.cycleTests {V : Type} {E : V → V → Prop} {L : V → Prop} (sym : Switch.Sym E)
+  (side : ∀ (x y : V), E x y → (L x ↔ ¬L y)) (h : Girth.High E 8) : Partial.SquareFree E ∧ Obstacle.NoHex E
+'Repair.cycleTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Repair.uniform {V : Type} {E : V → V → Prop} {L : V → Prop} {q d : Nat} (vs : List V) (nd : vs.Nodup)
+  (fin : ∀ (i : V), i ∈ vs) (sym : Switch.Sym E) (side : ∀ (x y : V), E x y → (L x ↔ ¬L y)) (high : Girth.High E 8)
+  (hq : 3 ≤ q) (hd : q < d) (deg : ∀ (i : V), Expansion.count vs (E i) = d) (limit : Nat)
+  (sparse : ∀ (A : V → Prop), Expansion.count vs A ≤ limit → 5 * Expansion.arcs vs E A A ≤ 11 * Expansion.count vs A) :
+  (∀ (A : V → Prop),
+      Expansion.count vs A ≤ limit →
+        ∃ c,
+          Locality.Exterior E A c ∧
+            ∀ (f : V → Fin q),
+              Girth.Proper E f →
+                Expansion.count vs A ≤ 12 * Repair.volumeBound d 7 * Expansion.count vs (Repair.Changed A c f)) ∧
+    ∀ (T : List V), Cubic.Safe E q T → limit < T.length
+'Repair.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splice.changes {V : Type} {E : V → V → Prop} {vs : List V} {d k : Nat} {side : V → Bool} {x y u v : V} (nd : vs.Nodup)
+  (fin : ∀ (i : V), i ∈ vs) (h : Splice.Regular vs side d k E) (hk : 3 ≤ k) (m : Splice.Move E side k x y u v) :
+  Splice.Regular vs side d k (Splice.swap E x y u v)
+'Splice.changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splice.swapDelta {V : Type} {E : V → V → Prop} {vs : List V} {d k : Nat} {side : V → Bool} {x y u v : V} (nd : vs.Nodup)
+  (fin : ∀ (i : V), i ∈ vs) (h : Splice.Regular vs side d k E) (hk : 3 ≤ k) (m : Splice.Move E side k x y u v)
+  (A : V → Prop) :
+  Expansion.arcs vs (Splice.swap E x y u v) A A + Splice.cost A x y + Splice.cost A u v =
+    Expansion.arcs vs E A A + Splice.cost A x u + Splice.cost A y v
+'Splice.swapDelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splice.preserve {V : Type} {E : V → V → Prop} {vs : List V} {d k t : Nat} {side : V → Bool} {x y u v : V} {D : V → Prop}
+  (nd : vs.Nodup) (fin : ∀ (i : V), i ∈ vs) (h : Splice.Regular vs side d k E) (hk : 3 ≤ k)
+  (m : Splice.Move E side k x y u v) (closed : ∀ (i j : V), E i j → (D i ↔ D j)) (dx : D x) (du : ¬D u)
+  (sp : Splice.Sparse vs E t) : Splice.Sparse vs (Splice.swap E x y u v) t
+'Splice.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splice.connect {V : Type} {E : V → V → Prop} {vs : List V} {d k t : Nat} {side : V → Bool} (nd : vs.Nodup)
+  (fin : ∀ (i : V), i ∈ vs) (r₀ : V) (hd : 2 ≤ d) (hk : 3 ≤ k) (h₀ : Splice.Regular vs side d k E)
+  (s₀ : Splice.Sparse vs E t) : ∃ G, Splice.Regular vs side d k G ∧ Splice.Sparse vs G t ∧ Critical.Conn G fun x => True
+'Splice.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splice.decay {d b M n s r : Nat} (hd : 0 < d) (hn : 0 < n) (hr : s ≤ 20 * r) (small : 12 * d * (72 * d) ^ 20 * s ≤ n)
+  (bound : n ^ r * b ≤ (36 * d) ^ s * (12 * d * s) ^ r * M) : 2 ^ s * b ≤ M
+'Splice.decay' depends on axioms: [propext, Quot.sound]
+Splice.connectedRepair {V : Type} {E : V → V → Prop} {vs : List V} {d t : Nat} {side : V → Bool} {q : Nat}
+  (nd : vs.Nodup) (fin : ∀ (i : V), i ∈ vs) (r : V) (hq : 3 ≤ q) (hd : q < d) (h : Splice.Regular vs side d 10 E)
+  (sp : Splice.Sparse vs E t) :
+  ∃ G,
+    Splice.Regular vs side d 10 G ∧
+      (Critical.Conn G fun x => True) ∧
+        (∀ (A : V → Prop),
+            Expansion.count vs A ≤ t →
+              ∃ c,
+                Locality.Exterior G A c ∧
+                  ∀ (f : V → Fin q),
+                    Girth.Proper G f →
+                      Expansion.count vs A ≤ 12 * Repair.volumeBound d 7 * Expansion.count vs (Repair.Changed A c f)) ∧
+          ∀ (T : List V), Cubic.Safe G q T → t < T.length
+'Splice.connectedRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean proof build passed.

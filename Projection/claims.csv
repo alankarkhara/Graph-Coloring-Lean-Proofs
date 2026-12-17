@@ -1,0 +1,12 @@
+Paper,Number,Claim,Status,Evidence or gap
+II,1,Tree width,Full,Census.exactTree proves the exact threshold and both special cases. Census.generalWidth also proves the arbitrary-port characterization.
+II,2,Cycle width,Full,"Ring.exactCycle proves both thresholds for every palette of size at least three. Ring.simple and Ring.completedCycle verify simplicity, connectedness, regularity and the exact width of the replicated projection."
+II,3,List size equals degree,Full,Minimal.degree builds an injection and surjection with the same map between neighbors and list elements. It derives Branch.listDegree hypotheses from deletion colorings.
+II,4,Forbidden rows on paths,Full,Rows.lower injects Fin ((d+1)*d^n) into the forbidden products for d=q−1 and n=k−2. Ordinary forbidden rows are a special case.
+II,5,Obstruction generating polynomial,Full,EnumTree.polynomial proves every coefficient for any enumeration of admissible subtrees and any valid roots. EnumTree.allCoefficients constructs the enumeration and roots. EnumTree.meaning identifies partial words with minimal nonextendible assignments.
+II,6,Transfer of the extremum,Full,"Census.extremalTransfer proves existence, the upper bound and attainment with original ports. Census.arbitraryBudget treats every integer W at least q."
+II,7,Capped recurrence,Full,Extremal.correspondence equates numerical records with rooted trees. Extremal.recurrence proves both maxima with attainment in the recursive tree encoding.
+II,8,Power-law exponent,Full,"Asymptotic.orderCuts, obstructionCuts and exponential prove the sharp bound and growth rates in integer form. The conversion via rational density to the real logarithm notation is analytical."
+II,9,Center recurrence and all maximizers,Full,Extremal.allTrees and assemble characterize optimal centers. Branch necessity and sufficiency follow from branchMax and reconstruct. The encoding distinguishes child slots and permits duplicate descriptions.
+II,10,Four-color tree formula,Full,Slots.equivalence identifies attainable orders above one. Slots.fourExact proves the digit identity and sharp obstruction length for every integer width budget W ≥ 4. Slots.fourBudget specializes to W = 2K + 2.
+II,11,Binary interval inequalities,Full,Digits.interval uses Digits.sumEq and Digital.binary and Digital.reverse. The second inequality is multiplied by two.

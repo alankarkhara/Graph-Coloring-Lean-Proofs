@@ -1,0 +1,7 @@
+Extension K2, 3 total 27 rejected 6 joint optimum 1 separate sum 2
+Extension K2, 4 total 81 rejected 36 joint optimum 3 separate sum 6
+Projection all unsaturated and saturated center candidates K=1..50 PASS
+Masks n 3 graphs 8 chromatic 3 1 equality 1
+Masks n 4 graphs 64 chromatic 3 22 equality 6
+Masks n 5 graphs 1024 chromatic 3 582 equality 75
+Masks n 6 graphs 32768 chromatic 3 22377 equality 1755

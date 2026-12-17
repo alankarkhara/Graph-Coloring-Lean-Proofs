@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this version of the formal proofs."
+title: "Lean proofs for Universal extension of vertex colorings in regular graphs"
+type: software
+version: "0.1.0-rc.17"
+authors:
+  - family-names: Khara
+    given-names: Alankar S. S.
+    affiliation: Natural Philosophy Research Centre, British Columbia, Canada

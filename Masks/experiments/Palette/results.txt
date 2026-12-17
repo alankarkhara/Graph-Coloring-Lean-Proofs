@@ -1,0 +1,12 @@
+graphs 1 [(True, 1)] 2
+graphs 2 [(True, 2)] 8
+graphs 3 [(True, 8)] 64
+graphs 4 [(False, 1), (True, 63)] 1008
+graphs 5 [(False, 66), (True, 958)] 30656
+graphs 6 [(False, 5214), (True, 27554)] 0
+square 12 cut 18 distance 4 merges,nodes,2SAT (9, 1, 1)
+square 24 cut 36 distance 8 merges,nodes,2SAT (21, 1, 1)
+square 48 cut 72 distance 16 merges,nodes,2SAT (45, 1, 1)
+square 96 cut 144 distance 32 merges,nodes,2SAT (93, 1, 1)
+square 192 cut 288 distance 64 merges,nodes,2SAT (189, 1, 1)
+all masks 12 [((False, 0), 2), ((False, 4), 24), ((False, 6), 132), ((False, 8), 276), ((False, 10), 828), ((False, 12), 1288), ((False, 14), 1212), ((False, 16), 240), ((False, 18), 4), ((True, 16), 90)]
