@@ -1,0 +1,38 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+Checking Counting
+'Pinning.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinning.threshold' depends on axioms: [propext, Quot.sound]
+Checking Structure
+'Structure.midRankCertificate' depends on axioms: [Lean.ofReduceBool]
+'Structure.midParity' depends on axioms: [propext, Lean.ofReduceBool]
+Checking Boundary
+'Boundary.middle' depends on axioms: [Lean.ofReduceBool]
+Checking Contexts
+Checking Chain
+'Chain.pinLowerBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Chain.colorable' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Chain.manyWide' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Pentagon
+'Chain.pentagonBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Geometry
+'Chain.graphBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+vertices, edges, pentagons, rank: 24 45 35 22
+small even-intersection sets: 29
+vertices, edges, pentagons, rank: 30 54 31 25
+small even-intersection sets: 40
+role, colorings, contexts, min extensions, min positions: 0 1098 16 16 3
+role, colorings, contexts, min extensions, min positions: 1 22452 1536 7 3
+role, colorings, contexts, min extensions, min positions: 2 1098 16 60 5
+vertices, edges, pentagons, rank: 138 276 190 139
+blocks, vertices, pin lower bound: 5 138 3
+colors: 0 1 0 1 0 1 1 1 1 0 1 0 2 2 2 2 0 2 2 0 1 0 1 0 2 0 2 1 2 0 0 2 0 1 0 2 1 0 0 2 2 1 1 1 2 0 1 2 2 1 1 0 0 2 1 2 1 2 1 0 1 2 1 0 1 2 2 2 2 0 1 1 0 0 0 0 1 1 0 0 2 2 1 2 0 2 0 2 0 1 0 2 0 1 0 2 2 2 2 1 0 0 1 1 1 1 0 0 1 1 2 2 0 2 1 2 1 2 1 0 2 2 2 1 2 1 0 0 0 0 1 0 0 1 2 1 2 1
+24 45 35 22 {3: 6, 4: 23}
+proper assignments 1098
+role, raw contexts, minima 0 96 16 3
+role, raw contexts, minima 2 96 60 5
+30 54 31 25 {3: 12, 4: 28}
+proper assignments 22452
+role, raw contexts, minima 1 9216 7 3
+Pentagon checks passed (all)
+Additional check of Multiplicity.lean against the same clean Chain.olean
+'Chain.multiplicity' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

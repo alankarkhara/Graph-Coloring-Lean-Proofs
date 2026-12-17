@@ -1,0 +1,11 @@
+result,status,Lean declarations,remaining argument
+Theorem 1 item 1,partial,Structure.endParity and Structure.midParity,Global cut assembly in Lemma 5
+Theorem 1 item 2,partial,Structure.endRankCertificate and Structure.midRankCertificate,Assembling ranks by interface projection
+Theorem 1 item 3,chain model,Chain.graphBound and Chain.pentagonBound and Chain.manyWide and Pinning.deficit,Identification of graph support sums with the encoded witnesses
+Theorem 1 item 4,partial,Chain.extendPrefix and Chain.colorable,Pathwidth and running time
+Proposition 2,written proof,,Binary affine reduction and integration
+Lemma 3,finite certificates,Structure.endStructure and Structure.midStructure and Structure.endRankCertificate and Structure.midRankCertificate and Structure.endParity and Structure.midParity,Graph interpretation of certificate predicates
+Lemma 4,partial,Chain.locality and Chain.rangeTwo and Structure.midRankCertificate and Structure.endRankCertificate,Full rank and graph assembly
+Lemma 5,written proof,,Cut argument across blocks
+Lemma 6,finite certificates,Boundary.left and Boundary.middle and Boundary.right and Chain.allContexts and Chain.three,Correspondence between input labels and paper
+Corollary 7,chain model,Chain.freeCount and Chain.branchCount and Chain.multiplicity,Projection from all pentagons to block witnesses

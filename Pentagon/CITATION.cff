@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the software archive separately from the manuscript."
+title: "Lean proofs for Linear pinning requirements for pentagons in four-regular graphs"
+version: "0.1.0-rc.1"
+type: software
+doi: "10.5281/zenodo.25335573"
+date-released: 2026-12-17
+authors:
+  - family-names: Khara
+    given-names: Alankar S. S.
+    orcid: "https://orcid.org/0009-0000-1757-6450"
+    affiliation: "Natural Philosophy Research Centre, British Columbia, Canada"
+repository-code: "https://github.com/alankarkhara/Graph-Coloring-Lean-Proofs"
