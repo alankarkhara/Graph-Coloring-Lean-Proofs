@@ -1,0 +1,1077 @@
+AllCuts	AllCuts._auxLemma.1	propext
+AllCuts	Grid.Cut.allShores	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+AllCuts	Grid.Cut.allShores._unary	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+AllCuts	Grid.Cut.cutCertificate	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+AllCuts	Grid.Cut.restore	Classical.choice,Quot.sound,propext
+AllCuts	Grid.Cut.shoreMem	Classical.choice,Quot.sound,propext
+AllCuts	Grid.Cut.smallCut	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Axes	Grid.Cut.Common.cols	
+Axes	Grid.Cut.Common.rows	
+Axes	Grid.Cut.axis.eq_1	
+Axes	Grid.Cut.axis.eq_2	
+Axes	Grid.Cut.boxPay	Classical.choice,Quot.sound,propext
+Axes	Grid.Cut.cflat	Classical.choice,Quot.sound,propext
+Axes	Grid.Cut.charge	Classical.choice,Quot.sound,propext
+Axes	Grid.Cut.common	Classical.choice,Quot.sound,propext
+Axes	Grid.Cut.rflat	Classical.choice,Quot.sound,propext
+Axes	Grid.Cut.travel	Classical.choice,Quot.sound,propext
+Axes	_private.Axes.0.Grid.Cut.axis.match_1.eq_1	
+Axes	_private.Axes.0.Grid.Cut.axis.match_1.eq_2	
+Basis7	Matrix7.FitsAll.eq_1	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.PathRow.eq_1	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.augment	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.basisExists	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Basis7	Matrix7.circ.eq_1	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.circLin	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.gradient.eq_1	
+Basis7	Matrix7.independent.eq_1	
+Basis7	Matrix7.independent.eq_2	
+Basis7	Matrix7.linear.eq_1	
+Basis7	Matrix7.pathRows	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.paths	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.root.eq_1	
+Basis7	Matrix7.rowCycle	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.thin	Classical.choice,Quot.sound,propext
+Basis7	Matrix7.vanish.eq_1	Classical.choice,Quot.sound,propext
+Basis7	_private.Basis7.0.Matrix7.independent.match_1.eq_1	
+Basis7	_private.Basis7.0.Matrix7.independent.match_1.eq_2	
+Belts	Grid.Layout.mk.inj	
+Belts	Grid.Layout.mk.injEq	propext
+Belts	Grid.Layout.mk.sizeOf_spec	
+Belts	Grid.Layout.sites	
+Belts	Grid.Pin.attach.inj	
+Belts	Grid.Pin.attach.injEq	propext
+Belts	Grid.Pin.attach.sizeOf_spec	
+Belts	Grid.Pin.face.inj	
+Belts	Grid.Pin.face.injEq	propext
+Belts	Grid.Pin.face.sizeOf_spec	
+Belts	Grid.Zone.rim.sizeOf_spec	
+Belts	Grid.Zone.strip.inj	
+Belts	Grid.Zone.strip.injEq	propext
+Belts	Grid.Zone.strip.sizeOf_spec	
+Belts	Grid.compatible	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Belts	Grid.exterior.eq_1	
+Belts	Grid.holds.eq_1	
+Belts	Grid.holds.eq_2	
+Belts	Grid.resident.eq_1	
+Belts	Grid.resident.eq_2	
+Belts	Grid.stage1	Classical.choice,Quot.sound,propext
+Belts	Grid.untouched	Classical.choice,Quot.sound,propext
+Belts	Grid.zone.eq_1	
+Belts	Grid.zone.eq_2	
+Belts	Grid.zone.eq_3	
+Belts	Grid.zone.eq_4	
+Belts	Grid.zone.eq_5	
+Belts	Grid.zone.eq_6	
+Belts	Grid.zoneFixed	Classical.choice,Quot.sound,propext
+Belts	_private.Belts.0.Grid.boss.match_1.eq_1	
+Belts	_private.Belts.0.Grid.boss.match_1.eq_2	
+Belts	_private.Belts.0.Grid.resident.match_1.eq_1	
+Belts	_private.Belts.0.Grid.resident.match_1.eq_2	
+Belts	_private.Belts.0.Grid.zone.match_1.eq_1	
+Belts	_private.Belts.0.Grid.zone.match_1.eq_2	
+Belts	_private.Belts.0.Grid.zone.match_1.eq_3	
+Belts	_private.Belts.0.Grid.zone.match_1.eq_4	
+Belts	_private.Belts.0.Grid.zone.match_1.eq_5	
+Belts	_private.Belts.0.Grid.zone.match_1.eq_6	
+Boundary7	Red.adjMem	Lean.ofReduceBool,Quot.sound,propext
+Boundary7	Red.bound.eq_1	
+Boundary7	Red.census	Lean.ofReduceBool,Quot.sound,propext
+Boundary7	Red.check.eq_1	
+Boundary7	Red.check.eq_2	
+Boundary7	Red.data	Lean.ofReduceBool
+Boundary7	Red.exactAdj	Lean.ofReduceBool
+Boundary7	Red.exhaustive	Lean.ofReduceBool
+Boundary7	Red.filtMono	Quot.sound,propext
+Boundary7	Red.pruning	Lean.ofReduceBool,Quot.sound,propext
+Boundary7	Red.small.eq_1	
+Boundary7	Red.sound	Lean.ofReduceBool,Quot.sound,propext
+Boundary7	Red.totalMono	propext
+Boundary7	Red.val.eq_1	
+Boundary7	_private.Boundary7.0.Red.tot.match_1.eq_1	
+Boundary7	_private.Boundary7.0.Red.tot.match_1.eq_2	
+Bridge	Bridge._auxLemma.1	Quot.sound,propext
+Bridge	Red.Encoding.covers	Classical.choice,Quot.sound,propext
+Bridge	Red.Encoding.fromTo	Classical.choice,Quot.sound,propext
+Bridge	Red.Encoding.into	Classical.choice,Quot.sound,propext
+Bridge	Red.Encoding.mk.inj	Classical.choice,Quot.sound,propext
+Bridge	Red.Encoding.mk.injEq	Classical.choice,Quot.sound,propext
+Bridge	Red.Encoding.mk.sizeOf_spec	Classical.choice,Quot.sound,propext
+Bridge	Red.Encoding.rows	Classical.choice,Quot.sound,propext
+Bridge	Red.Encoding.toFrom	Classical.choice,Quot.sound,propext
+Bridge	Red.actualBlock	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Bridge	Red.deleteBoxes	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Bridge	Red.encodedPath	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Bridge	Red.isSub.eq_1	
+Bridge	Red.isSub.eq_2	
+Bridge	Red.labelFree	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Bridge	Red.labelMem	Classical.choice,Quot.sound,propext
+Bridge	Red.member	Classical.choice,Quot.sound,propext
+Bridge	Red.ndMap	Quot.sound,propext
+Bridge	Red.near.eq_1	
+Bridge	Red.xy.eq_1	
+Bridge	Red.xy.eq_2	
+Bridge	_private.Bridge.0.Grid.original.match_1.eq_1	
+Bridge	_private.Bridge.0.Grid.original.match_1.eq_2	
+Bridge	_private.Bridge.0.Red.isSub.match_1.eq_1	
+Bridge	_private.Bridge.0.Red.isSub.match_1.eq_2	
+Bridge	_private.Bridge.0.Red.xy.match_1.eq_1	
+Bridge	_private.Bridge.0.Red.xy.match_1.eq_2	
+Channels	Grid.Btm.eq_1	
+Channels	Grid.Left.eq_1	
+Channels	Grid.Right.eq_1	
+Channels	Grid.Top.eq_1	
+Channels	Grid.hor.eq_1	
+Channels	Grid.horizEq	Classical.choice,Quot.sound,propext
+Channels	Grid.point.eq_1	
+Channels	Grid.sideHooks	Classical.choice,Quot.sound,propext
+Channels	Grid.subHooks	Classical.choice,Quot.sound,propext
+Color	Color._auxLemma.1	Quot.sound,propext
+Color	Color._auxLemma.2	propext
+Color	Red.Path.sub	Quot.sound,propext
+Color	Red.canonical	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Color	Red.choose3	Classical.choice,Quot.sound,propext
+Color	Red.copyColor	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Color	Red.extendsWord	Lean.ofReduceBool,Quot.sound,propext
+Color	Red.extension	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Color	Red.inject	Quot.sound,propext
+Color	Red.localColor	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Color	Red.restore	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Color	Red.tableOK	Lean.ofReduceBool,propext
+Connected7	Grid.baseRow	Classical.choice,Quot.sound,propext
+Connected7	Grid.connected	Classical.choice,Quot.sound,propext
+Connected7	Grid.connectedCore	Classical.choice,Quot.sound,propext
+Connected7	Grid.row0	Classical.choice,Quot.sound,propext
+CoreSmall	Grid.noSquare	Classical.choice,Quot.sound,propext
+CoreSmall	Grid.noTri	Quot.sound,propext
+Correspondence	Grid.anyInventory	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Correspondence	Grid.encodeProper	Classical.choice,Quot.sound,propext
+Correspondence	Grid.fixedSize.eq_1	
+Correspondence	Grid.monotoneTotal	Classical.choice,Quot.sound,propext
+Correspondence	Grid.rep.eq_1	
+Correspondence	Grid.represents	propext
+CountWords	Grid.cart	Quot.sound,propext
+CountWords	Grid.dataVec	Quot.sound,propext
+CountWords	Grid.manySignatures	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+CountWords	Grid.ndImage	Quot.sound,propext
+CountWords	Grid.vecLength	propext
+CountWords	Grid.vectors.eq_1	
+CountWords	Grid.vectors.eq_2	
+CountWords	_private.CountWords.0.Grid.vectors.match_1.eq_1	
+CountWords	_private.CountWords.0.Grid.vectors.match_1.eq_2	
+Cuts	Cut.count.eq_1	
+Cuts	Cut.fixed.eq_1	
+Cuts	Cut.prune	Quot.sound,propext
+Cuts	Cuts._auxLemma.1	Quot.sound,propext
+Cuts	Cuts._auxLemma.2	Quot.sound,propext
+Cuts	Pinning.total.eq_1	
+Cuts	Pinning.total.eq_2	
+Cuts	Sharp.block	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Cuts	Sharp.checked	Lean.ofReduceBool,Quot.sound,propext
+Cuts	Sharp.explore.eq_1	Quot.sound,propext
+Cuts	Sharp.explore.eq_2	Quot.sound,propext
+Cuts	Sharp.shape.eq_1	Quot.sound,propext
+Cuts	Sharp.shape.eq_2	Quot.sound,propext
+Cuts	Sharp.shape.eq_3	Quot.sound,propext
+Cuts	Sharp.shape.eq_4	Quot.sound,propext
+Cuts	Sharp.sound	Classical.choice,Quot.sound,propext
+Cuts	_private.Cuts.0.Pinning.total.match_1.eq_1	
+Cuts	_private.Cuts.0.Pinning.total.match_1.eq_2	
+Cuts	_private.Cuts.0.Sharp.explore.match_1.eq_1	
+Cuts	_private.Cuts.0.Sharp.explore.match_1.eq_2	
+Cuts	_private.Cuts.0.Sharp.shape.match_1.eq_1	
+Cuts	_private.Cuts.0.Sharp.shape.match_1.eq_2	
+Cuts	_private.Cuts.0.Sharp.shape.match_1.eq_3	
+Cuts	_private.Cuts.0.Sharp.shape.match_1.eq_4	
+Degree	Degree._auxLemma.1	propext
+Degree	Degree._auxLemma.10	Quot.sound,propext
+Degree	Degree._auxLemma.2	propext
+Degree	Degree._auxLemma.3	propext
+Degree	Degree._auxLemma.4	propext
+Degree	Degree._auxLemma.5	propext
+Degree	Degree._auxLemma.6	Classical.choice,Quot.sound,propext
+Degree	Degree._auxLemma.7	propext
+Degree	Degree._auxLemma.8	propext
+Degree	Degree._auxLemma.9	propext
+Degree	Grid.boxDegree	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Degree	Grid.east.eq_1	
+Degree	Grid.localDeg	Lean.ofReduceBool
+Degree	Grid.north.eq_1	
+Degree	Grid.originalDegree	Classical.choice,Quot.sound,propext
+Degree	Grid.regular	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Degree	Grid.sideSpec.eq_1	
+Degree	Grid.south.eq_1	
+Degree	Grid.west.eq_1	
+Degree	Red.labels.eq_1	
+DeltaMin	Grid.capLe	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+DeltaMin	Grid.minDelta	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+DeltaMin	Grid.singleMark	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+DeltaMin	Grid.support.eq_1	Classical.choice,Quot.sound,propext
+DeltaMin	Grid.supportMem	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+DeltaMin	Grid.zeroDelta	Classical.choice,Quot.sound,propext
+Dimension7	Matrix7.adjust	Quot.sound,propext
+Dimension7	Matrix7.anti.eq_1	
+Dimension7	Matrix7.compareLength	Classical.choice,Quot.sound,propext
+Dimension7	Matrix7.diffZero	Quot.sound,propext
+Dimension7	Matrix7.evals.eq_1	
+Dimension7	Matrix7.onto	Quot.sound,propext
+Dimension7	Matrix7.rangeEval	Quot.sound,propext
+Dimension7	Matrix7.ternary.eq_1	
+Dimension7	Matrix7.ternaryData	Quot.sound,propext
+EdgeCount	EdgeCount._auxLemma.1	propext
+EdgeCount	EdgeCount._auxLemma.2	Quot.sound,propext
+EdgeCount	EdgeCount._auxLemma.3	propext
+EdgeCount	EdgeCount._auxLemma.4	propext
+EdgeCount	EdgeCount._auxLemma.5	propext
+EdgeCount	Grid.arcsOf	Classical.choice,Quot.sound,propext
+EdgeCount	Grid.crossingInventory	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+EdgeCount	Grid.edgeCount	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Eliminate	Grid.Cut.Center.mk.inj	
+Eliminate	Grid.Cut.Center.mk.injEq	propext
+Eliminate	Grid.Cut.Center.mk.sizeOf_spec	
+Eliminate	Grid.Cut.eliminate	
+Eliminate	Grid.Cut.optimal	Quot.sound,propext
+Eliminate	Grid.Cut.reduce	Classical.choice,Quot.sound,propext
+Eliminate	Grid.Cut.strict	Quot.sound,propext
+EndRank	Cut.links.eq_1	
+EndRank	Rank.backward	Quot.sound,propext
+EndRank	Rank.fifth	Quot.sound,propext
+EndRank	Rank.integrate_false	Quot.sound,propext
+EndRank	Rank.treeStep	Quot.sound,propext
+EndRank	Rank.useEdges	propext
+EndRank	Wide.edges.eq_1	
+ExactGrid	Grid.bottom.eq_1	
+ExactGrid	Grid.bottom.eq_2	
+ExactGrid	Grid.exactGrid	Quot.sound,propext
+ExactGrid	Grid.fits.eq_1	
+ExactGrid	Grid.pe.eq_1	
+ExactGrid	Grid.pe.eq_2	
+ExactGrid	Grid.po.eq_1	
+ExactGrid	Grid.po.eq_2	
+ExactGrid	Grid.pot.eq_1	
+ExactGrid	Grid.pot.eq_2	
+ExactGrid	Grid.pot.eq_3	
+ExactGrid	_private.ExactGrid.0.Grid.bottom.match_1.eq_1	
+ExactGrid	_private.ExactGrid.0.Grid.bottom.match_1.eq_2	
+ExactGrid	_private.ExactGrid.0.Grid.pot.match_1.eq_1	
+ExactGrid	_private.ExactGrid.0.Grid.pot.match_1.eq_2	
+ExactGrid	_private.ExactGrid.0.Grid.pot.match_1.eq_3	
+Faces	Faces._auxLemma.1	propext
+Faces	Faces._auxLemma.2	propext
+Faces	Faces._auxLemma.3	propext
+Faces	Faces._auxLemma.4	propext
+Faces	Faces._auxLemma.5	propext
+Faces	Faces._auxLemma.6	propext
+Faces	Faces._auxLemma.7	propext
+Faces	Grid.Ring.ab	
+Faces	Grid.Ring.bc	
+Faces	Grid.Ring.cd	
+Faces	Grid.Ring.dz	
+Faces	Grid.Ring.mk.inj	
+Faces	Grid.Ring.mk.injEq	propext
+Faces	Grid.Ring.mk.sizeOf_spec	
+Faces	Grid.Ring.nd	
+Faces	Grid.Ring.unit	Classical.choice,Quot.sound,propext
+Faces	Grid.Ring.za	
+Faces	Grid.V.e.inj	
+Faces	Grid.V.e.injEq	propext
+Faces	Grid.V.e.sizeOf_spec	
+Faces	Grid.V.o.inj	
+Faces	Grid.V.o.injEq	propext
+Faces	Grid.V.o.sizeOf_spec	
+Faces	Grid.V.s.inj	
+Faces	Grid.V.s.injEq	propext
+Faces	Grid.V.s.sizeOf_spec	
+Faces	Grid.anchored	Classical.choice,Quot.sound,propext
+Faces	Grid.arbitraryPins	Classical.choice,Quot.sound,propext
+Faces	Grid.bit.eq_1	
+Faces	Grid.bit.eq_2	
+Faces	Grid.bit.eq_3	
+Faces	Grid.edge.eq_1	
+Faces	Grid.edge.eq_2	
+Faces	Grid.edge.eq_3	
+Faces	Grid.edge.eq_4	
+Faces	Grid.edge.eq_5	
+Faces	Grid.edge.eq_6	
+Faces	Grid.edges	Quot.sound,propext
+Faces	Grid.faceOf.rot	propext
+Faces	Grid.flip	Quot.sound,propext
+Faces	Grid.live.eq_1	
+Faces	Grid.live.eq_2	
+Faces	Grid.live.eq_3	
+Faces	Grid.oddFace	Classical.choice,Quot.sound,propext
+Faces	Grid.original.eq_1	
+Faces	Grid.original.eq_2	
+Faces	Grid.paint.eq_1	
+Faces	Grid.paint.eq_2	
+Faces	Grid.paint.eq_3	
+Faces	Grid.transfer	Classical.choice,Quot.sound,propext
+Faces	Grid.verts.eq_1	
+Faces	Grid.viewMap	
+Faces	_private.Faces.0.Grid.decEqV.proof_1._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_10._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_11._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_12._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_13._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_14._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_15._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_2._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_3._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_4._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_5._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_6._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_7._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_8._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.decEqV.proof_9._@.Faces._hyg.57	
+Faces	_private.Faces.0.Grid.edge.match_1.eq_1	
+Faces	_private.Faces.0.Grid.edge.match_1.eq_2	
+Faces	_private.Faces.0.Grid.edge.match_1.eq_3	
+Faces	_private.Faces.0.Grid.edge.match_1.eq_4	
+Faces	_private.Faces.0.Grid.edge.match_1.eq_5	
+Faces	_private.Faces.0.Grid.edge.match_1.eq_6	
+Faces	_private.Faces.0.Grid.live.match_1.eq_1	
+Faces	_private.Faces.0.Grid.live.match_1.eq_2	
+Faces	_private.Faces.0.Grid.live.match_1.eq_3	
+Faces	_private.Faces.0.Grid.original.match_1.eq_1	
+Faces	_private.Faces.0.Grid.original.match_1.eq_2	
+Family7	Grid.Geometry.complete	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.connected	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.has5	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.no3	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.no4	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.nodup	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.order	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.regular	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.simple	Classical.choice,Quot.sound,propext
+Family7	Grid.Geometry.symmetric	Classical.choice,Quot.sound,propext
+Family7	Grid.family	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Family7	Grid.geometry	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Family7	_private.Family7.0.Grid.liveN.match_1.eq_1	
+Family7	_private.Family7.0.Grid.liveN.match_1.eq_2	
+Five	Five._auxLemma.1	Quot.sound,propext
+Five	Five._auxLemma.2	propext
+Five	Five._auxLemma.3	propext
+Five	Five.all	Lean.ofReduceBool,propext
+Five	Five.choices	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Forest	Forest._auxLemma.1	propext
+Forest	Forest._auxLemma.2	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.degreeIn.eq_1	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.degreeIn.eq_2	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.fewForest	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Forest	Grid.Cut.forest	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.inside.eq_1	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.inside.eq_2	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.one	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.original.eq_1	
+Forest	Grid.Cut.originalLive	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.quad	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.rev	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.six	Quot.sound,propext
+Forest	Grid.Cut.tri	Classical.choice,Quot.sound,propext
+Forest	Grid.Cut.yes	Classical.choice,Quot.sound,propext
+Forest	_private.Forest.0.Grid.Cut.degreeIn.match_1.eq_1	
+Forest	_private.Forest.0.Grid.Cut.degreeIn.match_1.eq_2	
+Full	Full._auxLemma.1	propext
+Full	Full._auxLemma.2	propext
+Full	Full._auxLemma.3	propext
+Full	Full._auxLemma.4	propext
+Full	Full._auxLemma.5	propext
+Full	Grid.Node.base.inj	
+Full	Grid.Node.base.injEq	propext
+Full	Grid.Node.base.sizeOf_spec	
+Full	Grid.Node.box.inj	
+Full	Grid.Node.box.injEq	propext
+Full	Grid.Node.box.sizeOf_spec	
+Full	Grid.atJoin	
+Full	Grid.classify	Classical.choice,Quot.sound,propext
+Full	Grid.confined.rot	
+Full	Grid.cont	propext
+Full	Grid.coreOnly.eq_1	
+Full	Grid.coreOnly.eq_2	
+Full	Grid.loop5.eq_1	
+Full	Grid.loop5.rot	Quot.sound,propext
+Full	Grid.portZone	
+Full	Grid.wire.eq_1	
+Full	Grid.wire.eq_2	
+Full	Grid.wire.eq_3	
+Full	Grid.wire.eq_4	
+Full	_private.Full.0.Grid.belt.match_1.eq_1	
+Full	_private.Full.0.Grid.belt.match_1.eq_2	
+Full	_private.Full.0.Grid.decEqNode.proof_1._@.Full._hyg.33	
+Full	_private.Full.0.Grid.decEqNode.proof_2._@.Full._hyg.33	
+Full	_private.Full.0.Grid.decEqNode.proof_3._@.Full._hyg.33	
+Full	_private.Full.0.Grid.decEqNode.proof_4._@.Full._hyg.33	
+Full	_private.Full.0.Grid.decEqNode.proof_5._@.Full._hyg.33	
+Full	_private.Full.0.Grid.decEqNode.proof_6._@.Full._hyg.33	
+Full	_private.Full.0.Grid.decEqNode.proof_7._@.Full._hyg.33	
+Full	_private.Full.0.Grid.wire.match_1.eq_1	
+Full	_private.Full.0.Grid.wire.match_1.eq_2	
+Full	_private.Full.0.Grid.wire.match_1.eq_3	
+Full	_private.Full.0.Grid.wire.match_1.eq_4	
+FullMarks	Grid.blockRead	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+FullMarks	Grid.faceDecode	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+FullMarks	Grid.faceRing.proof_1	Classical.choice,Quot.sound,propext
+FullMarks	Grid.faceRing.proof_2	Quot.sound,propext
+FullMarks	Grid.faceRing.proof_3	Classical.choice,Quot.sound,propext
+FullMarks	Grid.fullMultiplicity	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+FullMarks	Grid.okRing.eq_1	Quot.sound,propext
+FullMarks	Grid.okRing.eq_2	Quot.sound,propext
+FullMarks	Grid.positionCode	Lean.ofReduceBool
+FullMarks	Grid.projectionEq	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+FullMarks	Grid.ringsOK	Lean.ofReduceBool,Quot.sound,propext
+FullMarks	Grid.transferND	Quot.sound,propext
+FullMarks	_private.FullMarks.0.Grid.okRing.match_1.eq_1	
+FullMarks	_private.FullMarks.0.Grid.okRing.match_1.eq_2	
+Girth7	Girth7._auxLemma.1	propext
+Girth7	Girth7._auxLemma.2	propext
+Girth7	Girth7._auxLemma.3	propext
+Girth7	Girth7._auxLemma.4	propext
+Girth7	Grid.square	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Girth7	Grid.squareJoin	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Girth7	Grid.triJoin	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Girth7	Grid.triangle	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+GlobalBounds	Grid.centerNode.eq_1	
+GlobalBounds	Grid.coreWide	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+GlobalBounds	Grid.extendWide	Classical.choice,Quot.sound,propext
+GlobalBounds	Grid.faceRing.eq_1	Classical.choice,Quot.sound,propext
+GlobalBounds	Grid.globalBounds	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+GridPeel	GridPeel._auxLemma.1	propext
+GridPeel	GridPeel._auxLemma.2	propext
+GridPeel	GridPeel._auxLemma.3	propext
+GridPeel	Red.Placed.brecOn	Quot.sound,propext
+GridPeel	Red.Proper.eq_1	
+GridPeel	Red.atMostTwo	Classical.choice,Quot.sound,propext
+GridPeel	Red.gridEmpty	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+GridPeel	Red.minimum	Quot.sound,propext
+GridPeel	Red.nilTerm	Quot.sound,propext
+GridPeel	Red.rectangular	Classical.choice,Quot.sound,propext
+GridPeel	Red.rectangular._unary	Classical.choice,Quot.sound,propext
+GridPeel	Red.stripPath	Quot.sound,propext
+GridPeel	Red.vacant	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Integrate7	Grid.Seams.annihilator	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Integrate7	Grid.Seams.blockW.eq_1	
+Integrate7	Grid.Seams.boxExact	Classical.choice,Quot.sound,propext
+Integrate7	Grid.Seams.close	Classical.choice,Quot.sound,propext
+Integrate7	Grid.Seams.coherent	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Integrate7	Grid.Seams.coreExact	Classical.choice,Quot.sound,propext
+Integrate7	Grid.Seams.coreW.eq_1	
+Integrate7	Grid.Seams.exactClosed	Classical.choice,Quot.sound,propext
+Integrate7	Grid.Seams.integrateAll	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Integrate7	Grid.Seams.internalLive	Quot.sound,propext
+Integrate7	Grid.Seams.next	Quot.sound,propext
+Integrate7	Grid.Seams.sum5.eq_1	
+Integrate7	Rank.Fits.eq_1	
+Interface	Interface._auxLemma.1	propext
+Interface	Linked.bound	Quot.sound,propext
+Interface	Linked.cost	Quot.sound,propext
+Interface	Linked.savings.eq_1	
+Interface	Linked.savings.eq_2	
+Interface	Linked.seams	Lean.ofReduceBool,Quot.sound,propext
+Interface	Linked.total.eq_1	
+Interface	Linked.total.eq_2	
+Interface	_private.Interface.0.Linked.savings.match_1.eq_1	
+Interface	_private.Interface.0.Linked.savings.match_1.eq_2	
+Inventory7	Grid.DistinctList.eq_1	Classical.choice,Quot.sound,propext
+Inventory7	Grid.coveredWords	Quot.sound,propext
+Inventory7	Grid.hasInventory	Classical.choice,Quot.sound,propext
+Inventory7	Grid.nodes.eq_1	Classical.choice,Quot.sound,propext
+Inventory7	Grid.nodesInj	Classical.choice,Quot.sound,propext
+Inventory7	Grid.selectList	Classical.choice,Quot.sound,propext
+Inventory7	Grid.signatureCount	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Inventory7	Grid.wordsOf.eq_1	
+Inventory7	Grid.wordsOf.eq_2	
+Inventory7	_private.Inventory7.0.Grid.wordsOf.match_1.eq_1	
+Inventory7	_private.Inventory7.0.Grid.wordsOf.match_1.eq_2	
+Join	Join._auxLemma.1	propext
+Join	Join._auxLemma.2	propext
+Join	Join._auxLemma.3	propext
+Join	Join._auxLemma.4	propext
+Join	Red.Path.chain	Quot.sound,propext
+Join	Red.commute	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Join	Red.decr	Quot.sound,propext
+Join	Red.deg	Lean.ofReduceBool,Quot.sound,propext
+Join	Red.diffSub	Quot.sound,propext
+Join	Red.dropDiff	Quot.sound,propext
+Join	Red.existsEnd	Classical.choice,Quot.sound,propext
+Join	Red.few	Quot.sound,propext
+Join	Red.high	Lean.ofReduceBool,Quot.sound,propext
+Join	Red.join	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Join	Red.lowAfter	Lean.ofReduceBool,Quot.sound,propext
+Join	Red.lowSub	Quot.sound,propext
+Join	Red.orderDiff	Quot.sound,propext
+Join	Red.peel	Quot.sound,propext
+Join	Red.unique	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Join	Red.unique._unary	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+LabelCost	Grid.fetch.eq_1	
+LabelCost	Grid.fetch.eq_2	
+LabelCost	Grid.genericGood	Classical.choice,Quot.sound,propext
+LabelCost	Grid.labelColoring	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+LabelCost	Grid.labelGood	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+LabelCost	Grid.lookupCost	Quot.sound,propext
+LabelCost	Grid.tableChecked	Lean.ofReduceBool,propext
+LabelCost	_private.LabelCost.0.Grid.fetch.match_1.eq_1	
+LabelCost	_private.LabelCost.0.Grid.fetch.match_1.eq_2	
+Linear7	Matrix7.addAnti	Quot.sound,propext
+Linear7	Matrix7.minus.eq_1	
+Linear7	Matrix7.plus.eq_1	
+Linear7	Matrix7.separate	Classical.choice,Quot.sound,propext
+Linear7	Matrix7.span.brecOn	
+Linear7	Matrix7.subAnti	Quot.sound,propext
+Linear7	Matrix7.zero.eq_1	
+Marks	Grid.basePaint.eq_1	Quot.sound,propext
+Marks	Grid.basePaint.proof_1	Quot.sound,propext
+Marks	Grid.basePaint.proof_2	Quot.sound,propext
+Marks	Grid.baseProper	Classical.choice,Quot.sound,propext
+Marks	Grid.existsState	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Marks	Grid.firstRing.eq_1	Classical.choice,Quot.sound,propext
+Marks	Grid.firstRing.proof_1	propext
+Marks	Grid.firstRing.proof_2	propext
+Marks	Grid.genuine	Classical.choice,Quot.sound,propext
+Marks	Grid.liveN.eq_1	
+Marks	Grid.liveN.eq_2	
+Marks	Grid.pinBound	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Marks	Grid.seamColor	Classical.choice,Quot.sound,propext
+Marks	Grid.trace.eq_1	
+Marks	Marks._auxLemma.1	Quot.sound,propext
+Marks	Marks._auxLemma.2	propext
+Marks	Marks._auxLemma.3	propext
+Marks	Marks._auxLemma.4	Quot.sound,propext
+Marks	Marks._auxLemma.5	propext
+Marks	Wide.ok.eq_1	propext
+Marks	_private.Marks.0.Grid.liveN.match_1.eq_1	
+Marks	_private.Marks.0.Grid.liveN.match_1.eq_2	
+Minima7	Grid.bothMinima	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Minima7	Grid.coreLower	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Minima7	Grid.coreTarget.proof_1	Classical.choice,Quot.sound,propext
+Minima7	Grid.coreTarget.proof_2	Classical.choice,Quot.sound,propext
+Minima7	Grid.coreTarget.proof_3	Classical.choice,Quot.sound,propext
+Minima7	Grid.coreTarget.proof_4	Classical.choice,Quot.sound,propext
+Minima7	Grid.coreTarget.proof_5	propext
+Minima7	Grid.coreTarget.proof_6	Classical.choice,Quot.sound,propext
+Minima7	Grid.coreTarget.proof_7	Classical.choice,Quot.sound,propext
+Minima7	Grid.linkedLower	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Minima7	Grid.minimumExists	Classical.choice,Quot.sound,propext
+Minima7	Grid.pinAll	propext
+NoFlip	Grid.Cut.Sub.eq_1	
+NoFlip	Grid.Cut.Sub.eq_2	
+NoFlip	Grid.Cut.dropSubs	Classical.choice,Quot.sound,propext
+NoFlip	Grid.Cut.noFlip	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+NoFlip	NoFlip._auxLemma.1	Classical.choice,Quot.sound,propext
+NoFlip	_private.NoFlip.0.Grid.Cut.Sub.match_1.eq_1	
+NoFlip	_private.NoFlip.0.Grid.Cut.Sub.match_1.eq_2	
+Normal	Grid.bounds	
+Normal	Grid.iffColor	Classical.choice,Quot.sound,propext
+Normal	Grid.linkedPinning	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Normal	Normal._auxLemma.1	propext
+Normal	Normal._auxLemma.2	Quot.sound,propext
+Normal	Normal._auxLemma.3	Quot.sound,propext
+Normal	Normal._auxLemma.4	propext
+Order7	Grid.count.eq_1	
+Order7	Grid.enumerates	Classical.choice,Quot.sound,propext
+Order7	Grid.once	Classical.choice,Quot.sound,propext
+Order7	Grid.order	Quot.sound,propext
+Order7	Grid.rect.eq_1	
+Order7	Grid.rectLen	propext
+Order7	Grid.rectNd	Classical.choice,Quot.sound,propext
+Order7	Grid.vertices.eq_1	
+Order7	Order7._auxLemma.1	Quot.sound,propext
+Order7	Order7._auxLemma.2	Quot.sound,propext
+Order7	Order7._auxLemma.3	propext
+Orientation	Grid.allMoves	Lean.ofReduceBool
+Orientation	Grid.equivalent	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Orientation	Grid.inventoryMultiplicity	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Orientation	Grid.invert	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Orientation	Grid.moveMarks	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Orientation	Grid.onList	Classical.choice,Quot.sound,propext
+Orientation	Grid.signatureOn.eq_1	Classical.choice,Quot.sound,propext
+Orientation	Grid.unmove	Lean.ofReduceBool
+Overlap	Overlap._auxLemma.1	Quot.sound,propext
+Overlap	Overlap._auxLemma.2	Quot.sound,propext
+Overlap	Overlap._auxLemma.3	propext
+Overlap	Red.Block.image	Quot.sound,propext
+Overlap	Red.Block.mk.inj	Quot.sound,propext
+Overlap	Red.Block.mk.injEq	Quot.sound,propext
+Overlap	Red.Block.mk.sizeOf_spec	Quot.sound,propext
+Overlap	Red.Block.nd	Quot.sound,propext
+Overlap	Red.Block.rows	Quot.sound,propext
+Overlap	Red.Graph.four	
+Overlap	Red.Graph.loop	
+Overlap	Red.Graph.mk.inj	
+Overlap	Red.Graph.mk.injEq	propext
+Overlap	Red.Graph.mk.sizeOf_spec	
+Overlap	Red.Graph.nd	
+Overlap	Red.Graph.sym	
+Overlap	Red.budget	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Overlap	Red.cap	Quot.sound,propext
+Overlap	Red.diff.eq_1	Quot.sound,propext
+Overlap	Red.inside.eq_1	Quot.sound,propext
+Overlap	Red.inter.eq_1	Quot.sound,propext
+Overlap	Red.memD	Quot.sound,propext
+Overlap	Red.memI	Quot.sound,propext
+Overlap	Red.ndD	Quot.sound,propext
+Overlap	Red.ndI	Quot.sound,propext
+Overlap	Red.out.eq_1	Quot.sound,propext
+Overlap	Red.overlap	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Overlap	Red.permTot	Quot.sound,propext
+Overlap	Red.same	Classical.choice,Quot.sound,propext
+Overlap	Red.size	Quot.sound,propext
+Overlap	Red.splitLen	Quot.sound,propext
+Overlap	Red.tot.eq_1	
+Overlap	Red.tot.eq_2	
+Overlap	Red.translate	Lean.ofReduceBool,Quot.sound,propext
+Overlap	_private.Overlap.0.Red.tot.match_1.eq_1	
+Overlap	_private.Overlap.0.Red.tot.match_1.eq_2	
+Pairing	EdgeAudit.pairs	Classical.choice,Quot.sound,propext
+Pairing	EdgeAudit.pairs._unary	Classical.choice,Quot.sound,propext
+Patch	Grid.D.eq_1	
+Patch	Grid.Dout	Classical.choice,Quot.sound,propext
+Patch	Grid.E.eq_1	
+Patch	Grid.Eout	Classical.choice,Quot.sound,propext
+Patch	Grid.O.eq_1	
+Patch	Grid.Oout	Classical.choice,Quot.sound,propext
+Patch	Grid.Paint.mk.inj	
+Patch	Grid.Paint.mk.injEq	propext
+Patch	Grid.Paint.mk.sizeOf_spec	
+Patch	Grid.Pattern.cycle	
+Patch	Grid.Pattern.mk.inj	
+Patch	Grid.Pattern.mk.injEq	propext
+Patch	Grid.Pattern.mk.sizeOf_spec	
+Patch	Grid.Proper.horiz	
+Patch	Grid.Proper.split	
+Patch	Grid.Proper.vert	
+Patch	Grid.avoid	Classical.choice,Quot.sound,propext
+Patch	Grid.patch.eq_1	
+Patch	Grid.patched	Classical.choice,Quot.sound,propext
+Patch	Grid.realized	Classical.choice,Quot.sound,propext
+Patch	Grid.sees.eq_1	
+Patch	Grid.vertical	Classical.choice,Quot.sound,propext
+Placement	Grid.arithmetic	Classical.choice,Quot.sound,propext
+Placement	Grid.group.eq_1	
+Placement	Grid.ic.eq_1	
+Placement	Grid.layout.eq_1	Classical.choice,Quot.sound,propext
+Placement	Grid.placed	Classical.choice,Quot.sound,propext
+Placement	Grid.realSite	Classical.choice,Quot.sound,propext
+Placement	Grid.site.eq_1	
+Placement	Grid.situs	Classical.choice,Quot.sound,propext
+Plan9	Plan9._auxLemma.1	Quot.sound,propext
+Plan9	Plan9._auxLemma.2	propext
+Plan9	Red.ValidPlan.brecOn	Quot.sound,propext
+Plan9	Red.appendPlans	Quot.sound,propext
+Plan9	Red.palette.eq_1	
+Plan9	Red.palette.eq_2	
+Plan9	Red.paletteFull	Quot.sound,propext
+Plan9	Red.paletteSize	propext
+Plan9	Red.planSize	Quot.sound,propext
+Plan9	Red.planned	Classical.choice,Quot.sound,propext
+Plan9	Red.popPlan._unary.proof_1	
+Plan9	Red.popPlan._unary.proof_2	Quot.sound,propext
+Plan9	Red.popPlan._unary.proof_3	propext
+Plan9	Red.popPlan.eq_1	Quot.sound,propext
+Plan9	Red.popPlan.eq_2	Quot.sound,propext
+Plan9	Red.popValid	Quot.sound,propext
+Plan9	Red.popValid._unary	Quot.sound,propext
+Plan9	Red.scanPlan.eq_1	Classical.choice,Quot.sound,propext
+Plan9	Red.scanPlan.eq_2	Classical.choice,Quot.sound,propext
+Plan9	Red.scanValid	Classical.choice,Quot.sound,propext
+Plan9	_private.Plan9.0.Red.scanPlan.match_2.eq_1	
+Plan9	_private.Plan9.0.Red.scanPlan.match_2.eq_2	
+Product7	Grid.State.mk.inj	
+Product7	Grid.State.mk.injEq	propext
+Product7	Grid.State.mk.sizeOf_spec	
+Product7	Grid.independent	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Product7	Grid.number.eq_1	
+Product7	Grid.number.eq_2	
+Product7	Grid.stage2	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Product7	_private.Product7.0.Grid.boss.match_1.eq_1	
+Product7	_private.Product7.0.Grid.boss.match_1.eq_2	
+Rank7	Matrix7.axesIndependent	Quot.sound,propext
+Rank7	Matrix7.coord.eq_1	
+Rank7	Matrix7.dimension	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Rank7	Matrix7.fullSize	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Regular	Grid.Hook.eq_1	
+Regular	Grid.baseEq	Classical.choice,Quot.sound,propext
+Regular	Grid.dn.eq_1	
+Regular	Grid.horizontalN.eq_1	
+Regular	Grid.inner.eq_1	
+Regular	Grid.joinAt.eq_1	
+Regular	Grid.nbr.eq_1	Classical.choice,Quot.sound,propext
+Regular	Grid.originalEdges	Classical.choice,Quot.sound,propext
+Regular	Grid.subDegree	Classical.choice,Quot.sound,propext
+Regular	Grid.up.eq_1	
+Regular	Regular._auxLemma.1	propext
+Regular	Regular._auxLemma.2	Quot.sound,propext
+Replay9	Red.adjacencyColor	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Replay9	Red.candidate	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Replay9	Red.explicitNine	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Replay9	Red.extendValid	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Replay9	Red.overwrite.eq_1	Quot.sound,propext
+Replay9	Red.recoverValid	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Replay9	Red.reverseBound	Quot.sound,propext
+Replay9	Red.safeLocal.eq_1	Quot.sound,propext
+Replay9	Replay9._auxLemma.1	Quot.sound,propext
+RimCut	Grid.Cut.fivePorts.eq_1	
+RimCut	Grid.Cut.injectLine	Classical.choice,Quot.sound,propext
+RimCut	Grid.Cut.line.eq_1	
+RimCut	Grid.Cut.portFacts	Quot.sound,propext
+RimCut	Grid.Cut.rimLine	Quot.sound,propext
+RimCut	Grid.Cut.rimSame	Classical.choice,Quot.sound,propext
+Round	Grid.Cut.changed	Classical.choice,Quot.sound,propext
+Round	Grid.Cut.extra.eq_1	
+Round	Grid.Cut.fill.eq_1	
+Round	Grid.Cut.fill.eq_2	
+Round	Grid.Cut.flipCross	Classical.choice,Quot.sound,propext
+Round	Grid.Cut.outside	Classical.choice,Quot.sound,propext
+Round	Grid.Cut.partitionLength	Quot.sound,propext
+Round	Grid.Cut.roundDown	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Round	Grid.Cut.trim	Classical.choice,Quot.sound,propext
+Round	Round._auxLemma.1	propext
+Round	Round._auxLemma.2	propext
+Round	_private.Round.0.Grid.Cut.fill.match_1.eq_1	
+Round	_private.Round.0.Grid.Cut.fill.match_1.eq_2	
+Scan	Red.canPeel	Classical.choice,Quot.sound,propext
+Scan	Red.canScan	Classical.choice,Quot.sound,propext
+Scan	Red.free	Quot.sound,propext
+Scan	Red.peeled	Quot.sound,propext
+Scan	Red.rooted	Quot.sound,propext
+Scan	Red.scanEnd	Quot.sound,propext
+Scan	Red.scanned	Quot.sound,propext
+Scan	Red.smaller	Quot.sound,propext
+Schedule	Red.dropOne	Quot.sound,propext
+Schedule	Red.executes	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Schedule	Red.fuel	Quot.sound,propext
+Schedule	Red.loop._unary.proof_1	
+Schedule	Red.loop._unary.proof_2	Quot.sound,propext
+Schedule	Red.loop._unary.proof_3	propext
+Schedule	Red.loop.eq_1	Quot.sound,propext
+Schedule	Red.loop.eq_2	Quot.sound,propext
+Schedule	Red.potential.eq_1	
+Schedule	Red.probesBound	Quot.sound,propext
+Schedule	Red.queue	Quot.sound,propext
+Schedule	Red.queue._unary	Quot.sound,propext
+Schedule	Red.run.eq_1	Classical.choice,Quot.sound,propext
+Schedule	Red.run.eq_2	Classical.choice,Quot.sound,propext
+Schedule	Red.schedule	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Schedule	Schedule._auxLemma.1	Quot.sound,propext
+Schedule	_private.Schedule.0.Red.run.match_2.eq_1	
+Schedule	_private.Schedule.0.Red.run.match_2.eq_2	
+Seams7	Grid.Seams.consecutive	Classical.choice,Quot.sound,propext
+Seams7	Grid.Seams.edgeRev	Classical.choice,Quot.sound,propext
+Seams7	Grid.Seams.interior	Classical.choice,Quot.sound,propext
+Seams7	Grid.Seams.outer	Classical.choice,Quot.sound,propext
+Seams7	Grid.doubled.eq_1	
+Seams7	Grid.off.eq_1	
+Search7	Red.assignments.eq_1	
+Search7	Red.assignments.eq_2	
+Search7	Red.ball.eq_1	
+Search7	Red.ball.eq_2	
+Search7	Red.ballBound	Quot.sound,propext
+Search7	Red.bindBound	Quot.sound,propext
+Search7	Red.bounded	Quot.sound,propext
+Search7	Red.covers	Quot.sound,propext
+Search7	Red.found	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Search7	Red.number	Quot.sound,propext
+Search7	Red.radius.eq_1	
+Search7	Red.radius.eq_2	
+Search7	Red.reachImage	Lean.ofReduceBool,Quot.sound,propext
+Search7	Red.reaches	Lean.ofReduceBool
+Search7	Red.test.eq_1	Classical.choice,Quot.sound,propext
+Search7	Search7._auxLemma.1	propext
+Search7	Search7._auxLemma.2	Quot.sound,propext
+Search7	Search7._auxLemma.3	Quot.sound,propext
+Search7	_private.Search7.0.Red.assignments.match_1.eq_1	
+Search7	_private.Search7.0.Red.assignments.match_1.eq_2	
+Search7	_private.Search7.0.Red.ball.match_1.eq_1	
+Search7	_private.Search7.0.Red.ball.match_1.eq_2	
+Separation	Grid.boxSafe	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Separation	Grid.checks	Lean.ofReduceBool,Quot.sound,propext
+Separation	Grid.clean	Lean.ofReduceBool
+Separation	Grid.horGap	Classical.choice,Quot.sound,propext
+Separation	Grid.near.eq_1	
+Separation	Grid.nearAdj	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Separation	Grid.neighbors.eq_1	
+Separation	Grid.rimApart	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Separation	Grid.safe	Classical.choice,Quot.sound,propext
+Separation	Grid.siteApart	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Separation	Separation._auxLemma.1	Quot.sound,propext
+Separation	Separation._auxLemma.2	Quot.sound,propext
+Separation	Separation._auxLemma.3	propext
+Shore	Grid.Cut.addTarget	Classical.choice,Quot.sound,propext
+Shore	Grid.Cut.allocation.eq_1	
+Shore	Grid.Cut.allocation.eq_2	
+Shore	Grid.Cut.boundary	Classical.choice,Quot.sound,propext
+Shore	Grid.Cut.capacity	Quot.sound,propext
+Shore	Grid.Cut.excludeSmall	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Shore	Grid.Cut.fromX.eq_1	
+Shore	Grid.Cut.incidences.eq_1	Classical.choice,Quot.sound,propext
+Shore	Grid.Cut.incidences.eq_2	Classical.choice,Quot.sound,propext
+Shore	Grid.Cut.insert	Quot.sound,propext
+Shore	Grid.Cut.localBound	Classical.choice,Quot.sound,propext
+Shore	Grid.Cut.nlen	Classical.choice,Quot.sound,propext
+Shore	Grid.Cut.orient.eq_1	
+Shore	Grid.Cut.shore.eq_1	
+Shore	Grid.Cut.shoreBound	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Shore	Grid.Cut.twice	Classical.choice,Quot.sound,propext
+Shore	Grid.reverseArc.eq_1	
+Shore	_private.Shore.0.Grid.Cut.incidences.match_1.eq_1	
+Shore	_private.Shore.0.Grid.Cut.incidences.match_1.eq_2	
+Short	Grid.Pentagon.ids	
+Short	Grid.Pentagon.mk.inj	
+Short	Grid.Pentagon.mk.injEq	propext
+Short	Grid.Pentagon.mk.sizeOf_spec	
+Short	Grid.Pentagon.valid	
+Short	Grid.color.eq_1	
+Short	Grid.color.eq_2	
+Short	Grid.guard	Classical.choice,Quot.sound,propext
+Short	Grid.short	Classical.choice,Quot.sound,propext
+Short	Short._auxLemma.1	propext
+Short	_private.Short.0.Grid.color.match_1.eq_1	
+Short	_private.Short.0.Grid.color.match_1.eq_2	
+Slots	Grid.casesHook	Classical.choice,Quot.sound,propext
+Slots	Grid.decodeRim	Classical.choice,Quot.sound,propext
+Slots	Grid.encodeRim	Classical.choice,Quot.sound,propext
+Slots	Grid.finitePorts	
+Slots	Grid.ind.eq_1	
+Slots	Grid.innerHook	Quot.sound,propext
+Slots	Grid.p0.eq_1	
+Slots	Grid.ports	Classical.choice,Quot.sound,propext
+Slots	Grid.ri.eq_1	
+Slots	Grid.riInj	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.Exceptional.eq_1	
+SmallCut	Grid.Cut.along	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.bit.eq_1	
+SmallCut	Grid.Cut.budget	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.few	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.flatCol	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.flatRow	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.lines.eq_1	Quot.sound,propext
+SmallCut	Grid.Cut.missing	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.productBound	Quot.sound,propext
+SmallCut	Grid.Cut.rect.eq_1	
+SmallCut	Grid.Cut.rectangle	Quot.sound,propext
+SmallCut	Grid.Cut.subsetSize	Classical.choice,Quot.sound,propext
+SmallCut	Grid.Cut.tag.eq_1	
+SmallCut	Grid.Cut.tag.eq_2	
+SmallCut	Grid.len.eq_1	
+SmallCut	Grid.ver.eq_1	
+SmallCut	SmallCut._auxLemma.1	propext
+SmallCut	SmallCut._auxLemma.2	Quot.sound,propext
+SmallCut	SmallCut._auxLemma.3	propext
+SmallCut	SmallCut._auxLemma.4	propext
+SmallCut	SmallCut._auxLemma.5	Classical.choice,Quot.sound,propext
+SmallCut	SmallCut._auxLemma.6	propext
+SmallCut	_private.SmallCut.0.Grid.Cut.tag.match_1.eq_1	
+SmallCut	_private.SmallCut.0.Grid.Cut.tag.match_1.eq_2	
+SplitCost	Cut.diff.eq_1	
+SplitCost	Cut.size.eq_1	
+SplitCost	Grid.Cut.both.eq_1	
+SplitCost	Grid.Cut.both.eq_2	
+SplitCost	Grid.Cut.countFilter	propext
+SplitCost	Grid.Cut.exceptionMem	Classical.choice,Quot.sound,propext
+SplitCost	Grid.Cut.internalBound	Classical.choice,Quot.sound,propext
+SplitCost	Grid.Cut.model.eq_1	Quot.sound,propext
+SplitCost	Grid.Cut.ordered	
+SplitCost	Grid.Cut.pair.eq_1	
+SplitCost	Grid.Cut.pair.eq_2	
+SplitCost	Grid.Cut.prices	Lean.ofReduceBool,Quot.sound,propext
+SplitCost	Grid.Cut.splitPrice	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+SplitCost	Grid.Cut.uniqueLinks	
+SplitCost	Sharp.exceptional.eq_1	
+SplitCost	SplitCost._auxLemma.1	Classical.choice,Quot.sound,propext
+SplitCost	_private.SplitCost.0.Grid.Cut.both.match_1.eq_1	
+SplitCost	_private.SplitCost.0.Grid.Cut.both.match_1.eq_2	
+StripCut	Grid.Cut.lane.eq_1	
+StripCut	Grid.Cut.neighboring	Classical.choice,Quot.sound,propext
+StripCut	Grid.Cut.recover.eq_1	
+StripCut	Grid.Cut.recover.eq_2	
+StripCut	Grid.Cut.special.eq_1	
+StripCut	Grid.Cut.stripBounds	Quot.sound,propext
+StripCut	Grid.Cut.stripPay	Classical.choice,Quot.sound,propext
+StripCut	Grid.Cut.stripSame	Classical.choice,Quot.sound,propext
+StripCut	Grid.Cut.targetRow.eq_1	
+StripCut	Grid.Cut.uniformCut	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+StripCut	StripCut._auxLemma.1	propext
+StripCut	StripCut._auxLemma.2	propext
+StripCut	_private.StripCut.0.Grid.Cut.recover.match_1.eq_1	
+StripCut	_private.StripCut.0.Grid.Cut.recover.match_1.eq_2	
+Supports	Grid.WideList.eq_1	Classical.choice,Quot.sound,propext
+Supports	Grid.blocksWide	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Supports	Grid.combine	Classical.choice,Quot.sound,propext
+Supports	Grid.delta.eq_1	Classical.choice,Quot.sound,propext
+Supports	Grid.distinctQs	
+Supports	Grid.distinguish	Lean.ofReduceBool
+Supports	Grid.onWide	Classical.choice,Quot.sound,propext
+Supports	Grid.oneBox	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Supports	Grid.plusBy	propext
+Supports	Grid.rev5.eq_1	
+Supports	Grid.rev5.eq_2	
+Supports	Grid.ringNodes	Classical.choice,Quot.sound,propext
+Supports	Grid.rot5.eq_1	
+Supports	Grid.rot5.eq_2	
+Supports	Grid.sameBox	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Supports	Grid.step5.eq_1	
+Supports	Grid.supports	Classical.choice,Quot.sound,propext
+Supports	Grid.totalBy.eq_1	
+Supports	Supports._auxLemma.1	propext
+Supports	Supports._auxLemma.2	propext
+Supports	Supports._auxLemma.3	propext
+Supports	Wide.qs.eq_1	
+Supports	_private.Supports.0.Grid.rot5.match_1.eq_1	
+Supports	_private.Supports.0.Grid.rot5.match_1.eq_2	
+Targets	Grid.Face.mk.inj	
+Targets	Grid.Face.mk.injEq	propext
+Targets	Grid.Face.mk.sizeOf_spec	
+Targets	Grid.avail	Classical.choice,Quot.sound,propext
+Targets	Grid.available.eq_1	
+Targets	Grid.available.eq_2	
+Targets	Grid.change.eq_1	
+Targets	Grid.core	Classical.choice,Quot.sound,propext
+Targets	Grid.distant	Classical.choice,Quot.sound,propext
+Targets	Grid.own	Quot.sound,propext
+Targets	Grid.owner.eq_1	
+Targets	Grid.sample.proof_1	
+Targets	Grid.sample.proof_2	
+Targets	Grid.sample.proof_3	
+Targets	Grid.sample.proof_4	
+Targets	Grid.sample.proof_5	
+Targets	Grid.sample_ok	Classical.choice,Quot.sound,propext
+Targets	Grid.simultaneous	Classical.choice,Quot.sound,propext
+Targets	Grid.target.eq_1	
+Targets	Grid.valid	Classical.choice,Quot.sound,propext
+Targets	Grid.view.eq_1	
+Targets	Grid.word.eq_1	
+Targets	Grid.written	Classical.choice,Quot.sound,propext
+Targets	Targets._auxLemma.1	Classical.choice,Quot.sound,propext
+Targets	_private.Targets.0.Grid.available.match_1.eq_1	
+Targets	_private.Targets.0.Grid.available.match_1.eq_2	
+Theorem8	Grid.LinkedResult.blocksChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.colorChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.countChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.cutsChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.geometryChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.orderChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.pinChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.rankChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.LinkedResult.widthChecked	Classical.choice,Quot.sound,propext
+Theorem8	Grid.theoremEight	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Transport	Transport.Kind.corner.sizeOf_spec	
+Transport	Transport.Kind.interior.sizeOf_spec	
+Transport	Transport.Kind.straight.sizeOf_spec	
+Transport	Transport.Socket.mk.inj	
+Transport	Transport.Socket.mk.injEq	propext
+Transport	Transport.Socket.mk.sizeOf_spec	
+Transport	Transport.Walk.brecOn	
+Transport	Transport.constant	Quot.sound,propext
+Transport	Transport.glue	Quot.sound,propext
+Transport	Transport.integrate	Classical.choice,Quot.sound,propext
+Transport	Transport.telescopes	Quot.sound,propext
+Undirected	Grid.adjPair.eq_1	
+Undirected	Grid.aligned	Classical.choice,Quot.sound,propext
+Undirected	Grid.back.proof_1	Classical.choice,Quot.sound,propext
+Undirected	Grid.back.proof_2	Classical.choice,Quot.sound,propext
+Undirected	Grid.back.proof_3	Classical.choice,Quot.sound,propext
+Undirected	Grid.backed	Classical.choice,Quot.sound,propext
+Undirected	Grid.edgeEquivalence	Classical.choice,Quot.sound,propext
+Undirected	Grid.edgeSame	Classical.choice,Quot.sound,propext
+Undirected	Grid.follow	Classical.choice,Quot.sound,propext
+Undirected	Grid.options	Classical.choice,Quot.sound,propext
+Undirected	Grid.turn.proof_1	Classical.choice,Quot.sound,propext
+Undirected	Grid.turn.proof_2	Classical.choice,Quot.sound,propext
+Undirected	Grid.turn.proof_3	Classical.choice,Quot.sound,propext
+Undirected	Grid.turned	Classical.choice,Quot.sound,propext
+Undirected	Grid.usesEdge.eq_1	Classical.choice,Quot.sound,propext
+Undirected	Undirected._auxLemma.1	propext
+Undirected	Undirected._auxLemma.2	propext
+Undirected	Undirected._auxLemma.3	propext
+Undirected	Undirected._auxLemma.4	propext
+Undirected	Undirected._auxLemma.5	propext
+Undirected	Undirected._auxLemma.6	propext
+Undirected	Undirected._auxLemma.7	propext
+Uniform	Grid.Cut.isolated	Classical.choice,Quot.sound,propext
+Uniform	Grid.Cut.portTag.eq_1	
+Uniform	Grid.Cut.portTag.eq_2	
+Uniform	Grid.Cut.portTag.eq_3	
+Uniform	Grid.Cut.tagged	Classical.choice,Quot.sound,propext
+Uniform	Grid.Cut.zeroCase	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Uniform	Grid.Cut.zeroCenters	Classical.choice,Quot.sound,propext
+Uniform	Grid.rimEnd.eq_1	
+Uniform	_private.Uniform.0.Grid.Cut.portTag.match_1.eq_1	
+Uniform	_private.Uniform.0.Grid.Cut.portTag.match_1.eq_2	
+Uniform	_private.Uniform.0.Grid.Cut.portTag.match_1.eq_3	
+Verified9	Red.linkedApplication	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Verified9	Red.record	Quot.sound,propext
+Verified9	Red.replay	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Verified9	Red.theoremNine	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+WalkCount	Grid.Ring.seq.eq_1	
+WalkCount	Grid.bindLength	propext
+WalkCount	Grid.chooseAdj	Classical.choice,Quot.sound,propext
+WalkCount	Grid.coreNodes.eq_1	
+WalkCount	Grid.finiteCore	Classical.choice,Quot.sound,propext
+WalkCount	Grid.finiteCover	Classical.choice,Quot.sound,propext
+WalkCount	Grid.finiteLive	Classical.choice,Quot.sound,propext
+WalkCount	Grid.walkCover	Classical.choice,Quot.sound,propext
+WalkCount	Grid.walks.eq_1	
+WalkCount	Grid.walks.eq_2	
+WalkCount	_private.WalkCount.0.Grid.walks.match_1.eq_1	
+WalkCount	_private.WalkCount.0.Grid.walks.match_1.eq_2	
+Wide	Wide.cases729	Lean.ofReduceBool,propext
+Wide	Wide.covers	Quot.sound,propext
+Wide	Wide.fixed	Lean.ofReduceBool,Quot.sound,propext
+Wide	Wide.paired	propext
+Wide	Wide.universal	Lean.ofReduceBool,Quot.sound,propext
+Wide	Wide.words.eq_1	
+Wide	Wide.words.eq_2	
+Wide	_private.Wide.0.Wide.words.match_1.eq_1	
+Wide	_private.Wide.0.Wide.words.match_1.eq_2	
+Width7	Grid.Bags.covers	
+Width7	Grid.Bags.mk.inj	
+Width7	Grid.Bags.mk.injEq	propext
+Width7	Grid.Bags.mk.sizeOf_spec	
+Width7	Grid.Span.above	
+Width7	Grid.Span.atTop	
+Width7	Grid.Span.closed	
+Width7	Grid.Span.hit	
+Width7	Grid.Span.mk.inj	
+Width7	Grid.Span.mk.injEq	propext
+Width7	Grid.Span.mk.sizeOf_spec	
+Width7	Grid.Strip.incl	
+Width7	Grid.Strip.mk.inj	
+Width7	Grid.Strip.mk.injEq	propext
+Width7	Grid.Strip.mk.sizeOf_spec	
+Width7	Grid.Strip.sound	
+Width7	Grid.Tree.chain	
+Width7	Grid.Tree.mk.inj	
+Width7	Grid.Tree.mk.injEq	propext
+Width7	Grid.Tree.mk.sizeOf_spec	
+Width7	Grid.Tree.refl	
+Width7	Grid.Tree.trans	
+Width7	Grid.col.eq_1	
+Width7	Grid.col.eq_2	
+Width7	Grid.col.eq_3	
+Width7	Grid.deepest	Quot.sound,propext
+Width7	Grid.glue	Quot.sound,propext
+Width7	Grid.horizontal	Classical.choice,Quot.sound,propext
+Width7	Grid.makeStrip	Quot.sound,propext
+Width7	Grid.row.eq_1	
+Width7	Grid.row.eq_2	
+Width7	Grid.row.eq_3	
+Width7	Grid.verticalLine	Classical.choice,Quot.sound,propext
+Width7	Grid.wide	Classical.choice,Quot.sound,propext
+Width7	_private.Width7.0.Grid.col.match_1.eq_1	
+Width7	_private.Width7.0.Grid.col.match_1.eq_2	
+Width7	_private.Width7.0.Grid.col.match_1.eq_3	
+WidthMin	Grid.LinkedBags.cover	Classical.choice,Quot.sound,propext
+WidthMin	Grid.LinkedBags.mk.inj	Classical.choice,Quot.sound,propext
+WidthMin	Grid.LinkedBags.mk.injEq	Classical.choice,Quot.sound,propext
+WidthMin	Grid.LinkedBags.mk.sizeOf_spec	Classical.choice,Quot.sound,propext
+WidthMin	Grid.restrictCore.proof_1	Classical.choice,Quot.sound,propext
+WidthMin	Grid.widthLower	Classical.choice,Quot.sound,propext
+WidthMin	Grid.widths	Classical.choice,Quot.sound,propext
+Witness7	Grid.labelsOK.eq_1	propext
+Witness7	Grid.localWide	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Witness7	Grid.lower	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Witness7	Grid.manyBlocks	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Witness7	Grid.tags.eq_1	Classical.choice,Quot.sound,propext
+Witness7	Grid.tests	Lean.ofReduceBool,propext
+Witness7	Grid.transferPins	Classical.choice,Quot.sound,propext
+Witness7	Grid.wideFree	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Witness7	Witness7._auxLemma.1	Quot.sound,propext

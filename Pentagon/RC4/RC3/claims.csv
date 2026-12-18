@@ -1,0 +1,22 @@
+result,Lean declarations,scope
+Theorem 1,Paper.theoremOne Paper.pin,all chain lengths b at least two
+Theorem 1 geometry,Layout.connected Layout.order Layout.neighbors Layout.noTri Layout.noQuad Layout.hasPentagon,explicit proper colorings via Layout.equivalence
+Theorem 1 item 1,Layout.isolates Layout.exactEdges Layout.direction Layout.noDups,nontrivial shores
+Theorem 1 item 2,Basis.dimension Linear.separate,explicit independent spanning list modulo three
+Theorem 1 item 3,Paper.many Layout.deficit Paper.pin,complete inventory with fixed traversals and minimum over successful sets
+Theorem 1 item 4,Layout.width35 Chain.algorithm Chain.output Cost.linearTime,constant charge per block extension
+Proposition 2,Two.proposition Two.fromPrimal Fast.verified Cost.polynomialTime Application.solveChain,finite indexed incidence input and abstract operation model
+Lemma 3,BlockGeometry.connected BlockGeometry.girth Basis.blockDimension Sharp.block,local ranks and adjacent-port classification
+Lemma 4,Layout.order Layout.neighbors Layout.noTri Layout.noQuad Layout.hasPentagon Basis.dimension,rank 30b minus 11
+Lemma 5,Layout.cutCount Layout.isolates,actual crossing edge list
+Lemma 6,Chain.three Chain.allContexts Layout.agrees Layout.genuine,all exterior words
+Corollary 7,Layout.fullVectors,distinct full exceptional vectors
+Recognition discussion,Recognition.decideIso Recognition.budget,three-block algorithm on connected inputs of prescribed size
+Table 1,Census.certified Census.saneBlocks Basis.blockDimension,block data including exact counts
+Cut search,Census.cuts_iff Census.noRepeats Census.cutInjective Census.cutSurjective Census.preserved,one binary assignment per cut of size at most four with vertex zero fixed
+Pentagon census,Census.canonical Census.exactlyOne Census.keyInj Census.fiveSpec Census.distinctFive,unique canonical direction and start vertex for simple cycles
+Table 2,Census.certified Census.minima Census.positions Census.extensions,attained minima of compatible colorings and marked positions over normalized contexts
+Coloring search,Census.colors_iff Census.noRepeats,all legal labelings with zero padding
+Context enumeration,Census.allWords Census.normalWords Census.contextSpec Census.uniqueWords Census.everyContext,proper words and normalized context pairs
+Five-block example,Census.certified Census.fiveSpec Census.distinctFive Layout.fullVectors,example counts and values of the lower bounds
+Numerical export,payloadChecked Census.certified,Lean values reproduced by Print.lean (manuscript formatting excluded)

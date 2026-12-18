@@ -1,0 +1,649 @@
+Affine	Two.Data.mk.inj	
+Affine	Two.Data.mk.injEq	propext
+Affine	Two.Data.mk.sizeOf_spec	
+Affine	Two.closes	
+Affine	Two.recover	Classical.choice,Quot.sound,propext
+Affine	Two.reduction	Classical.choice,Quot.sound,propext
+Affine	Two.rows	Classical.choice,Quot.sound
+Affine	Two.unary	
+Assembly	Basis.L.eq_1	
+Assembly	Basis.R.eq_1	
+Assembly	Basis.basis.eq_1	
+Assembly	Basis.basisSize	Quot.sound,propext
+Assembly	Basis.joins5.eq_1	
+Assembly	Basis.localList.eq_1	
+Assembly	Basis.onTail	Classical.choice,Quot.sound,propext
+Assembly	Basis.rows.eq_1	
+Assembly	Basis.seamInd	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Assembly	Basis.spike.eq_1	
+Assembly	Basis.spikeAnti	Quot.sound,propext
+Assembly	Basis.units.eq_1	
+BlockGeometry	BlockGeometry.connected	Quot.sound,propext
+BlockGeometry	BlockGeometry.girth	Lean.ofReduceBool,Quot.sound,propext
+BlockGeometry	BlockGeometry.reverse	
+BlockGeometry	BlockGeometry.root	Quot.sound,propext
+BlockRank	Cut.links.eq_1	
+BlockRank	Rank.integrate_false	Quot.sound,propext
+BlockRank	Rank.integrate_true	Quot.sound,propext
+BlockRank	Structure.e0.eq_1	
+BlockRank	Structure.e1.eq_1	
+BlockSpace	Basis.blockDimension	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+BlockSpace	Basis.localRow	Quot.sound,propext
+Boundary	Boundary.left	Lean.ofReduceBool
+Boundary	Boundary.middle	Lean.ofReduceBool
+Boundary	Boundary.right	Lean.ofReduceBool
+Chain	Chain.Pin.mk.inj	
+Chain	Chain.Pin.mk.injEq	propext
+Chain	Chain.Pin.mk.sizeOf_spec	
+Chain	Chain._auxLemma.1	Quot.sound,propext
+Chain	Chain._auxLemma.2	propext
+Chain	Chain._auxLemma.3	propext
+Chain	Chain._auxLemma.4	propext
+Chain	Chain.colorable	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Chain	Chain.dummyOK	Quot.sound,propext
+Chain	Chain.excess.eq_1	Classical.choice,Quot.sound,propext
+Chain	Chain.extendPrefix	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Chain	Chain.fits.eq_1	
+Chain	Chain.good.eq_1	
+Chain	Chain.hit.eq_1	
+Chain	Chain.leftW.eq_1	
+Chain	Chain.manyWide	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Chain	Chain.noHit	Classical.choice,Quot.sound,propext
+Chain	Chain.once	propext
+Chain	Chain.pinLowerBound	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Chain	Chain.ports	Quot.sound,propext
+Chain	Chain.prefixOK.eq_1	
+Chain	Chain.put.eq_1	
+Chain	Chain.replace	Classical.choice,Quot.sound,propext
+Chain	Chain.rightW.eq_1	
+Chain	Chain.roleBound	
+Chain	Chain.triple.eq_1	propext
+Chain	Chain.untouched	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+ChainSolver	Application.Input.covers	Quot.sound,propext
+ChainSolver	Application.Input.faces	Quot.sound,propext
+ChainSolver	Application.Input.graph	Quot.sound,propext
+ChainSolver	Application.Input.pent	Quot.sound,propext
+ChainSolver	Application.Input.simple	Quot.sound,propext
+ChainSolver	Application.application	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+ChainSolver	Application.makesForm	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+ChainSolver	Application.solveChain	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+ChainSolver	Application.traversal.eq_1	
+Coloring	Layout.equivalence	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Coloring	Layout.labels	Lean.ofReduceBool,Quot.sound,propext
+Coloring	Layout.portsWord	Lean.ofReduceBool,Quot.sound,propext
+Compile	Binary.bit.eq_1	
+Compile	Binary.bitval	Quot.sound,propext
+Compile	Binary.constRow.eq_1	
+Compile	Binary.constval	propext
+Compile	Compile._auxLemma.1	Quot.sound,propext
+Compile	Compile._auxLemma.2	propext
+Compile	Two.compiles	Quot.sound,propext
+Compile	Two.complete	propext
+Compile	Two.decideLists	Classical.choice,Quot.sound,propext
+Compile	Two.equation.eq_1	
+Compile	Two.line.eq_1	
+Compile	Two.matrix.eq_1	
+Compile	Two.oriented.eq_1	
+Compile	Two.readBit.eq_1	
+Compile	Two.system.eq_1	
+Complete	Census.branches	Quot.sound,propext
+Complete	Census.canonical	Quot.sound,propext
+Complete	Census.colors_iff	Classical.choice,Quot.sound,propext
+Complete	Census.cutComplete	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Complete	Census.cuts_iff	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Complete	Census.cycles.eq_1	propext
+Complete	Census.exactPath	Classical.choice,Quot.sound,propext
+Complete	Census.exhaustive	Classical.choice,Quot.sound,propext
+Complete	Census.nbr.eq_1	
+Complete	Census.neighbor	Quot.sound,propext
+Complete	Census.noRepeats	Classical.choice,Quot.sound,propext
+Complete	Census.proper.eq_1	
+Complete	Census.properComplete	Classical.choice,Quot.sound,propext
+Complete	Census.put.eq_1	
+Complete	Census.shore.eq_1	
+Complete	Census.small.eq_1	
+Complete	Census.unique	Classical.choice,Quot.sound,propext
+Complete	Census.walk.eq_1	
+Complete	Census.walk.eq_2	
+Complete	Complete._auxLemma.1	Quot.sound,propext
+Complete	Complete._auxLemma.2	Quot.sound,propext
+Complete	Complete._auxLemma.3	Quot.sound,propext
+Complete	_private.Complete.0.Census.walk.match_1.eq_1	
+Complete	_private.Complete.0.Census.walk.match_1.eq_2	
+Connected	Layout.connected	Quot.sound,propext
+Connected	Layout.order	Quot.sound,propext
+Connected	Layout.reversePath	
+Connected	Layout.rootPath	Quot.sound,propext
+Connected	Layout.withinBlock	Quot.sound,propext
+Construct	Chain.Output.mk.inj	
+Construct	Chain.Output.mk.injEq	propext
+Construct	Chain.Output.mk.sizeOf_spec	
+Construct	Chain.algorithm	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Construct	Chain.build.eq_1	propext
+Construct	Chain.build.eq_2	propext
+Construct	Chain.output	Quot.sound,propext
+Construct	Chain.run	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Construct	_private.Construct.0.Chain.build.match_1.eq_1	
+Construct	_private.Construct.0.Chain.build.match_1.eq_2	
+Contexts	Chain.allContexts	Lean.ofReduceBool,propext
+Contexts	Chain.three	Lean.ofReduceBool,Quot.sound,propext
+Cost	Cost.bounded	Quot.sound,propext
+Cost	Cost.linearTime	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Cost	Cost.measured.eq_1	
+Cost	Cost.measured.eq_2	
+Cost	Cost.mergeBound	Quot.sound,propext
+Cost	Cost.mergeSteps.eq_1	
+Cost	Cost.mergeSteps.eq_2	
+Cost	Cost.per.eq_1	
+Cost	Cost.polynomial.eq_1	
+Cost	Cost.polynomialTime	Quot.sound,propext
+Cost	Cost.rowCount	Quot.sound,propext
+Cost	Cost.same	propext
+Cost	Cost.scan.eq_1	
+Cost	Cost.scan.eq_2	
+Cost	Cost.scanBound	Quot.sound,propext
+Cost	Cost.timed.eq_1	
+Cost	Cost.update.eq_1	
+Cost	Cost.update.eq_2	
+Cost	Cost.updateBound	Quot.sound,propext
+Cost	Two.color.eq_1	
+Cost	Two.positions.eq_1	
+Cost	_private.Cost.0.Cost.measured.match_1.eq_1	
+Cost	_private.Cost.0.Cost.measured.match_1.eq_2	
+Cost	_private.Cost.0.Cost.mergeSteps.match_1.eq_1	
+Cost	_private.Cost.0.Cost.mergeSteps.match_1.eq_2	
+Cost	_private.Cost.0.Cost.scan.match_1.eq_1	
+Cost	_private.Cost.0.Cost.scan.match_1.eq_2	
+Counting	Pinning.count	Quot.sound,propext
+Counting	Pinning.cover	Classical.choice,Quot.sound,propext
+Counting	Pinning.deficit	Classical.choice,Quot.sound,propext
+Counting	Pinning.split	Quot.sound,propext
+Counting	Pinning.threshold	Quot.sound,propext
+Counting	Pinning.total.eq_1	
+Counting	Pinning.total.eq_2	
+Counting	Pinning.transpose	Quot.sound,propext
+Counting	_private.Counting.0.Pinning.total.match_1.eq_1	
+Counting	_private.Counting.0.Pinning.total.match_1.eq_2	
+Cover	Recognition.covering	Classical.choice,Quot.sound,propext
+Cover	Recognition.injMap	Quot.sound,propext
+Cover	Recognition.listedVertex	Classical.choice,Quot.sound,propext
+Cover	Recognition.small	Classical.choice,Quot.sound,propext
+Cover	Recognition.tight	Classical.choice,Quot.sound,propext
+CutSearch	Cut.block	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+CutSearch	Cut.checked	Lean.ofReduceBool
+CutSearch	Cut.count.eq_1	
+CutSearch	Cut.explore.eq_1	
+CutSearch	Cut.explore.eq_2	
+CutSearch	Cut.fixed.eq_1	
+CutSearch	Cut.prune	Quot.sound,propext
+CutSearch	Cut.sound	Classical.choice,Quot.sound,propext
+CutSearch	CutSearch._auxLemma.1	Quot.sound,propext
+CutSearch	CutSearch._auxLemma.2	Quot.sound,propext
+CutSearch	_private.CutSearch.0.Cut.explore.match_1.eq_1	
+CutSearch	_private.CutSearch.0.Cut.explore.match_1.eq_2	
+CutSets	Census.cutInjective	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+CutSets	Census.cutSurjective	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+CutSets	Census.determined	
+CutSets	Census.index	Classical.choice,Quot.sound,propext
+CutSets	Census.normalize.eq_1	
+CutSets	Census.preserved	Lean.ofReduceBool,Quot.sound,propext
+CutSets	CutSets._auxLemma.1	Classical.choice,Quot.sound,propext
+Cuts	Chain.perm.eq_1	
+Cuts	Chain.perm.eq_2	
+Cuts	Chain.perm.eq_3	
+Cuts	Chain.perm.eq_4	
+Cuts	Chain.perm.eq_5	
+Cuts	Chain.perm.eq_6	
+Cuts	Cut.allPorts	Classical.choice,Quot.sound,propext
+Cuts	Cut.diff.eq_1	
+Cuts	Cut.mid.eq_1	
+Cuts	Cut.mono	Quot.sound,propext
+Cuts	Cut.off.eq_1	
+Cuts	Cut.one	Quot.sound,propext
+Cuts	Cut.onto6	Quot.sound,propext
+Cuts	Cut.portBudget	Quot.sound,propext
+Cuts	Cut.ports.eq_1	
+Cuts	Cut.seamZero	Quot.sound,propext
+Cuts	Cut.smallCut	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Cuts	Cut.start.eq_1	
+Cuts	Cut.sum.eq_1	
+Cuts	Cut.sum.eq_2	
+Cuts	Cut.triangle	
+Cuts	Cut.two	Classical.choice,Quot.sound,propext
+Cuts	Cut.upper	Quot.sound,propext
+Cuts	Cut.zeroOff	Classical.choice,Quot.sound,propext
+Cuts	_private.Cuts.0.Chain.perm.match_1.eq_1	
+Cuts	_private.Cuts.0.Chain.perm.match_1.eq_2	
+Cuts	_private.Cuts.0.Chain.perm.match_1.eq_3	
+Cuts	_private.Cuts.0.Chain.perm.match_1.eq_4	
+Cuts	_private.Cuts.0.Chain.perm.match_1.eq_5	
+Cuts	_private.Cuts.0.Chain.perm.match_1.eq_6	
+Cuts	_private.Cuts.0.Cut.sum.match_1.eq_1	
+Cuts	_private.Cuts.0.Cut.sum.match_1.eq_2	
+Deficit	Layout.atLeast	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Deficit	Layout.entry	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Deficit	Layout.freeWide	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Deficit	Layout.sumBound	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Deficit	Layout.threeMembers	propext
+Dimension	Basis.dimension	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Dimension	Basis.grad.eq_1	
+Dimension	Basis.pentagonRow	Quot.sound,propext
+Dual	Chain.cross.eq_1	
+Dual	Layout.dual	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Dual	Layout.internalAdj	Lean.ofReduceBool,Quot.sound,propext
+Dual	Layout.joins	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+EdgeList	EdgeList._auxLemma.1	propext
+EdgeList	EdgeList._auxLemma.2	Quot.sound,propext
+EdgeList	Layout.direction	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+EdgeList	Layout.distinctPack	Quot.sound,propext
+EdgeList	Layout.edges.eq_1	
+EdgeList	Layout.exactEdges	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+EdgeList	Layout.listed	Classical.choice,Quot.sound,propext
+EdgeList	Layout.noDups	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+EdgeList	Layout.ordered	Lean.ofReduceBool
+EdgeList	Layout.pack.eq_1	
+EdgeList	Layout.pack.eq_2	
+EdgeList	Layout.packed	Quot.sound,propext
+EdgeList	Layout.soundEdge	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+EdgeList	_private.EdgeList.0.Layout.pack.match_1.eq_1	
+EdgeList	_private.EdgeList.0.Layout.pack.match_1.eq_2	
+Export	payloadChecked	Lean.ofReduceBool,propext
+Extra	Census.distinctFive	Lean.ofReduceBool,propext
+Extra	Census.saneBlocks	Lean.ofReduceBool,propext
+Extra	Census.sets	Lean.ofReduceBool
+Extra	Census.uniqueWords	Lean.ofReduceBool,Quot.sound,propext
+Fast	Fast.Box.mk.inj	
+Fast	Fast.Box.mk.injEq	propext
+Fast	Fast.Box.mk.sizeOf_spec	
+Fast	Fast.asm_eq	
+Fast	Fast.assemble.eq_1	
+Fast	Fast.assemble.eq_2	
+Fast	Fast.eliminate.eq_1	
+Fast	Fast.eliminate.eq_2	
+Fast	Fast.equal	Quot.sound,propext
+Fast	Fast.row_eq	
+Fast	Fast.run_eq	Quot.sound,propext
+Fast	Fast.select.eq_1	
+Fast	Fast.select.eq_2	
+Fast	Fast.select_eq	
+Fast	Fast.verified	Classical.choice,Quot.sound,propext
+Fast	_private.Fast.0.Fast.assemble.match_1.eq_1	
+Fast	_private.Fast.0.Fast.assemble.match_1.eq_2	
+Fast	_private.Fast.0.Fast.eliminate.match_1.eq_1	
+Fast	_private.Fast.0.Fast.eliminate.match_1.eq_2	
+Fast	_private.Fast.0.Fast.select.match_1.eq_1	
+Fast	_private.Fast.0.Fast.select.match_1.eq_2	
+Geometry	Chain.SimpleFive.ab	
+Geometry	Chain.SimpleFive.ac	
+Geometry	Chain.SimpleFive.bc	
+Geometry	Chain.SimpleFive.bd	
+Geometry	Chain.SimpleFive.cd	
+Geometry	Chain.SimpleFive.ce	
+Geometry	Chain.SimpleFive.da	
+Geometry	Chain.SimpleFive.de	
+Geometry	Chain.SimpleFive.ea	
+Geometry	Chain.SimpleFive.eb	
+Geometry	Chain.graphBound	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Geometry	Chain.incoming	Classical.choice,Quot.sound,propext
+Geometry	Chain.locality	Classical.choice,Quot.sound,propext
+Geometry	Chain.noThrough	Quot.sound,propext
+Geometry	Chain.nonconsecutive	Classical.choice,Quot.sound,propext
+Geometry	Chain.outgoing	Quot.sound,propext
+Geometry	Chain.permFacts	
+Geometry	Chain.permInj	Classical.choice,Quot.sound,propext
+Geometry	Chain.permRange	Quot.sound,propext
+Geometry	Chain.rev	
+Geometry	Chain.step	Classical.choice,Quot.sound,propext
+Girth	Layout.coarse	
+Girth	Layout.flip	
+Girth	Layout.inside	Lean.ofReduceBool,Quot.sound,propext
+Girth	Layout.interface	Lean.ofReduceBool,Quot.sound,propext
+Girth	Layout.label.proof_1	Quot.sound,propext
+Girth	Layout.localEdge	Quot.sound,propext
+Girth	Layout.noQuad	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Girth	Layout.noTri	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Girth	Layout.opposite	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Graph	Chain.first.eq_1	
+Graph	Chain.lastW.eq_1	
+Graph	Chain.role.eq_1	
+Graph	Cut.size.eq_1	
+Graph	Graph._auxLemma.1	propext
+Graph	Layout.hasPentagon	Quot.sound,propext
+Graph	Layout.label.eq_1	Quot.sound,propext
+Graph	Layout.proper	Quot.sound,propext
+Graph	Layout.properCross	Quot.sound,propext
+Graph	Layout.properInternal	Quot.sound,propext
+Graph	Layout.regular	Lean.ofReduceBool,Quot.sound,propext
+Graph	Layout.roleMid	Quot.sound,propext
+Incidence	Two.Chain.edge.inj	
+Incidence	Two.Chain.edge.injEq	propext
+Incidence	Two.Chain.edge.sizeOf_spec	
+Incidence	Two.Chain.minus.inj	
+Incidence	Two.Chain.minus.injEq	propext
+Incidence	Two.Chain.minus.sizeOf_spec	
+Incidence	Two.Chain.nil.sizeOf_spec	
+Incidence	Two.Chain.plus.inj	
+Incidence	Two.Chain.plus.injEq	propext
+Incidence	Two.Chain.plus.sizeOf_spec	
+Incidence	Two.annihilate	Quot.sound,propext
+Incidence	Two.face.eq_1	
+Incidence	Two.faceValue	propext
+Incidence	Two.forest.eq_1	
+Incidence	Two.forest.eq_2	
+Incidence	Two.fromPrimal	Quot.sound,propext
+Incidence	Two.link.eq_1	
+Incidence	Two.linked	propext
+Incidence	Two.pair.eq_1	
+Incidence	Two.pair.eq_2	
+Incidence	Two.pair.eq_3	
+Incidence	Two.pair.eq_4	
+Incidence	Two.roots	Quot.sound,propext
+Incidence	Two.sign.eq_1	
+Incidence	_private.Incidence.0.Two.forest.match_1.eq_1	
+Incidence	_private.Incidence.0.Two.forest.match_1.eq_2	
+Incidence	_private.Incidence.0.Two.pair.match_1.eq_1	
+Incidence	_private.Incidence.0.Two.pair.match_1.eq_2	
+Incidence	_private.Incidence.0.Two.pair.match_1.eq_3	
+Incidence	_private.Incidence.0.Two.pair.match_1.eq_4	
+Interpret	Census.attains	Classical.choice,Quot.sound,propext
+Interpret	Census.dedup	Quot.sound,propext
+Interpret	Census.expected.eq_1	
+Interpret	Census.interpret	Classical.choice,Quot.sound,propext
+Interpret	Census.minima	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Interpret	Census.positions	Quot.sound,propext
+Interpret	Census.report.eq_1	propext
+Interpret	Census.summaryRow.eq_1	
+Interpret	Interpret._auxLemma.1	propext
+Interpret	Interpret._auxLemma.2	Quot.sound,propext
+Interpret	Interpret._auxLemma.3	propext
+Interpret	Interpret._auxLemma.4	propext
+Interpret	Interpret._auxLemma.5	propext
+Interpret	List.eraseDups.eq_1	
+Interpret	List.eraseDups.loop.eq_1	
+Interpret	List.eraseDups.loop.eq_2	
+Interpret	_private.Interpret.0.List.reverseAux.match_1.eq_1	
+Interpret	_private.Interpret.0.List.reverseAux.match_1.eq_2	
+Inventory	Layout.deficit	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Inventory	Layout.enumerated	Classical.choice,Quot.sound,propext
+Inventory	Layout.exhaustive	Classical.choice,Quot.sound,propext
+Inventory	Layout.inventory	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Inventory	Layout.sides.eq_1	
+Inventory	Layout.supplement	Classical.choice,Quot.sound,propext
+Inventory	Layout.uses.eq_1	
+Isolation	Cut.capacity.eq_1	
+Isolation	Layout.addTotal	propext
+Isolation	Layout.cutCount	Quot.sound,propext
+Isolation	Layout.cutEdges.eq_1	
+Isolation	Layout.inner.eq_1	
+Isolation	Layout.isolates	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Isolation	Layout.outer.eq_1	
+Isolation	Layout.totalMap	propext
+Isolation	Layout.totalPack	propext
+Isolation	Layout.totalRange	propext
+Kernel	Basis.joinValid	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Kernel	Basis.joinZero	Quot.sound,propext
+Kernel	Basis.kernel	Classical.choice,Quot.sound,propext
+Kernel	Basis.valid	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Linear	Linear.addAnti	Quot.sound,propext
+Linear	Linear.minus.eq_1	
+Linear	Linear.plus.eq_1	
+Linear	Linear.separate	Classical.choice,Quot.sound,propext
+Linear	Linear.span.brecOn	
+Linear	Linear.subAnti	Quot.sound,propext
+Linear	Linear.zero.eq_1	
+Main	Layout.main	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Minimum	Minimum._auxLemma.1	propext
+Minimum	Minimum._auxLemma.2	propext
+Minimum	Paper.least	Classical.choice,Quot.sound,propext
+Minimum	Paper.pin	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Minimum	Paper.seed	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Minimum	Paper.tests.eq_1	
+Multiplicity	Chain.branchCount	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Multiplicity	Chain.distinctFilter	propext
+Multiplicity	Chain.freeCount	Classical.choice,Quot.sound,propext
+Multiplicity	Chain.multiplicity	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Multiplicity	Chain.signatures.eq_1	
+Multiplicity	Multiplicity._auxLemma.1	Classical.choice,Quot.sound,propext
+Multiplicity	Multiplicity._auxLemma.2	Classical.choice,Quot.sound,propext
+Multiplicity	Multiplicity._auxLemma.3	propext
+Multiplicity	_private.Multiplicity.0.List.filter.match_1.eq_1	
+Multiplicity	_private.Multiplicity.0.List.filter.match_1.eq_2	
+Neighbors	Layout.decode.eq_1	
+Neighbors	Layout.finite	Lean.ofReduceBool,Quot.sound,propext
+Neighbors	Layout.inject	Classical.choice,Quot.sound,propext
+Neighbors	Layout.memTags	Classical.choice,Quot.sound,propext
+Neighbors	Layout.neighbors	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Neighbors	Layout.tagged.eq_1	Quot.sound,propext
+Neighbors	Layout.tags.eq_1	Quot.sound,propext
+Neighbors	Neighbors._auxLemma.1	Quot.sound,propext
+Neighbors	Neighbors._auxLemma.2	propext
+Neighbors	Neighbors._auxLemma.3	propext
+Orientation	Census.directions	Classical.choice,Quot.sound,propext
+Orientation	Census.exactlyOne	Classical.choice,Quot.sound,propext
+Orientation	Census.fiveSpec	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Orientation	Census.keyInj	Quot.sound,propext
+Orientation	Census.step.eq_1	
+Orientation	Orientation._auxLemma.1	propext
+Orientation	Orientation._auxLemma.2	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Paper	Paper.GraphTheorem.connected	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.construct	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.cuts	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.deficit	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.edgeSet	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.hasFive	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.multiplicity	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.order	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.rank	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.regular	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.simpleEdges	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.squareFree	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.triangleFree	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.wideBound	Classical.choice,Quot.sound,propext
+Paper	Paper.GraphTheorem.width	Classical.choice,Quot.sound,propext
+Paper	Paper.many	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Paper	Paper.prescription	
+Paper	Paper.preserveCycle	
+Paper	Paper.theoremOne	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Pentagon	Chain.LocalWalk.eq_1	
+Pentagon	Chain.Walk5.mk.inj	
+Pentagon	Chain.Walk5.mk.injEq	propext
+Pentagon	Chain.Walk5.mk.sizeOf_spec	
+Pentagon	Chain.encode.eq_1	
+Pentagon	Chain.near.eq_1	
+Pentagon	Chain.pentagonBound	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Pentagon	Chain.preserves	Classical.choice,Quot.sound,propext
+Pentagon	Chain.rangeTwo	Classical.choice,Quot.sound,propext
+Pentagon	Chain.runTest.eq_1	
+Pentagon	Pentagon._auxLemma.1	propext
+Pentagon	Pentagon._auxLemma.2	propext
+Proposition	Two.bridge	Quot.sound,propext
+Proposition	Two.classifies	Quot.sound,propext
+Proposition	Two.head.eq_1	
+Proposition	Two.next.proof_1	Quot.sound,propext
+Proposition	Two.pattern.eq_1	
+Proposition	Two.proposition	Classical.choice,Quot.sound,propext
+Proposition	Two.signAt	Quot.sound,propext
+Proposition	Two.tail.eq_1	
+RankBase	Rank.backward	Quot.sound,propext
+RankBase	Rank.fifth	Quot.sound,propext
+RankBase	Rank.treeStep	Quot.sound,propext
+RankBase	Rank.useEdges	propext
+Recognition	Recognition._auxLemma.1	Quot.sound,propext
+Recognition	Recognition.bindLen	Quot.sound,propext
+Recognition	Recognition.frontier.eq_1	
+Recognition	Recognition.frontier.eq_2	
+Recognition	Recognition.nextMem	Quot.sound,propext
+Recognition	Recognition.pairBound	Quot.sound,propext
+Recognition	Recognition.pairMem	Quot.sound,propext
+Recognition	Recognition.pairs.eq_1	
+Recognition	Recognition.trace	Classical.choice,Quot.sound,propext
+Recognition	Recognition.wordCount	Quot.sound,propext
+Recognition	Recognition.wordMem	Classical.choice,Quot.sound,propext
+Recognition	Recognition.words.eq_1	
+Recognition	Recognition.words.eq_2	
+Recognition	_private.Recognition.0.Recognition.frontier.match_1.eq_1	
+Recognition	_private.Recognition.0.Recognition.frontier.match_1.eq_2	
+Recognize	Recognition.around	Quot.sound,propext
+Recognize	Recognition.budget	Quot.sound,propext
+Recognize	Recognition.checkOK	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Recognize	Recognition.comparisons.eq_1	
+Recognize	Recognition.comparisons.eq_2	
+Recognize	Recognition.decideIso	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Recognize	Recognition.image.eq_1	
+Recognize	Recognition.localCover	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Recognize	Recognition.nearCheck.eq_1	Quot.sound,propext
+Recognize	Recognition.nearCheck.proof_1	Quot.sound,propext
+Recognize	Recognition.value.eq_1	
+Recognize	Recognize._auxLemma.1	Quot.sound,propext
+Recognize	Recognize._auxLemma.2	Quot.sound,propext
+Recognize	Recognize._auxLemma.3	Quot.sound,propext
+Recognize	Recognize._auxLemma.4	propext
+Recognize	Recognize._auxLemma.5	propext
+Recognize	Recognize._auxLemma.6	propext
+Recognize	Recognize._auxLemma.7	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Recognize	Recognize._auxLemma.8	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Recognize	Recognize._auxLemma.9	propext
+Recognize	_private.Recognize.0.Recognition.comparisons.match_1.eq_1	
+Recognize	_private.Recognize.0.Recognition.comparisons.match_1.eq_2	
+Recover	Two.changeSign.eq_1	
+Recover	Two.component	propext
+Recover	Two.convert	Quot.sound,propext
+Recover	Two.correct	Classical.choice,Quot.sound,propext
+Recover	Two.integratesPaint	Quot.sound,propext
+Recover	Two.merge.eq_1	
+Recover	Two.step	Quot.sound,propext
+Recover	Two.unionAll.eq_1	
+Recover	Two.unionAll.eq_2	
+Recover	Two.unique	Quot.sound,propext
+Recover	_private.Recover.0.Two.unionAll.match_1.eq_1	
+Recover	_private.Recover.0.Two.unionAll.match_1.eq_2	
+Results	Layout.pinning	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Results	Layout.simple	propext
+Results	Results._auxLemma.1	propext
+Results	Results._auxLemma.2	propext
+Results	Results._auxLemma.3	propext
+Rows	Census.data.eq_1	
+Rows	Census.everyContext	Quot.sound,propext
+Rows	Census.extensions	Classical.choice,Quot.sound,propext
+Rows	Census.row.eq_1	
+Rows	Census.tallyMap	Quot.sound,propext
+Selected	Basis.align	Classical.choice,Quot.sound,propext
+Selected	Basis.integrate_false	Quot.sound,propext
+Selected	Basis.integrate_true	Quot.sound,propext
+Sharp	Sharp._auxLemma.1	Quot.sound,propext
+Sharp	Sharp._auxLemma.2	Quot.sound,propext
+Sharp	Sharp.block	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Sharp	Sharp.checked	Lean.ofReduceBool,Quot.sound,propext
+Sharp	Sharp.explore.eq_1	Quot.sound,propext
+Sharp	Sharp.explore.eq_2	Quot.sound,propext
+Sharp	Sharp.sound	Classical.choice,Quot.sound,propext
+Sharp	_private.Sharp.0.Sharp.explore.match_1.eq_1	
+Sharp	_private.Sharp.0.Sharp.explore.match_1.eq_2	
+Solver	Binary.add.eq_1	
+Solver	Binary.back	Quot.sound,propext
+Solver	Binary.cache.eq_1	
+Solver	Binary.cached	Quot.sound,propext
+Solver	Binary.correct.eq_1	
+Solver	Binary.correct.eq_2	
+Solver	Binary.down	Quot.sound,propext
+Solver	Binary.earlier	Quot.sound,propext
+Solver	Binary.eval.eq_1	
+Solver	Binary.eval.eq_2	
+Solver	Binary.lift.eq_1	
+Solver	Binary.linear	
+Solver	Binary.pivot.eq_1	
+Solver	Binary.pivot.eq_2	
+Solver	Binary.reduce.eq_1	
+Solver	Binary.sat.eq_1	
+Solver	Binary.selected	propext
+Solver	Binary.solve.eq_1	
+Solver	Binary.solve.eq_2	
+Solver	Binary.verified	Classical.choice,Quot.sound,propext
+Solver	Solver._auxLemma.1	Quot.sound,propext
+Solver	_private.Solver.0.Binary.correct.match_1.eq_1	
+Solver	_private.Solver.0.Binary.correct.match_1.eq_2	
+Solver	_private.Solver.0.Binary.eval.match_1.eq_1	
+Solver	_private.Solver.0.Binary.eval.match_1.eq_2	
+Solver	_private.Solver.0.Binary.pivot.match_1.eq_1	
+Solver	_private.Solver.0.Binary.pivot.match_1.eq_2	
+Solver	_private.Solver.0.Binary.solve.match_1.eq_1	
+Solver	_private.Solver.0.Binary.solve.match_1.eq_2	
+Span	Rank.consistent	Quot.sound,propext
+Span	Rank.defect.eq_1	
+Span	Rank.pathFits	Quot.sound,propext
+Span	Rank.shift.eq_1	
+Span	Rank.shift.eq_2	
+Span	Rank.spanDual	Classical.choice,Quot.sound,propext
+Span	_private.Span.0.Rank.shift.match_1.eq_1	
+Span	_private.Span.0.Rank.shift.match_1.eq_2	
+Structure	Structure.endParity	Lean.ofReduceBool,propext
+Structure	Structure.endRankCertificate	Lean.ofReduceBool
+Structure	Structure.endStructure	Lean.ofReduceBool
+Structure	Structure.midParity	Lean.ofReduceBool,propext
+Structure	Structure.midRankCertificate	Lean.ofReduceBool
+Structure	Structure.midStructure	Lean.ofReduceBool
+Tests	Tests.conflict	Lean.ofReduceBool,Quot.sound,propext
+Tests	Tests.examples	Lean.ofReduceBool,propext
+Tests	Tests.feasible	Lean.ofReduceBool,Quot.sound,propext
+Tests	Tests.idx.proof_1	Quot.sound,propext
+Triangular	Basis.below.eq_1	
+Triangular	Basis.blockInd	Lean.ofReduceBool,Quot.sound,propext
+Triangular	Basis.blocks.eq_1	
+Triangular	Basis.blocks.eq_2	
+Triangular	Basis.circ.eq_1	
+Triangular	Basis.delta.eq_1	
+Triangular	Basis.extend	Quot.sound,propext
+Triangular	Basis.inBlocks	Quot.sound,propext
+Triangular	Basis.inSeams	Quot.sound,propext
+Triangular	Basis.inside.eq_1	
+Triangular	Basis.lift5.eq_1	
+Triangular	Basis.localOK	Lean.ofReduceBool,Quot.sound,propext
+Triangular	Basis.localTri	Lean.ofReduceBool
+Triangular	Basis.localValid	Lean.ofReduceBool,Quot.sound,propext
+Triangular	Basis.seams.eq_1	
+Triangular	Basis.seams.eq_2	
+Triangular	Basis.tri.eq_1	
+Triangular	Basis.tri.eq_2	
+Triangular	Basis.valid5.eq_1	
+Triangular	Triangular._auxLemma.1	Quot.sound,propext
+Triangular	Triangular._auxLemma.2	propext
+Triangular	_private.Triangular.0.Basis.blocks.match_1.eq_1	
+Triangular	_private.Triangular.0.Basis.blocks.match_1.eq_2	
+Triangular	_private.Triangular.0.Basis.circ.match_1.eq_1	
+Triangular	_private.Triangular.0.Basis.tri.match_1.eq_1	
+Triangular	_private.Triangular.0.Basis.tri.match_1.eq_2	
+Values	Census.certified	Lean.ofReduceBool,propext
+Width	Layout.join	Quot.sound,propext
+Width	Layout.width35	Classical.choice,Quot.sound,propext
+Witness	Layout.agrees	
+Witness	Layout.distinct	
+Witness	Layout.fullVectors	Classical.choice,Lean.ofReduceBool,Quot.sound,propext
+Witness	Layout.genuine	Lean.ofReduceBool
+Witness	Layout.indicator.eq_1	
+Witness	Layout.real	Lean.ofReduceBool,Quot.sound,propext
+Witness	Layout.uniqueMark	Lean.ofReduceBool
+Words	Boundary.contexts.eq_1	
+Words	Boundary.contexts.eq_2	
+Words	Boundary.contexts.eq_3	
+Words	Boundary.normal.eq_1	
+Words	Boundary.pairs.eq_1	
+Words	Boundary.words.eq_1	
+Words	Boundary.words.eq_2	
+Words	Census.allWords	Classical.choice,Quot.sound,propext
+Words	Census.contextSpec	Classical.choice,Quot.sound,propext
+Words	Census.minimum	Classical.choice,Quot.sound,propext
+Words	Census.normalWords	Classical.choice,Quot.sound,propext
+Words	Census.path.eq_1	
+Words	Census.path.eq_2	
+Words	Chain.ws.eq_1	
+Words	Words._auxLemma.1	Quot.sound,propext
+Words	Words._auxLemma.2	Quot.sound,propext
+Words	Words._auxLemma.3	propext
+Words	Words._auxLemma.4	Classical.choice,Quot.sound,propext
+Words	_private.Words.0.Boundary.contexts.match_1.eq_1	
+Words	_private.Words.0.Boundary.contexts.match_1.eq_2	
+Words	_private.Words.0.Boundary.contexts.match_1.eq_3	
+Words	_private.Words.0.Boundary.words.match_1.eq_1	
+Words	_private.Words.0.Boundary.words.match_1.eq_2	
+Words	_private.Words.0.Census.path.match_1.eq_1	
+Words	_private.Words.0.Census.path.match_1.eq_2	

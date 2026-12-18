@@ -1,0 +1,38 @@
+def pairs (xs ys : List (List Nat)) := xs.bind fun x => ys.map fun y => (x,y)
+def indexed (xs : List α) := xs.zip (List.range xs.length)
+def words : Nat → List (List Nat)
+ | 0 => [[]]
+ | n+1 => [0,1,2].bind fun a =>
+     ((words n).filter (fun w => w.head? != some a)).map (a :: ·)
+def normal := (words 6).filter (fun w => w.take 2 == [0,1])
+def contexts : Nat → List (List Nat × List Nat)
+ | 0 => pairs [[]] normal
+ | 1 => pairs normal (words 6)
+ | _ => pairs normal [[]]
+def matchPaths (x y : Nat → Nat) : Bool :=
+  (indexed [0,2,4,1,3,5]).all fun (j,i) => x i != y j
+
+def check (role n : Nat) (edges : List (Nat × Nat)) (q : List Nat) (s : String) : Bool :=
+  let cs := (s.toList.map fun c => c.toNat - 48).toArray
+  let tests := contexts role
+  cs.size == tests.length * 3 * n &&
+  tests.length == (if role == 1 then 1536 else 16) &&
+  (indexed tests).all fun ((x,y),t) =>
+    let val := fun (a i : Nat) => cs[((3*t+a)*n+i)]!
+    let exc := fun a =>
+      let diffs := (q.zip (q.drop 1 ++ q.take 1)).map fun (u,v) =>
+        (val a v + 3 - val a u) % 3
+      (indexed diffs).filterMap fun (d,i) => if diffs.count d == 1 then some i else none
+    ([0,1,2].all fun a =>
+      (List.range n).all (fun i => val a i < 3) &&
+      edges.all (fun (u,v) => val a u != val a v) &&
+      (x.isEmpty || matchPaths (fun j => x[j]!) (val a)) &&
+      (y.isEmpty || matchPaths (fun j => val a (6*role+j)) (fun j => y[j]!)) &&
+      (exc a).length == 1) &&
+    exc 0 != exc 1 && exc 1 != exc 2 && exc 0 != exc 2
+
+theorem left : check 0 24 edges0 pent0 data0 = true := by native_decide
+theorem middle : check 1 30 edges1 pent1 data1 = true := by native_decide
+theorem right : check 2 24 edges2 pent2 data2 = true := by native_decide
+#print axioms middle
+end Boundary

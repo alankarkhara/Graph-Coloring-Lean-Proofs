@@ -1,0 +1,18 @@
+result	root	claim	declarations
+1	RC3	Chain, coloring, cuts, rank, width, supports and pinning minimum	Paper.theoremOne Paper.pin Layout.deficit Layout.width35 Cost.linearTime
+2	RC3	Two-position feasibility, reconstruction and polynomial work	Two.proposition Two.fromPrimal Fast.verified Cost.polynomialTime
+3	RC3	Block geometry, internal cuts and rank	BlockGeometry.connected BlockGeometry.girth Sharp.block Basis.blockDimension
+4	RC3	Assembled order, degree, girth and pentagon rank	Layout.order Layout.neighbors Layout.noTri Layout.noQuad Layout.hasPentagon Basis.dimension
+5	RC3	Small crossing sets in the chain	Layout.cutCount Layout.isolates
+6	RC3	Exterior compatibility and three marks	Chain.three Chain.allContexts Layout.agrees Layout.genuine
+7	RC3	Full chain signatures	Layout.fullVectors
+8	NewProofs	Combined linked graph statement and geometry	Grid.theoremEight Grid.geometry Grid.edgeCount Grid.encodeProper
+8	NewProofs	Every cut on the explicit graph	Grid.Cut.cutCertificate Grid.Cut.uniformCut Grid.Cut.roundDown Grid.Cut.smallCut
+8	NewProofs	Signed cycle rank and independent spanning family	Grid.Seams.annihilator Matrix7.dimension Matrix7.fullSize
+8	NewProofs	Width minima and inequalities	Grid.widths Grid.widthLower
+8	NewProofs	Viable pins, minimum and grid core	Grid.bothMinima Grid.minDelta Grid.coreLower Grid.linkedLower
+8	NewProofs	Unoriented inventories, support counts and full signatures	Grid.edgeEquivalence Grid.singleMark Grid.globalBounds Grid.anyInventory Grid.inventoryMultiplicity Grid.hasInventory
+8	NewProofs	Coloring with labels, table and operation bound	Grid.tableChecked Grid.labelColoring
+9	NewProofs	Confluence, color extension and scan	Red.unique Red.canonical Red.found Red.theoremNine
+9	NewProofs	Explicit schedule, reconstruction and operation count	Red.planned Red.explicitNine Red.extendValid Red.reverseBound
+9	NewProofs	Adjacency-only coloring of linked graphs	Red.labelFree Red.adjacencyColor

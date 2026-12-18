@@ -1,0 +1,137 @@
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+Checking Wide
+'Wide.fixed' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Wide.universal' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+Checking Interface
+'Linked.cost' depends on axioms: [propext, Quot.sound]
+'Linked.seams' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+Checking Cuts
+'Sharp.block' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Boundary7
+'Red.census' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+Checking Overlap
+'Red.overlap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Join
+'Red.unique' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Color
+'Red.canonical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking GridPeel
+'Red.gridEmpty' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Scan
+'Red.scanEnd' depends on axioms: [propext, Quot.sound]
+Checking Search7
+'Red.found' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Schedule
+'Red.schedule' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Verified9
+'Red.theoremNine' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Red.linkedApplication' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Patch
+Checking Targets
+'Grid.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Faces
+'Grid.arbitraryPins' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Width7
+'Grid.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExactGrid
+'Grid.exactGrid' depends on axioms: [propext, Quot.sound]
+Checking EndRank
+Checking Transport
+'Transport.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Five
+Checking Belts
+Checking Product7
+'Grid.independent' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Full
+Checking Short
+Checking Placement
+Checking Witness7
+'Grid.lower' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Marks
+'Grid.pinBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Normal
+'Grid.linkedPinning' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Bridge
+'Red.labelFree' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Order7
+'Grid.once' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Connected7
+'Grid.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Slots
+Checking Channels
+Checking Regular
+Checking Degree
+'Grid.regular' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Separation
+Checking CoreSmall
+Checking Girth7
+'Grid.square' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Family7
+'Grid.family' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking CountWords
+'Grid.manySignatures' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Pairing
+Checking EdgeCount
+'Grid.edgeCount' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking SmallCut
+'Grid.Cut.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Eliminate
+'Grid.Cut.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Forest
+'Grid.Cut.fewForest' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Shore
+'Grid.Cut.excludeSmall' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Uniform
+'Grid.Cut.zeroCase' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking NoFlip
+'Grid.Cut.noFlip' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Axes
+Checking RimCut
+'Grid.Cut.rimSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StripCut
+'Grid.Cut.uniformCut' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking SplitCost
+'Grid.Cut.splitPrice' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Round
+'Grid.Cut.roundDown' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking AllCuts
+'Grid.Cut.cutCertificate' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking FullMarks
+'Grid.fullMultiplicity' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Orientation
+'Grid.inventoryMultiplicity' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Inventory7
+'Grid.signatureCount' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Supports
+'Grid.blocksWide' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking GlobalBounds
+'Grid.globalBounds' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Seams7
+Checking Integrate7
+'Grid.Seams.annihilator' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Linear7
+Checking Dimension7
+Checking Basis7
+Checking Rank7
+'Matrix7.dimension' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking WalkCount
+Checking Minima7
+'Grid.bothMinima' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking WidthMin
+'Grid.widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LabelCost
+'Grid.labelColoring' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Theorem8
+'Grid.theoremEight' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Plan9
+Checking Replay9
+'Red.explicitNine' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Red.adjacencyColor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Undirected
+'Grid.edgeEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DeltaMin
+'Grid.minDelta' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Correspondence
+'Grid.anyInventory' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Grid.encodeProper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom inventory passed

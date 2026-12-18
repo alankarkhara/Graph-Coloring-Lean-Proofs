@@ -1,0 +1,248 @@
+Affine.lean: OK
+Assembly.lean: OK
+BlockGeometry.lean: OK
+BlockRank.lean: OK
+BlockSpace.lean: OK
+Boundary.lean: OK
+Boundary.tail: OK
+CITATION.cff: OK
+Census.lean: OK
+Chain.lean: OK
+ChainSolver.lean: OK
+Coloring.lean: OK
+Compile.lean: OK
+Complete.lean: OK
+Connected.lean: OK
+Construct.lean: OK
+Contexts.lean: OK
+Cost.lean: OK
+Counting.lean: OK
+Cover.lean: OK
+CutSearch.lean: OK
+CutSets.lean: OK
+Cuts.lean: OK
+Deficit.lean: OK
+Dimension.lean: OK
+Dual.lean: OK
+EdgeList.lean: OK
+Export.lean: OK
+Extra.lean: OK
+Fast.lean: OK
+Geometry.lean: OK
+Girth.lean: OK
+Graph.lean: OK
+Incidence.lean: OK
+Interpret.lean: OK
+Inventory.lean: OK
+Isolation.lean: OK
+Kernel.lean: OK
+Linear.lean: OK
+Main.lean: OK
+Minimum.lean: OK
+Multiplicity.lean: OK
+Neighbors.lean: OK
+Orientation.lean: OK
+Paper.lean: OK
+Pentagon-v4.pdf: OK
+Pentagon-v4.tex: OK
+Pentagon.lean: OK
+Print.lean: OK
+Proposition.lean: OK
+README.md: OK
+RankBase.lean: OK
+Recognition.lean: OK
+Recognize.lean: OK
+Recover.lean: OK
+Results.lean: OK
+Rows.lean: OK
+SCOPE.md: OK
+Selected.lean: OK
+Sharp.lean: OK
+Solver.lean: OK
+Span.lean: OK
+Structure.lean: OK
+Structure.tail: OK
+Tests.lean: OK
+Triangular.lean: OK
+Trust.lean: OK
+Values.lean: OK
+Width.lean: OK
+Witness.lean: OK
+Words.lean: OK
+audit.py: OK
+audit_lean.sh: OK
+basis_gen.py: OK
+chain_certificate.py: OK
+claims.csv: OK
+compare_tex.py: OK
+derive_rank.py: OK
+generate.py: OK
+lean-toolchain: OK
+paper.template: OK
+render.py: OK
+report.json: OK
+structure_gen.py: OK
+trust.tsv: OK
+verification.txt: OK
+verify.sh: OK
+Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+Checking Counting
+'Pinning.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pinning.threshold' depends on axioms: [propext, Quot.sound]
+Checking Structure
+'Structure.midRankCertificate' depends on axioms: [Lean.ofReduceBool]
+'Structure.midParity' depends on axioms: [propext, Lean.ofReduceBool]
+Checking Boundary
+'Boundary.middle' depends on axioms: [Lean.ofReduceBool]
+Checking Contexts
+Checking Chain
+'Chain.pinLowerBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Chain.colorable' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Chain.manyWide' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Pentagon
+'Chain.pentagonBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Geometry
+'Chain.graphBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Multiplicity
+'Chain.multiplicity' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking CutSearch
+Checking Cuts
+'Cut.smallCut' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking RankBase
+Checking BlockRank
+Checking Span
+'Rank.spanDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Width
+'Layout.width35' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Girth
+'Layout.noQuad' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Graph
+'Layout.proper' depends on axioms: [propext, Quot.sound]
+Checking Connected
+'Layout.connected' depends on axioms: [propext, Quot.sound]
+Checking Affine
+'Two.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Solver
+'Binary.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Compile
+'Two.decideLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Coloring
+Checking Results
+'Layout.pinning' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Dual
+'Layout.dual' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Construct
+'Chain.algorithm' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Witness
+'Layout.fullVectors' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Main
+'Layout.main' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Linear
+Checking Selected
+Checking Triangular
+Checking Assembly
+Checking Kernel
+Checking Dimension
+'Basis.dimension' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Sharp
+'Sharp.block' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Deficit
+'Layout.sumBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Neighbors
+'Layout.neighbors' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Recover
+'Two.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Incidence
+Checking Proposition
+'Two.proposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Cost
+'Cost.polynomialTime' depends on axioms: [propext, Quot.sound]
+'Cost.linearTime' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Inventory
+'Layout.deficit' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking BlockSpace
+'Basis.blockDimension' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking EdgeList
+Checking Isolation
+'Layout.isolates' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking BlockGeometry
+'BlockGeometry.connected' depends on axioms: [propext, Quot.sound]
+'BlockGeometry.girth' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+Checking Paper
+'Paper.theoremOne' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Two.proposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cost.polynomialTime' depends on axioms: [propext, Quot.sound]
+'Chain.three' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Layout.genuine' depends on axioms: [Lean.ofReduceBool]
+Checking Minimum
+'Paper.pin' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Fast
+'Fast.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChainSolver
+'Application.solveChain' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Checking Tests
+Checking Recognition
+Checking Cover
+Checking Recognize
+'Recognition.decideIso' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Recognition.budget' depends on axioms: [propext, Quot.sound]
+Checking Census
+Checking Complete
+'Census.noRepeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.colors_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.cuts_iff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Census.canonical' depends on axioms: [propext, Quot.sound]
+Checking Extra
+'Census.distinctFive' depends on axioms: [propext, Lean.ofReduceBool]
+'Census.sets' depends on axioms: [Lean.ofReduceBool]
+Checking Words
+'Census.allWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rows
+'Census.everyContext' depends on axioms: [propext, Quot.sound]
+'Census.extensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Values
+'Census.certified' depends on axioms: [propext, Lean.ofReduceBool]
+Checking Export
+'payloadChecked' depends on axioms: [propext, Lean.ofReduceBool]
+'Census.saneBlocks' depends on axioms: [propext, Lean.ofReduceBool]
+'Census.contextSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.normalWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.uniqueWords' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Census.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.exactPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.neighbor' depends on axioms: [propext, Quot.sound]
+'Census.properComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.cutComplete' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Census.tallyMap' depends on axioms: [propext, Quot.sound]
+'Census.minima' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Census.positions' depends on axioms: [propext, Quot.sound]
+'Census.cutInjective' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Census.cutSurjective' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+'Census.exactlyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Census.fiveSpec' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Verified axiom inventory and Lean export.
+Matched appendix block 0 45 edges
+Matched appendix block 1 54 edges
+Matched witness 0 [13, 16, 22, 17, 21]
+Matched witness 1 [0, 21, 22, 27, 25]
+Matched witness 2 [1, 2, 8, 15, 11]
+vertices, edges, pentagons, rank: 24 45 35 22
+small even-intersection sets: 29
+vertices, edges, pentagons, rank: 30 54 31 25
+small even-intersection sets: 40
+role, colorings, contexts, min extensions, min positions: 0 1098 16 16 3
+role, colorings, contexts, min extensions, min positions: 1 22452 1536 7 3
+role, colorings, contexts, min extensions, min positions: 2 1098 16 60 5
+vertices, edges, pentagons, rank: 138 276 190 139
+blocks, vertices, pin lower bound: 5 138 3
+colors: 0 1 0 1 0 1 1 1 1 0 1 0 2 2 2 2 0 2 2 0 1 0 1 0 2 0 2 1 2 0 0 2 0 1 0 2 1 0 0 2 2 1 1 1 2 0 1 2 2 1 1 0 0 2 1 2 1 2 1 0 1 2 1 0 1 2 2 2 2 0 1 1 0 0 0 0 1 1 0 0 2 2 1 2 0 2 0 2 0 1 0 2 0 1 0 2 2 2 2 1 0 0 1 1 1 1 0 0 1 1 2 2 0 2 1 2 1 2 1 0 2 2 2 1 2 1 0 0 0 0 1 0 0 1 2 1 2 1
+24 45 35 22 {3: 6, 4: 23}
+proper assignments 1098
+role, raw contexts, minima 0 96 16 3
+role, raw contexts, minima 2 96 60 5
+30 54 31 25 {3: 12, 4: 28}
+proper assignments 22452
+role, raw contexts, minima 1 9216 7 3
+Pentagon checks passed (all)

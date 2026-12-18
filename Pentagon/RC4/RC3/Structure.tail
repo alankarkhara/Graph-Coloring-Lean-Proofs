@@ -1,0 +1,59 @@
+
+def adjacent (e : List (Nat × Nat)) (i j : Nat) : Bool :=
+  e.contains (min i j, max i j)
+def basic (n r : Nat) (e : List (Nat × Nat)) : Bool :=
+  let vs := List.range n
+  let adj := fun i => vs.filter (adjacent e i)
+  let reach := vs.foldl (fun (s : List Nat) _ =>
+     vs.filter (fun v => s.contains v || (adj v).any (fun u => s.contains u))) [0]
+  reach == vs && e.all (fun (i,j) => i < j && j < n) &&
+  e.eraseDups.length == e.length &&
+  vs.all fun i =>
+    let ring := [i] ++ adj i ++ ((adj i).bind fun j => (adj j).filter (· != i))
+    ring.eraseDups.length == ring.length &&
+    (adj i).length == (if i < r then 3 else 4) &&
+    (i >= r || ((adj i).filter (· < r)) == (List.range r).filter (fun j =>
+      i/6 == j/6 && (i+1 == j || j+1 == i)))
+
+def steps (q : List Nat) := q.zip (q.drop 1 ++ q.take 1)
+def entry (q : List Nat) (e : Nat × Nat) : Nat :=
+  if (steps q).contains e then 1 else if (steps q).contains (e.2,e.1) then 2 else 0
+
+def minor (n : Nat) (e : List (Nat × Nat)) (p : List (List Nat))
+    (col : List Nat) (inv : List (List Nat)) : Bool :=
+  let d := e.length + 1 - n
+  let cols := col.map (fun j => p.map (fun q => entry q e[j]!))
+  (p.all fun q => q.length == 5 && q.eraseDups.length == 5 &&
+    (steps q).all (fun (i,j) => adjacent e i j)) &&
+  col.length == d && col.all (· < e.length) && inv.length == d &&
+  inv.all (fun r => r.length == p.length) &&
+  (List.range d).all fun i =>
+    (List.range d).all fun j =>
+      (((inv[i]!).zipWith (· * ·) cols[j]!).foldl (· + ·) 0) % 3 ==
+        (if i == j then 1 else 0)
+
+theorem endStructure : basic 24 6 e0 = true := by native_decide
+theorem midStructure : basic 30 12 e1 = true := by native_decide
+theorem endRankCertificate : minor 24 e0 p0 col0 inv0 = true := by native_decide
+theorem midRankCertificate : minor 30 e1 p1 col1 inv1 = true := by native_decide
+#print axioms midRankCertificate
+
+def small (allowed : List (List Nat)) (a : Array Nat) (start k acc : Nat)
+    (picked : List Nat) : Bool :=
+  match k with
+  | 0 => acc != 0 || allowed.contains picked.reverse
+  | t+1 => (List.range (a.size - start)).all fun off =>
+      let j := start + off
+      small allowed a (j+1) t (acc ^^^ a[j]!) (j :: picked)
+def cutCheck (n r : Nat) (e : List (Nat × Nat)) (p : List (List Nat)) : Bool :=
+  let sigs := e.map fun f => p.foldl (fun m q => 2*m + (if entry q f == 0 then 0 else 1)) 0
+  let boundary := fun (s : List Nat) => (List.range e.length).filter fun i =>
+    s.contains e[i]!.1 != s.contains e[i]!.2
+  let allowed := ((List.range n).map fun i => boundary [i]) ++
+      ((e.filter fun f => f.2 < r).map fun f => boundary [f.1,f.2])
+  [1,2,3,4].all fun k => small allowed sigs.toArray 0 k 0 []
+
+theorem endParity : cutCheck 24 6 e0 p0 = true := by native_decide
+theorem midParity : cutCheck 30 12 e1 p1 = true := by native_decide
+#print axioms midParity
+end Structure
